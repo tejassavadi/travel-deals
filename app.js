@@ -1,6 +1,7 @@
 (function () {
   "use strict";
   var $ = function (id) { return document.getElementById(id); };
+  window.tdaTrack = window.tdaTrack || function () {};   // stats.js missing: no counting, nothing breaks
   var chosen = {}, bases = {};
   var EMAIL = /^[^@\s]{1,64}@[^@\s]+\.[^@\s]{2,}$/;
   var PAY = { "0": "no", "499": "₹499 a year", "999": "₹999 a year", "1999": "₹1,999 a year" };
@@ -39,12 +40,14 @@
     list.forEach(function (d) {
       var li = document.createElement("li"), a = document.createElement("a");
       a.href = "deals.html?from=" + encodeURIComponent(d.from) + "&q=" + encodeURIComponent(d.to);
+      a.addEventListener("click", function () { window.tdaTrack("top-deal-click", { route: d.from + "-" + d.to, pct: d.pct }); });
       var b = document.createElement("strong"); b.textContent = d.from_name + " → " + d.to_name;
       a.appendChild(b);
       a.appendChild(document.createTextNode(": ₹" + Number(d.price).toLocaleString("en-IN") + ", " + d.pct + "% less than usual" + (d.ret ? " (return)" : " (one way)")));
       li.appendChild(a); box.appendChild(li);
     });
     $("all").textContent = "See all " + (j.count || 0) + " deals we found, and search them →";
+    $("all").addEventListener("click", function () { window.tdaTrack("see-all-deals"); });
   }).catch(function () { $("deals").textContent = ""; });
   $("addrange").onclick = addRange;
 
@@ -80,8 +83,10 @@
     var cfg = window.TDA_SIGNUP || {};
     if (cfg.form && cfg.entry) {   // the live site: the owner's Google Form (its answer cannot be read: no-cors)
       var data = new URLSearchParams(); data.append(cfg.entry, asText(body));
+      window.tdaTrack("sign-up", { home: body.home_base === "OTHER" ? "outside India" : body.home_base,
+        places: body.places.length, cabin: body.cabin, would_pay: body.would_pay || "-" });
       fetch(cfg.form, { method: "POST", mode: "no-cors", body: data })
-        .then(function () { location.href = "thanks.html"; })
+        .then(function () { setTimeout(function () { location.href = "thanks.html"; }, 300); })
         .catch(function () { $("err").textContent = "Could not send it. Check your connection and try again."; });
       return;
     }

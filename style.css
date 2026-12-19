@@ -28,3 +28,4 @@ input[type=email],input[type=tel],input[type=search],input[type=number],input:no
 .top a{display:block;padding:10px 12px;color:#222;text-decoration:none}.all{font-weight:bold;color:#1a73e8}
 .notice{font-size:13px;color:#555}
 [hidden]{display:none!important}
+.votes{margin-top:10px;font-size:14px}.vote{font-size:18px;background:#fff;border:1px solid #ccc;border-radius:999px;padding:4px 12px;margin-left:6px;cursor:pointer}
