@@ -3,7 +3,6 @@
   // The full deals list (deals.json), filtered in the page. The filters live in the link (?from=BLR&q=goa), so a
   // search can be shared or bookmarked. Every value from the data goes in with textContent, never as HTML.
   var $ = function (id) { return document.getElementById(id); };
-  window.tdaTrack = window.tdaTrack || function () {};   // stats.js missing: no counting, nothing breaks
   var form = $("filters"), all = [];
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
@@ -34,38 +33,12 @@
     var stops = d.stops === 0 ? "nonstop" : d.stops + " stop" + (d.stops > 1 ? "s" : "");
     c.appendChild(el("div", "muted", (d.airline ? d.airline + " · " : "") + stops + " · found " + ago(d.found)));
     if (d.note) c.appendChild(el("div", "note", d.note));
-    var facts = { deal: key(d), route: d.from + "-" + d.to, pct: d.pct, price: d.price };
     if (/^https:\/\/www\.google\.com\//.test(d.link || "")) {
       var a = el("a", "btn", "See it on Google Flights");
       a.href = d.link; a.target = "_blank"; a.rel = "noopener";
-      a.addEventListener("click", function () { window.tdaTrack("deal-click", facts); });
       c.appendChild(a);
     }
-    c.appendChild(votes(facts));
     return c;
-  }
-
-  // "Good deal?" 👍 / 👎: one vote per deal on this phone (kept in this browser only), counted anonymously
-  function key(d) { return d.from + "-" + d.to + "-" + d.out + "-" + (d.ret || "ow"); }
-  function votes(facts) {
-    var box = el("div", "votes"), saved = {};
-    if (!(window.TDA_STATS || {}).umami) return box;   // no counting set up: no buttons that would record nothing
-    try { saved = JSON.parse(localStorage.getItem("tda.votes") || "{}"); } catch (e) { saved = {}; }
-    function done(v) { box.textContent = ""; box.appendChild(el("span", "muted", v === "up" ? "👍 Thanks: noted." : "👎 Thanks: noted.")); }
-    if (saved[facts.deal]) { done(saved[facts.deal]); return box; }
-    box.appendChild(el("span", "muted", "Good deal for you? "));
-    [["up", "👍"], ["down", "👎"]].forEach(function (v) {
-      var b = el("button", "vote", v[1]);
-      b.type = "button"; b.setAttribute("aria-label", v[0] === "up" ? "Yes, good deal" : "Not for me");
-      b.onclick = function () {
-        saved[facts.deal] = v[0];
-        try { localStorage.setItem("tda.votes", JSON.stringify(saved)); } catch (e) { /* private mode: still counted */ }
-        window.tdaTrack("deal-vote", { deal: facts.deal, route: facts.route, vote: v[0] });
-        done(v[0]);
-      };
-      box.appendChild(b);
-    });
-    return box;
   }
 
   function read() {
@@ -116,16 +89,7 @@
     show();
   }).catch(function () { $("updated").textContent = "The list could not be loaded. Try again in a minute."; });
 
-  var searchTimer;
-  function searched() {
-    clearTimeout(searchTimer);
-    searchTimer = setTimeout(function () {
-      var v = read(), used = {};
-      Object.keys(v).forEach(function (k) { if (v[k] && !(k === "sort" && v[k] === "saving")) used[k] = v[k].slice(0, 40); });
-      if (Object.keys(used).length) window.tdaTrack("deal-search", used);
-    }, 2000);
-  }
-  form.addEventListener("input", function () { show(); searched(); });
-  form.addEventListener("change", function () { show(); searched(); });
+  form.addEventListener("input", show);
+  form.addEventListener("change", show);
   $("clear").onclick = function () { form.reset(); show(); };
 })();

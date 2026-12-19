@@ -5,7 +5,3 @@ window.TDA_SIGNUP = {
   form: "https://docs.google.com/forms/d/e/1FAIpQLSc-TYBmW8wO1aBL_YzS-rJWVPjp_uSPvW6YwrDOH6qAuEuEzA/formResponse",
   entry: "entry.497330293"   // the form's one paragraph question, "Sign-up"
 };
-
-// Anonymous visit and click counts (site/stats.js): the owner's Umami Cloud website id. Not secret (it is in every
-// page's source by nature). Empty = nothing is counted.
-window.TDA_STATS = { umami: "c90c7b4b-2cdc-4d76-80cc-e4c9d755b27d" };
