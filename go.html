@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Opening Google Flights…</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="stats.js"></script>
+</head>
+<body>
+<main>
+  <p>Opening Google Flights…</p>
+  <p><a id="go" href="index.html">If nothing happens, tap here.</a></p>
+</main>
+<script>
+(function () {
+  "use strict";
+  // The alert email's and WhatsApp's deal links come here first (tda/digest.py tracked()): one anonymous count of
+  // the click (the deal and where the link was: email or whatsapp; never who), then Google Flights at once (owner,
+  // 19 Dec 2026: "once they start getting emails from the alerts, can we check if they click on that email?").
+  // Only a google.com/travel link is ever opened, so this page can't send anyone anywhere else.
+  var p = new URLSearchParams(location.search), to = p.get("to") || "";
+  var ok = /^https:\/\/www\.google\.com\/travel\//.test(to);
+  var dest = ok ? to : "index.html", done = false;
+  document.getElementById("go").href = dest;
+  function go() { if (!done) { done = true; location.replace(dest); } }
+  if (!ok || !(window.TDA_STATS || {}).umami) { go(); return; }
+  var src = (p.get("src") || "").replace(/[^a-z]/g, "").slice(0, 12) || "email";
+  var deal = (p.get("d") || "").replace(/[^A-Za-z0-9_-]/g, "").slice(0, 60);
+  var facts = { deal: deal, route: deal.split("-").slice(0, 2).join("-"), src: src };
+  var tries = 0;
+  (function send() {   // the counting script loads in the background: wait for it, at most 1.5 s in all
+    if (window.umami && window.umami.track) Promise.resolve(window.umami.track(src + "-click", facts)).then(go, go);
+    else if (++tries < 30) setTimeout(send, 50);
+  })();
+  setTimeout(go, 1500);
+})();
+</script>
+</body>
+</html>
