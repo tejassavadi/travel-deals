@@ -3,6 +3,12 @@
   var $ = function (id) { return document.getElementById(id); };
   window.tdaTrack = window.tdaTrack || function () {};   // stats.js missing: no counting, nothing breaks
   var chosen = {}, bases = {};
+  var SYM = { USD: "$", EUR: "€", GBP: "£", AED: "AED ", SGD: "S$", CAD: "C$", AUD: "A$" };
+  function money(n, cur) {   // a price in its own currency (INR: Indian grouping)
+    cur = cur || "INR";
+    if (cur === "INR") return "₹" + Number(n).toLocaleString("en-IN");
+    return (SYM[cur] || cur + " ") + Number(n).toLocaleString("en-US");
+  }
   var EMAIL = /^[^@\s]{1,64}@[^@\s]+\.[^@\s]{2,}$/;
   var PAY = { "0": "no", "499": "₹499 a year", "999": "₹999 a year", "1999": "₹1,999 a year" };
   function chip(name, box) {
@@ -22,11 +28,13 @@
     $("ranges").appendChild(d);
   }
   fetch("places.json").then(function (r) { return r.json(); }).then(function (p) {
-    bases = p.bases;
-    var codes = Object.keys(p.bases);
-    $("home_base").innerHTML = "<option value=''>Choose…</option>" + codes.map(function (c) { return "<option value='" + c + "'>" + p.bases[c] + "</option>"; }).join("") +
+    var abroad = p.bases_abroad || {};   // home cities outside India, once those hubs are on
+    bases = Object.assign({}, p.bases, abroad);
+    var codes = Object.keys(p.bases), outside = Object.keys(abroad);
+    function opts(list) { return list.map(function (c) { return "<option value='" + c + "'>" + bases[c] + "</option>"; }).join(""); }
+    $("home_base").innerHTML = "<option value=''>Choose…</option>" + opts(codes) + (outside.length ? "<optgroup label='Outside India'>" + opts(outside) + "</optgroup>" : "") +
       "<option value='OTHER'>Somewhere else (outside India)</option>";
-    $("extra_base").innerHTML = "<option value=''>None</option>" + codes.map(function (c) { return "<option value='" + c + "'>" + p.bases[c] + "</option>"; }).join("");
+    $("extra_base").innerHTML = "<option value=''>None</option>" + opts(codes.concat(outside));
     Object.keys(p.india).forEach(function (n) { chip(n, $("india")); });
     Object.keys(p.abroad).forEach(function (n) { chip(n, $("abroad")); });
   });
@@ -43,7 +51,7 @@
       a.addEventListener("click", function () { window.tdaTrack("top-deal-click", { route: d.from + "-" + d.to, pct: d.pct }); });
       var b = document.createElement("strong"); b.textContent = d.from_name + " → " + d.to_name;
       a.appendChild(b);
-      a.appendChild(document.createTextNode(": ₹" + Number(d.price).toLocaleString("en-IN") + ", " + d.pct + "% less than usual" + (d.ret ? " (return)" : " (one way)")));
+      a.appendChild(document.createTextNode(": " + money(d.price, d.currency) + ", " + d.pct + "% less than usual" + (d.ret ? " (return)" : " (one way)")));
       li.appendChild(a); box.appendChild(li);
     });
     $("all").textContent = "See all " + (j.count || 0) + " deals we found, and search them →";

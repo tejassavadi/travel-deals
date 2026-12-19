@@ -7,7 +7,12 @@
   var form = $("filters"), all = [];
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-  function rupees(n) { return "₹" + Number(n).toLocaleString("en-IN"); }
+  var SYM = { USD: "$", EUR: "€", GBP: "£", AED: "AED ", SGD: "S$", CAD: "C$", AUD: "A$" };
+  function money(n, cur) {   // a price in its own currency (INR: Indian grouping)
+    cur = cur || "INR";
+    if (cur === "INR") return "₹" + Number(n).toLocaleString("en-IN");
+    return (SYM[cur] || cur + " ") + Number(n).toLocaleString("en-US");
+  }
   function day(iso) { var p = iso.split("-"); return Number(p[2]) + " " + MONTHS[Number(p[1]) - 1] + " " + p[0]; }
   function ago(iso) {
     var h = Math.round((Date.now() - new Date(iso).getTime()) / 3600000);
@@ -27,12 +32,13 @@
     if (d.cabin && d.cabin !== "economy") trip += ", " + d.cabin;
     c.appendChild(el("div", "muted", trip));
     var p = el("div", "price");
-    p.appendChild(el("strong", null, rupees(d.price)));
-    p.appendChild(document.createTextNode(" usually " + rupees(d.usual) + " · "));
+    p.appendChild(el("strong", null, money(d.price, d.currency)));
+    p.appendChild(document.createTextNode(" usually " + money(d.usual, d.currency) + " · "));
     p.appendChild(el("span", "pct", d.pct + "% less"));
     c.appendChild(p);
-    var stops = d.stops === 0 ? "nonstop" : d.stops + " stop" + (d.stops > 1 ? "s" : "");
+    var stops = d.stops_text || (d.stops === 0 ? "nonstop" : d.stops + " stop" + (d.stops > 1 ? "s" : ""));
     c.appendChild(el("div", "muted", (d.airline ? d.airline + " · " : "") + stops + " · found " + ago(d.found)));
+    if (d.long_wait) c.appendChild(el("div", "note", "⚠ Long wait at a stop: check the times before you book."));
     if (d.note) c.appendChild(el("div", "note", d.note));
     var facts = { deal: key(d), route: d.from + "-" + d.to, pct: d.pct, price: d.price };
     if (/^https:\/\/www\.google\.com\//.test(d.link || "")) {
@@ -82,12 +88,17 @@
     new URLSearchParams(location.search).forEach(function (val, k) { if (form.elements[k]) form.elements[k].value = val; });
   }
 
+  function cityCurrency(code) {   // the currency of the chosen home city's deals (INR when none is chosen)
+    for (var i = 0; i < all.length; i++) if (all[i].from === code) return all[i].currency || "INR";
+    return "INR";
+  }
   function show() {
-    var v = read(), q = v.q.toLowerCase(), max = Number(v.max) || 0;
+    var v = read(), q = v.q.toLowerCase(), max = Number(v.max) || 0, cur = cityCurrency(v.from);
+    $("maxlabel").textContent = "Up to (" + (cur === "INR" ? "₹" : (SYM[cur] || cur).trim()) + ")";
     var list = all.filter(function (d) {
       return (!v.from || d.from === v.from) && (!v.where || (v.where === "india") === d.india) &&
         (!q || (d.to_name + " " + d.to).toLowerCase().indexOf(q) >= 0) && (!v.month || d.out.slice(0, 7) === v.month) &&
-        (!max || d.price <= max) && (!v.trip || (v.trip === "return") === !!d.ret);
+        (!max || ((d.currency || "INR") === cur && d.price <= max)) && (!v.trip || (v.trip === "return") === !!d.ret);
     });
     var by = {
       saving: function (a, b) { return b.pct - a.pct; }, price: function (a, b) { return a.price - b.price; },

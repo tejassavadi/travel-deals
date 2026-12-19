@@ -1,5 +1,6 @@
 {
   "bases": {"BLR": "Bengaluru", "BOM": "Mumbai", "DEL": "Delhi", "CCU": "Kolkata", "HYD": "Hyderabad", "AMD": "Ahmedabad", "MAA": "Chennai"},
+  "bases_abroad": {},
   "india": {
     "Goa": ["GOI"], "Andaman (Port Blair)": ["IXZ"], "Leh": ["IXL"], "Srinagar": ["SXR"], "Jaipur": ["JAI"],
     "Udaipur": ["UDR"], "Jodhpur": ["JDH"], "Jaisalmer": ["JSA"], "Amritsar": ["ATQ"], "Dharamshala": ["DHM"],
