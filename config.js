@@ -8,4 +8,4 @@ window.TDA_SIGNUP = {
 
 // Anonymous visit and click counts (site/stats.js): the owner's Umami Cloud website id. Not secret (it is in every
 // page's source by nature). Empty = nothing is counted.
-window.TDA_STATS = { umami: "" };
+window.TDA_STATS = { umami: "c90c7b4b-2cdc-4d76-80cc-e4c9d755b27d" };
