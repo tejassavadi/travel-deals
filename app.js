@@ -1,0 +1,93 @@
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var chosen = {}, bases = {};
+  var EMAIL = /^[^@\s]{1,64}@[^@\s]+\.[^@\s]{2,}$/;
+  var PAY = { "0": "no", "499": "₹499 a year", "999": "₹999 a year", "1999": "₹1,999 a year" };
+  function chip(name, box) {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "chip"; b.textContent = name; b.setAttribute("aria-pressed", "false");
+    b.onclick = function () {
+      var on = b.getAttribute("aria-pressed") !== "true";
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      if (on) chosen[name] = true; else delete chosen[name];
+    };
+    box.appendChild(b);
+  }
+  function addRange() {
+    if ($("ranges").children.length >= 3) return;
+    var d = document.createElement("div"); d.className = "range";
+    d.innerHTML = "<input type='date' aria-label='From'><input type='date' aria-label='To'>";
+    $("ranges").appendChild(d);
+  }
+  fetch("places.json").then(function (r) { return r.json(); }).then(function (p) {
+    bases = p.bases;
+    var codes = Object.keys(p.bases);
+    $("home_base").innerHTML = "<option value=''>Choose…</option>" + codes.map(function (c) { return "<option value='" + c + "'>" + p.bases[c] + "</option>"; }).join("") +
+      "<option value='OTHER'>Somewhere else (outside India)</option>";
+    $("extra_base").innerHTML = "<option value=''>None</option>" + codes.map(function (c) { return "<option value='" + c + "'>" + p.bases[c] + "</option>"; }).join("");
+    Object.keys(p.india).forEach(function (n) { chip(n, $("india")); });
+    Object.keys(p.abroad).forEach(function (n) { chip(n, $("abroad")); });
+  });
+  $("home_base").onchange = function () { $("otherbox").hidden = this.value !== "OTHER"; };
+
+  // the best few deals, each a link into the full list (deals.html) filtered to that place
+  fetch("deals.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (j) {
+    var list = (j.deals || []).slice().sort(function (a, b) { return b.pct - a.pct; }).slice(0, 6), box = $("deals");
+    box.textContent = "";
+    if (!list.length) { var e = document.createElement("li"); e.className = "muted"; e.textContent = "No deals this week yet."; box.appendChild(e); }
+    list.forEach(function (d) {
+      var li = document.createElement("li"), a = document.createElement("a");
+      a.href = "deals.html?from=" + encodeURIComponent(d.from) + "&q=" + encodeURIComponent(d.to);
+      var b = document.createElement("strong"); b.textContent = d.from_name + " → " + d.to_name;
+      a.appendChild(b);
+      a.appendChild(document.createTextNode(": ₹" + Number(d.price).toLocaleString("en-IN") + ", " + d.pct + "% less than usual" + (d.ret ? " (return)" : " (one way)")));
+      li.appendChild(a); box.appendChild(li);
+    });
+    $("all").textContent = "See all " + (j.count || 0) + " deals we found, and search them →";
+  }).catch(function () { $("deals").textContent = ""; });
+  $("addrange").onclick = addRange;
+
+  function asText(b) {   // one readable block per sign-up (the Google Form's single paragraph answer)
+    var home = b.home_base === "OTHER" ? "other: " + b.other_base : (bases[b.home_base] || "") + " (" + b.home_base + ")";
+    var dates = b.date_ranges.filter(function (r) { return r.from || r.to; }).map(function (r) { return r.from + " to " + (r.to || r.from); });
+    return ["email: " + b.email, "home: " + home, "second city: " + (b.extra_base || "-"),
+      "places: " + (b.places.join(", ") || "anywhere cheap"), "dates: " + (dates.join("; ") || "any"),
+      "trip length: " + (b.trip_length || "any"), "cabin: " + b.cabin, "name: " + (b.name || "-"),
+      "whatsapp: " + (b.phone || "-"), "would pay: " + (PAY[b.would_pay] || "-"),
+      "consent: yes, " + new Date().toISOString(), "form: v2"].join("\n");
+  }
+  function check(b) {
+    if (!EMAIL.test(b.email)) return "Please enter a valid email address.";
+    if (!b.home_base) return "Please choose your home city.";
+    if (b.home_base === "OTHER" && !b.other_base) return "Please type your city or nearest airport.";
+    if (!b.consent) return "Please tick the box to agree to receive deal emails.";
+    return "";
+  }
+  $("f").onsubmit = function (ev) {
+    ev.preventDefault();
+    var f = ev.target, v = function (n) { return f.elements[n].value.trim(); };
+    var ranges = Array.prototype.map.call($("ranges").children, function (d) {
+      var i = d.querySelectorAll("input"); return { from: i[0].value, to: i[1].value };
+    });
+    var body = {
+      home_base: v("home_base"), other_base: v("other_base"), extra_base: v("extra_base"), places: Object.keys(chosen),
+      date_ranges: ranges, trip_length: v("trip_length"), cabin: f.elements.cabin.value, email: v("email").toLowerCase(),
+      name: v("name"), phone: v("phone"), would_pay: f.elements.would_pay.value, consent: f.elements.consent.checked
+    };
+    var bad = check(body);
+    if (bad) { $("err").textContent = bad; return; }
+    var cfg = window.TDA_SIGNUP || {};
+    if (cfg.form && cfg.entry) {   // the live site: the owner's Google Form (its answer cannot be read: no-cors)
+      var data = new URLSearchParams(); data.append(cfg.entry, asText(body));
+      fetch(cfg.form, { method: "POST", mode: "no-cors", body: data })
+        .then(function () { location.href = "thanks.html"; })
+        .catch(function () { $("err").textContent = "Could not send it. Check your connection and try again."; });
+      return;
+    }
+    fetch("/api/signup", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json(); })
+      .then(function (j) { if (j.ok) location.href = "thanks.html"; else $("err").textContent = j.error || "Something went wrong."; })
+      .catch(function () { $("err").textContent = "Sign-ups open later today. Please try again soon."; });
+  };
+})();

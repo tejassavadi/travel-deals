@@ -1,0 +1,17 @@
+{
+  "bases": {"BLR": "Bengaluru", "BOM": "Mumbai", "DEL": "Delhi", "CCU": "Kolkata", "HYD": "Hyderabad", "AMD": "Ahmedabad", "MAA": "Chennai"},
+  "india": {
+    "Goa": ["GOI"], "Andaman (Port Blair)": ["IXZ"], "Leh": ["IXL"], "Srinagar": ["SXR"], "Jaipur": ["JAI"],
+    "Udaipur": ["UDR"], "Jodhpur": ["JDH"], "Jaisalmer": ["JSA"], "Amritsar": ["ATQ"], "Dharamshala": ["DHM"],
+    "Varanasi": ["VNS"], "Kochi (Kerala)": ["COK"], "Thiruvananthapuram": ["TRV"], "Darjeeling / Sikkim": ["IXB"],
+    "North-East (Guwahati)": ["GAU"], "Bengaluru": ["BLR"], "Mumbai": ["BOM"], "Delhi": ["DEL"], "Kolkata": ["CCU"],
+    "Hyderabad": ["HYD"], "Ahmedabad": ["AMD"], "Chennai": ["MAA"]
+  },
+  "abroad": {
+    "Dubai": ["DXB"], "Abu Dhabi": ["AUH"], "Singapore": ["SIN"], "Bangkok": ["BKK"], "Phuket": ["HKT"], "Bali": ["DPS"],
+    "Kuala Lumpur": ["KUL"], "Maldives": ["MLE"], "Sri Lanka": ["CMB"], "Nepal": ["KTM"], "Vietnam": ["SGN", "HAN"],
+    "Japan": ["NRT", "KIX"], "South Korea": ["ICN"], "Hong Kong": ["HKG"], "London": ["LHR"], "Paris": ["CDG"],
+    "Europe (anywhere)": ["LHR", "CDG", "FRA", "AMS", "FCO"], "USA (anywhere)": ["JFK", "SFO", "EWR"],
+    "Australia (anywhere)": ["SYD", "MEL"]
+  }
+}

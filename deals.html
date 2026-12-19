@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>All deals: Travel Deal Alerts</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>All deals we found</h1>
+<p class="muted" id="updated">Loading…</p>
+<p><a href="index.html">← Get alerts by email</a></p></header>
+<main>
+<form id="filters" class="filters" onsubmit="return false">
+<label class="small">From<select name="from" id="from"><option value="">All cities</option></select></label>
+<label class="small">Where<select name="where"><option value="">India and abroad</option><option value="india">India</option><option value="abroad">Abroad</option></select></label>
+<label class="small">Place or airport<input name="q" type="search" placeholder="e.g. Goa, Dubai, TBS" autocomplete="off"></label>
+<label class="small">Month<select name="month" id="month"><option value="">Any month</option></select></label>
+<label class="small">Up to (₹)<input name="max" type="number" inputmode="numeric" min="0" step="500" placeholder="Any price"></label>
+<label class="small">Trip<select name="trip"><option value="">Return or one way</option><option value="return">Return</option><option value="oneway">One way</option></select></label>
+<label class="small">Sort<select name="sort"><option value="saving">Biggest saving</option><option value="price">Cheapest</option><option value="date">Soonest trip</option><option value="new">Newest find</option></select></label>
+<button type="button" id="clear" class="link">Clear</button>
+</form>
+<p id="count" class="muted"></p>
+<div id="list" class="deals"></div>
+</main>
+<footer>Prices are what Google Flights showed when we found them and change fast: check before you book. We don't sell
+tickets; the button opens Google Flights. Free while we test.</footer>
+<script src="deals.js"></script>
+</body></html>
