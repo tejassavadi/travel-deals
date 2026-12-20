@@ -21,7 +21,11 @@
 <label class="small" id="otherbox" hidden>Your city or nearest airport (outside India)<input name="other_base" maxlength="60" placeholder="e.g. San Francisco (SFO)"></label>
 <label class="small">A second city (optional)<select name="extra_base" id="extra_base"></select></label></fieldset>
 <fieldset><legend>2. Where to? <span class="muted">(tap any; none = anywhere cheap)</span></legend>
-<h3>India</h3><div class="chips" id="india"></div><h3>Abroad</h3><div class="chips" id="abroad"></div></fieldset>
+<h3>India</h3><div class="chips" id="india"></div><h3>Abroad</h3><div class="chips" id="abroad"></div>
+<h3>Anywhere else</h3><div class="chips" id="own"></div>
+<button type="button" id="addplace" class="link">+ Add anything else (any city or airport, like Hubli or Belgaum)</button>
+<div id="placebox" hidden><label class="small">Type a city, airport or its code<input id="placeq" type="search" maxlength="40" autocomplete="off" placeholder="e.g. Hubli, Belagavi, Kolhapur, Tbilisi"></label>
+<div class="chips" id="placehits"></div><p class="muted" id="placemsg"></p></div></fieldset>
 <fieldset><legend>3. When? <span class="muted">(optional)</span></legend>
 <div id="ranges"></div>
 <button type="button" id="addrange" class="link">+ Add a date range (up to 3)</button>

@@ -40,6 +40,67 @@
   });
   $("home_base").onchange = function () { $("otherbox").hidden = this.value !== "OTHER"; };
 
+  // "Add anything else" (owner, 20 Dec 2026: any destination, small airports too, e.g. Mumbai to Hubli or Belgaum):
+  // search every airport (airports.json, loaded on first use: "CODE|City|Country|old names"), add it as "City (CODE)"
+  var airports = null, MAX_OWN = 10;
+  function own(name) { return /^[^,()]{1,60} \([A-Z]{3}\)$/.test(name); }
+  function ownCount() { return Object.keys(chosen).filter(own).length; }
+  function addOwn(code, city) {
+    var name = city.replace(/[,()]/g, " ").replace(/\s+/g, " ").trim() + " (" + code + ")";
+    if (chosen[name]) { $("placemsg").textContent = name + " is already added."; return; }
+    if (ownCount() >= MAX_OWN) { $("placemsg").textContent = "You can add up to " + MAX_OWN + " places of your own."; return; }
+    chosen[name] = true;
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "chip"; b.setAttribute("aria-pressed", "true");
+    b.textContent = name + " ✕"; b.title = "Tap to remove";
+    b.onclick = function () { delete chosen[name]; b.parentNode.removeChild(b); };
+    $("own").appendChild(b);
+    $("placeq").value = ""; $("placehits").textContent = "";
+    $("placemsg").textContent = "Added " + name + ". Add another, or carry on below.";
+    window.tdaTrack("add-place", { code: code });
+  }
+  function hits(q) {
+    q = q.toLowerCase();
+    var up = q.toUpperCase(), out = [];
+    airports.forEach(function (row, i) {
+      var f = row.split("|"), city = f[1].toLowerCase(), alias = (f[3] || "").toLowerCase(), score;
+      if (f[0] === up) score = 0;
+      else if (city.indexOf(q) === 0 || (" " + alias).indexOf(" " + q) >= 0) score = 1;
+      else if (city.indexOf(q) > 0 || f[2].toLowerCase().indexOf(q) === 0) score = 2;
+      else return;
+      out.push([score, i, f]);   // ties: India first, then by city (the file's own order)
+    });
+    return out.sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).slice(0, 8).map(function (x) { return x[2]; });
+  }
+  function showHits() {
+    var q = $("placeq").value.trim(), box = $("placehits");
+    box.textContent = ""; $("placemsg").textContent = "";
+    if (q.length < 2 || !airports) return;
+    var list = hits(q);
+    if (!list.length) { $("placemsg").textContent = "Nothing found. Try the nearest airport's town or its 3-letter code."; return; }
+    list.forEach(function (f) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "chip"; b.textContent = "+ " + f[1] + ", " + f[2] + " (" + f[0] + ")";
+      b.onclick = function () { addOwn(f[0], f[1]); };
+      box.appendChild(b);
+    });
+  }
+  $("addplace").onclick = function () {
+    $("placebox").hidden = false; $("placeq").focus();
+    if (airports) return;
+    $("placemsg").textContent = "Loading the airport list…";
+    fetch("airports.json").then(function (r) { return r.json(); })
+      .then(function (a) { airports = a; $("placemsg").textContent = ""; showHits(); })
+      .catch(function () { $("placemsg").textContent = "Could not load the airport list. Check your connection and tap again."; });
+  };
+  $("placeq").oninput = showHits;
+  $("placeq").onkeydown = function (ev) {   // Enter adds the first match, never sends the form
+    if (ev.key !== "Enter") return;
+    ev.preventDefault();
+    var first = $("placehits").querySelector("button");
+    if (first) first.click();
+  };
+
   // the best few deals, each a link into the full list (deals.html) filtered to that place
   fetch("deals.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (j) {
     var list = (j.deals || []).slice().sort(function (a, b) { return b.pct - a.pct; }).slice(0, 6), box = $("deals");
