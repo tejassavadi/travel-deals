@@ -64,9 +64,8 @@
     var dates = b.date_ranges.filter(function (r) { return r.from || r.to; }).map(function (r) { return r.from + " to " + (r.to || r.from); });
     return ["email: " + b.email, "home: " + home, "second city: " + (b.extra_base || "-"),
       "places: " + (b.places.join(", ") || "anywhere cheap"), "dates: " + (dates.join("; ") || "any"),
-      "trip length: " + (b.trip_length || "any"), "cabin: " + b.cabin, "name: " + (b.name || "-"),
-      "whatsapp: " + (b.phone || "-"), "would pay: " + (PAY[b.would_pay] || "-"),
-      "consent: yes, " + new Date().toISOString(), "form: v2"].join("\n");
+      "trip length: " + (b.trip_length || "any"), "cabin: " + b.cabin, "would pay: " + (PAY[b.would_pay] || "-"),
+      "consent: yes, " + new Date().toISOString(), "form: v3"].join("\n");   // read back by tda/members.py parse_signup
   }
   function check(b) {
     if (!EMAIL.test(b.email)) return "Please enter a valid email address.";
@@ -84,7 +83,7 @@
     var body = {
       home_base: v("home_base"), other_base: v("other_base"), extra_base: v("extra_base"), places: Object.keys(chosen),
       date_ranges: ranges, trip_length: v("trip_length"), cabin: f.elements.cabin.value, email: v("email").toLowerCase(),
-      name: v("name"), phone: v("phone"), would_pay: f.elements.would_pay.value, consent: f.elements.consent.checked
+      would_pay: f.elements.would_pay.value, consent: f.elements.consent.checked   // only the email: no name or phone (owner, 19 Dec 2026)
     };
     var bad = check(body);
     if (bad) { $("err").textContent = bad; return; }
