@@ -60,9 +60,23 @@
     (g.sweet_spots || []).forEach(function (s) {
       var li = el("li"); li.appendChild(el("b", null, s.title));
       li.appendChild(document.createTextNode(": " + s.points + (s.cash_note ? ", " + s.cash_note : "") + ". " + s.why));
+      var need = G.pointsNeeded(s.points), bp = G.buyPrice(s.program, g);
+      if (need && bp) li.appendChild(el("div", "small", "To buy " + need.toLocaleString("en-IN") + " points: about " + G.rupees(need * bp.inr) +
+        (bp.row.kind === "sale" ? " in the sale until " + G.day(bp.row.ends) : " at the normal price") + ", plus the award's taxes."));
       var src = el("div", "muted small", (progs[s.program] || {}).name + " · " + G.basis(s) + " · "); src.appendChild(G.link(s.source, "source"));
       li.appendChild(src); $("spots").appendChild(li);
     });
+
+    var sales = G.liveSales(g), ul = $("sales");
+    if (!sales.length) ul.appendChild(el("li", "muted", "No points sale on our list is running today."));
+    sales.forEach(function (b) {
+      var li = el("li"); li.appendChild(el("b", null, (progs[b.program] || {}).name + ": "));
+      li.appendChild(document.createTextNode(b.what + ", until " + G.day(b.ends) + ". About " + G.rupees(G.inr(b, g) * 1000) + " per 1,000 points" +
+        (b.currency === "USD" ? " (US$" + (b.price_per_point * 1000).toFixed(2) + ")" : "") + (b.max_points ? ". Limit: " + b.max_points : "") + "."));
+      var src = el("div", "muted small", G.basis(b) + " · "); src.appendChild(G.link(b.source, "source")); li.appendChild(src);
+      ul.appendChild(li);
+    });
+    if ((g.fx || {}).usd_inr) $("fx").textContent = "Rupee prices use US$1 = ₹" + g.fx.usd_inr + " (RBI reference rate, " + G.day(g.fx.as_of) + "); your card adds its own exchange fee.";
 
     var tb = $("alliances").querySelector("tbody");
     ALLIANCES.concat(["none"]).forEach(function (al) {

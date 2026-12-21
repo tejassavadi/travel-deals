@@ -31,6 +31,7 @@ window.TDA_PLANS = [
   { id: "elite", name: "Elite", price: 5000, per: "About ₹417 a month", top: true,
     has: ["Everything in Plus", "Business class deals from your city",
       "Pay with points on every deal: the programmes that book its airline and the cards that feed them",
-      "The points guide: rates for 10 Indian banks' cards, step-by-step moves, best uses from India"],
-    later: ["Premium economy deals", "First look: Elite alerts go out first"] }
+      "The points guide: rates for 10 Indian banks' cards, step-by-step moves, best uses from India",
+      "Points sales on now, and whether buying points beats the cash fare"],
+    later: ["Premium economy deals", "First look: Elite alerts go out first", "Seats for points on your routes"] }
 ];

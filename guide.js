@@ -33,7 +33,7 @@
   function rate(t, on) { var r = ratio(t, on); return r[0] + " : " + r[1]; }
   // "Read on the bank's or programme's own page" vs "from a card blog": every number says which (never a guess as fact)
   function basis(x) {
-    return x.verified ? "read on the official page, " + day(x.as_of) : "from a card blog, " + day(x.as_of) + ": check the bank's page first";
+    return x.verified ? "read on the official page, " + day(x.as_of) : "from a blog, " + day(x.as_of) + ": check the " + (x.bank ? "bank's" : "programme's") + " page first";
   }
 
   function load() {
@@ -77,6 +77,58 @@
       var ra = ratio(a), rb = ratio(b);
       return rb[1] / rb[0] - ra[1] / ra[0];
     });
+  }
+
+
+  // Buying points (config/points.toml [[buy_points]]): a live sale or the standard price, in rupees a point
+  var EUROPE = ["United Kingdom", "France", "Germany", "Netherlands", "Italy", "Spain", "Portugal", "Switzerland",
+    "Austria", "Belgium", "Luxembourg", "Ireland", "Denmark", "Norway", "Sweden", "Finland", "Iceland", "Poland",
+    "Czechia", "Czech Republic", "Greece", "Malta", "Cyprus", "Hungary", "Croatia", "Romania", "Moldova", "Turkey"];
+  function inr(row, g) { return row.price_per_point * (row.currency === "USD" ? ((g.fx || {}).usd_inr || 0) : 1); }
+  function liveSales(g, on) {
+    on = on || today();
+    return (g.buy_points || []).filter(function (b) { return b.kind === "sale" && b.ends >= on && (!b.starts || b.starts <= on); })
+      .sort(function (a, b) { return a.ends < b.ends ? -1 : 1; });
+  }
+  function buyPrice(id, g, on) {
+    var live = liveSales(g, on), rows = (g.buy_points || []).filter(function (b) {
+      return b.program === id && (b.kind === "standard" || live.indexOf(b) >= 0); });
+    if (!rows.length) return null;
+    var best = rows.reduce(function (a, b) { return inr(b, g) < inr(a, g) ? b : a; });
+    return { row: best, inr: inr(best, g) };
+  }
+  function pointsNeeded(text) {
+    var t = String(text || ""); if (/^dynamic/i.test(t)) return null;
+    var m = /(\d{1,3}(?:,\d{2,3})+|\d{4,})/.exec(t); return m ? Number(m[1].replace(/,/g, "")) : null;
+  }
+  function spotFor(d, id, g) {   // a good-value redemption on this deal's route and cabin, for this programme
+    var country = String(d.to_name || "").split(", ").pop();
+    return (g.sweet_spots || []).filter(function (s) {
+      if (s.program !== id || (s.cabin !== (d.cabin || "economy")) || (s.from || []).indexOf(d.from) < 0) return false;
+      return (s.to || []).some(function (t) { return t === d.to || (t === "domestic" && d.india) || (t === "Europe" && EUROPE.indexOf(country) >= 0); });
+    })[0] || null;
+  }
+  function rupees(n) { return "₹" + Math.round(n).toLocaleString("en-IN"); }
+  function buyLine(id, g) {   // "Buying them: sale until 31 Dec, about ₹1,280 per 1,000 (80% bonus)"
+    var bp = buyPrice(id, g); if (!bp) return null;
+    var r = bp.row, e = el("li", "small");
+    e.appendChild(el("b", null, r.kind === "sale" ? "Points sale on now: " : "Buying the points: "));
+    e.appendChild(document.createTextNode((r.kind === "sale" ? r.what + ", until " + day(r.ends) + ". " : "") +
+      "About " + rupees(bp.inr * 1000) + " per 1,000" + (r.currency === "USD" ? " (US$" + (r.price_per_point * 1000).toFixed(2) + ")" : "") + "."));
+    var n = el("span", "muted", " " + basis(r) + " · "); n.appendChild(link(r.source, "source")); e.appendChild(n);
+    return e;
+  }
+  function versus(d, id, g) {   // points against cash for this deal, where a listed redemption fits its route
+    var sp = spotFor(d, id, g), need = sp && pointsNeeded(sp.points), bp = buyPrice(id, g);
+    if (!need || !bp || (d.currency && d.currency !== "INR")) return null;
+    var n = d.ret ? need * 2 : need, cost = n * bp.inr, e = el("li", "small"), least = /\bfrom\b/i.test(sp.points);
+    e.appendChild(el("b", null, "Points or cash? "));
+    e.appendChild(document.createTextNode("This route is " + (least ? "at least " : "about ") + n.toLocaleString("en-IN") + " points" +
+      (d.ret ? " return" : " one way") + " (" + sp.points + "). Bought at " + rupees(bp.inr * 1000) + " per 1,000 that is " +
+      (least ? "at least " : "about ") + rupees(cost) + " plus the award's taxes, against " + rupees(d.price) + " cash: " +
+      (cost >= d.price ? "cash is cheaper." : least ? "points can be cheaper; check the seat's points price first." : "points look cheaper if you find a seat.")));
+    var nn = el("span", "muted", " " + basis(sp) + " · "); nn.appendChild(link(sp.source, "source")); e.appendChild(nn);
+    return e;
   }
 
   // "While you're there": 3-4 things at the deal's destination (Plus)
@@ -124,6 +176,7 @@
         li.appendChild(note);
         ul.appendChild(li);
       });
+      [buyLine(w.p.id, g), versus(d, w.p.id, g)].forEach(function (x) { if (x) ul.appendChild(x); });
       box.appendChild(ul);
       s.appendChild(box);
     });
@@ -137,8 +190,18 @@
   // (deals.json `stays`; a few deals a week on the free search plan). Boutique only where the listing says so.
   function money(n) { return "₹" + Number(n).toLocaleString("en-IN"); }
   window.tdaStays = function (d) {
-    var st = d.stays;
-    if (!st || !(st.items || []).length) return null;
+    var st = d.stays, place = String(d.to_name || d.to || "").split(", ")[0];
+    if (!st || !(st.items || []).length) {   // no hotel search for this deal yet: a free link to look yourself
+      if (!place) return null;
+      var f = el("section", "guide");
+      var fh = el("h2", null, "Stays for these dates"); fh.appendChild(el("span", "tag", "Plus")); f.appendChild(fh);
+      var fp = el("p", null, "");
+      fp.appendChild(link("https://www.google.com/travel/search?q=" + encodeURIComponent("hotels in " + place), "Look up hotels in " + place + " on Google Hotels"));
+      fp.appendChild(document.createTextNode(", and set " + day(d.out) + (d.ret ? " to " + day(d.ret) : "") + " there."));
+      f.appendChild(fp);
+      f.appendChild(el("p", "muted small", "We search stays for a few new deals each day; this one doesn't have them yet."));
+      return f;
+    }
     var s = el("section", "guide");
     var h = el("h2", null, "Stays for these dates"); h.appendChild(el("span", "tag", "Plus")); s.appendChild(h);
     var ul = el("ul", "things");
@@ -156,6 +219,6 @@
     return s;
   };
 
-  window.tdaGuide = { load: load, things: things, points: points, programsFor: programsFor, transfersTo: transfersTo,
+  window.tdaGuide = { liveSales: liveSales, buyPrice: buyPrice, pointsNeeded: pointsNeeded, inr: inr, rupees: rupees, load: load, things: things, points: points, programsFor: programsFor, transfersTo: transfersTo,
     rate: rate, ratio: ratio, basis: basis, day: day, el: el, link: link };
 })();
