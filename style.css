@@ -170,7 +170,7 @@ h3.grp{font-size:14px;margin:12px 0 6px;color:var(--soft)}
 .top{list-style:none;padding:0;margin:0}
 .votes{margin-top:10px;font-size:14px}.vote{font-size:18px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;margin-left:6px;cursor:pointer;min-height:40px}
 [hidden]{display:none!important}
-.logo circle{fill:var(--accent)}.logo path{fill:var(--accentink)}
+
 /* the colour switcher: only in a private preview (config.js preview: true) */
 .swatches{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:9;display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:center;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 10px;box-shadow:0 8px 24px rgba(0,0,0,.2);font-size:14px;max-width:calc(100% - 24px)}
 .swatches button{border:2px solid transparent;border-radius:999px;padding:6px 12px;min-height:40px;cursor:pointer;font:inherit;font-weight:600;color:#fff}
