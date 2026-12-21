@@ -18,7 +18,7 @@
     "bangkok": {"by": "Alejandro Cartagena", "page": "orange-temples-during-daytime-B64B6-kAWlw", "alt": "Temple roofs in Bangkok", "place": "Bangkok"},
     "bangkok-tuktuk": {"by": "Florian Wehde", "page": "two-auto-rickshaw-on-the-street--y3sidWvDxg", "alt": "Tuk-tuks under neon signs in Bangkok's Chinatown", "place": "Bangkok"},
     "beach-golden": {"by": "Sean Oulashin", "page": "seashore-during-golden-hour-KMn4VEeEPR8", "alt": "Waves on a sandy beach at golden hour", "place": "A beach"},
-    "bucharest": {"by": "Alex Stavrică", "page": "brown-concrete-building-near-river-during-daytime-tf0rtCMlQ-4", "alt": "A grand old building on the Dâmbovița river, Bucharest", "place": "Bucharest"},
+    "bucharest": {"by": "Alex Stavrică", "page": "brown-concrete-building-near-river-during-daytime-tf0rtCMlQ-4", "alt": "The Palace of Justice on the Dâmbovița river, Bucharest", "place": "Bucharest"},
     "capetown": {"by": "kylefromthenorth", "page": "clifton-beach-and-twelve-apostles-mountains-UrhglJ-2Q8M", "alt": "Clifton beach below the Twelve Apostles, Cape Town", "place": "Cape Town"},
     "cappadocia": {"by": "Timur Garifov", "page": "hot-air-balloons-on-the-sky-during-daytime-p2RbLnqWPVY", "alt": "Hot air balloons over Cappadocia", "place": "Cappadocia"},
     "china-wall": {"by": "Hanson Lu", "page": "great-wall-of-china-china-_8EFj6ISA08", "alt": "The Great Wall of China on a ridge in autumn", "place": "China"},
@@ -29,7 +29,7 @@
     "europe-houses": {"by": "Oona Ahonen", "page": "a-row-of-buildings-WgSfhO5FlxM", "alt": "Old town houses in warm evening light", "place": "Europe"},
     "goa-beach": {"by": "alexey turenkov", "page": "blue-body-of-water-under-sunny-sky-bWJiSZjIgTM", "alt": "Turquoise sea and a palm-lined beach in Goa", "place": "Goa"},
     "goa-huts": {"by": "Sumit Sourav", "page": "beach-huts-and-palm-trees-eSRtxPd9q1c", "alt": "Colourful beach huts under palm trees in Goa", "place": "Goa"},
-    "hangzhou": {"by": "Luobing", "page": "a-building-sitting-on-top-of-a-lake-next-to-a-forest-42Ah4zCgT-w", "alt": "A pavilion on West Lake, Hangzhou", "place": "Hangzhou"},
+    "hangzhou": {"by": "Luobing", "page": "a-building-sitting-on-top-of-a-lake-next-to-a-forest-42Ah4zCgT-w", "alt": "A pavilion by West Lake, Hangzhou", "place": "Hangzhou"},
     "hongkong": {"by": "Manson", "page": "hong-kong-skyline-across-victoria-harbour-4vf1KEkD7Gc", "alt": "Hong Kong's skyline across Victoria Harbour", "place": "Hong Kong"},
     "jabalpur": {"by": "Ankit Dandhare", "page": "red-boat-on-body-of-water-near-brown-rock-formation-during-daytime-AwF_P5BiJno", "alt": "A boat between the marble rocks of Bhedaghat, Jabalpur", "place": "Jabalpur"},
     "jaipur": {"by": "Aditya Siva", "page": "men-riding-decorated-horses-past-hawa-mahal-6rDbvXzIVpQ", "alt": "Decorated horses passing Hawa Mahal, Jaipur", "place": "Jaipur"},
@@ -48,7 +48,7 @@
     "lagoon": {"by": "Cris Tagupa", "page": "aerial-photo-of-body-of-water-between-mountains-9ZXHUr5aCwM", "alt": "A lagoon between limestone islands, Philippines", "place": "The Philippines"},
     "london": {"by": "Charles Postiaux", "page": "tower-bridge-and-london-skyscrapers-Q6UehpkBSnQ", "alt": "Tower Bridge over the Thames, London", "place": "London"},
     "luxembourg": {"by": "Tobias Reich", "page": "grund-district-cityscape-in-luxembourg-Fo-g4x9Ap_0", "alt": "The Grund district on the Alzette river, Luxembourg City", "place": "Luxembourg City"},
-    "mogadishu": {"by": "Mohamed Abukar", "page": "cityscape-with-historic-building-and-lush-trees-RUBQviNc0ko", "alt": "Hamar Weyne's old buildings, Mogadishu", "place": "Mogadishu"},
+    "mogadishu": {"by": "Mohamed Abukar", "page": "cityscape-with-historic-building-and-lush-trees-RUBQviNc0ko", "alt": "Mogadishu from above, with the old cathedral in Hamar Weyne", "place": "Mogadishu"},
     "munich": {"by": "ian kelsall", "page": "aerial-view-of-city-buildings-during-sunset-MEUvVqkU3QI", "alt": "Munich's old town at sunset", "place": "Munich"},
     "munnar": {"by": "Navi", "page": "tea-plantations-on-rolling-hills-nZniGS757fY", "alt": "Tea hills at sunset", "place": "Tea country"},
     "nepal": {"by": "Sebastian Pena Lambarri", "page": "buddhist-stupa-before-himalayan-peaks-Wj9ELwGXa6c", "alt": "A stupa with prayer flags below Himalayan peaks", "place": "Nepal"},
@@ -82,7 +82,8 @@
   // A deal shows a photo only when the photo is of that destination itself, a city or a landmark in it (owner,
   // 21 Dec 2026: "The latest image you sent still had photos which is not matching to city"). No country or kind-of-
   // place stand-ins: a place without its own photo keeps the drawn scene (site) or its name on a band (email). Every
-  // photo's location was checked on its Unsplash page. Photos kept but not mapped (Japan, Sri Lanka, Seychelles ...)
+  // photo's location was checked on its Unsplash page, and each file was opened and looked at on the live site
+  // (21 Dec 2026). Bhedaghat's marble rocks are 20 km out of Jabalpur, so Jabalpur has no photo of its own yet. Photos kept but not mapped (Japan, Sri Lanka, Seychelles ...)
   // show a place near, not at, an airport we search; they stay credited for later use.
   var BY_CODE = {
     "goa-beach goa-huts": "GOI GOX",
@@ -92,7 +93,6 @@
     "ladakh-leh": "IXL",
     "kashmir-lake": "SXR",
     "varanasi varanasi-aarti": "VNS",
-    "jabalpur": "JLR",
     "dubai": "DXB DWC",
     "bangkok bangkok-tuktuk": "BKK DMK",
     "singapore singapore-gardens": "SIN",
@@ -126,6 +126,7 @@
     "newyork": "JFK EWR LGA",
     "sydney": "SYD"
   };
+  var V = "?v=20261221d";   // a new picture under an old name must not come from a browser's cache
   var code2 = {};
   Object.keys(BY_CODE).forEach(function (k) { BY_CODE[k].split(" ").forEach(function (c) { code2[c] = k; }); });
   function pick(list, code, used) {   // the same place gets the same photo; a photo already on the page is skipped
@@ -145,7 +146,7 @@
     var name = pick(list, code, used), p = P[name];
     if (!p) return null;
     if (used) used[name] = true;
-    return { name: name, src: "img/" + name + ".webp", alt: p.alt, by: p.by, place: p.place, link: "https://unsplash.com/photos/" + p.page };
+    return { name: name, src: "img/" + name + ".webp" + V, alt: p.alt, by: p.by, place: p.place, link: "https://unsplash.com/photos/" + p.page };
   };
   window.TDA_PHOTOS = P;
 })();
