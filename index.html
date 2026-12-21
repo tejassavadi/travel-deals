@@ -4,54 +4,152 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Travel Deal Alerts: cheap flights from your city</title>
+<title>Pravasa Club: cheap flights from your city</title>
+<meta name="claude:search" content="The home page of Pravasa Club, a flight deal club for travellers in India: it watches fares from your home city and emails you when a price drops well below normal. It shows this week's deals as boarding-pass cards, how it works, four plans from free to Elite, what comes at launch and a FAQ. Similar to Going (Scott's Cheap Flights).">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#fbf7f2">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Pravasa">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><h1>Cheap flights, found for you</h1>
-<p>We watch fares from your city, India and abroad, and email you only when a price is well below normal.</p></header>
-<main>
-<section><h2>This week's best deals</h2><ul id="deals" class="top"><li class="muted">Loading…</li></ul>
-<p><a class="all" id="all" href="deals.html">See all the deals we found, and search them →</a></p></section>
-<section>
-<h2>Get alerts <span class="tag">Free while we test</span></h2>
-<form id="f" novalidate>
-<fieldset><legend>1. Your home city</legend>
-<select name="home_base" id="home_base" required></select>
-<label class="small" id="otherbox" hidden>Your city or nearest airport (outside India)<input name="other_base" maxlength="60" placeholder="e.g. San Francisco (SFO)"></label>
-<label class="small">A second city (optional)<select name="extra_base" id="extra_base"></select></label></fieldset>
-<fieldset><legend>2. Where to? <span class="muted">(tap any; none = anywhere cheap)</span></legend>
-<h3>India</h3><div class="chips" id="india"></div><h3>Abroad</h3><div class="chips" id="abroad"></div>
-<h3>Anywhere else</h3><div class="chips" id="own"></div>
-<button type="button" id="addplace" class="link">+ Add anything else (any city or airport, like Hubli or Belgaum)</button>
-<div id="placebox" hidden><label class="small">Type a city, airport or its code<input id="placeq" type="search" maxlength="40" autocomplete="off" placeholder="e.g. Hubli, Belagavi, Kolhapur, Tbilisi"></label>
-<div class="chips" id="placehits"></div><p class="muted" id="placemsg"></p></div></fieldset>
-<fieldset><legend>3. When? <span class="muted">(optional)</span></legend>
-<div id="ranges"></div>
-<button type="button" id="addrange" class="link">+ Add a date range (up to 3)</button>
-<label class="small">Trip length<select name="trip_length"><option value="">Any</option><option value="weekend">Weekend</option>
-<option value="week">About a week</option><option value="two_weeks">Two weeks</option></select></label></fieldset>
-<fieldset><legend>4. Cabin</legend>
-<label class="radio"><input type="radio" name="cabin" value="economy" checked> Economy</label>
-<label class="radio"><input type="radio" name="cabin" value="business"> Business</label>
-<label class="radio"><input type="radio" name="cabin" value="both"> Both</label></fieldset>
-<fieldset><legend>5. Your email</legend>
-<label>Email <input type="email" name="email" autocomplete="email" required></label></fieldset>
-<fieldset><legend>6. Plan</legend>
-<p>Free while we test. Would you pay for this, one day?</p>
-<label class="radio"><input type="radio" name="would_pay" value="0"> No, not really</label>
-<label class="radio"><input type="radio" name="would_pay" value="499"> ₹499 a year</label>
-<label class="radio"><input type="radio" name="would_pay" value="999"> ₹999 a year</label>
-<label class="radio"><input type="radio" name="would_pay" value="1999"> ₹1,999 a year</label></fieldset>
-<fieldset><legend>7. Agree</legend>
-<label class="radio"><input type="checkbox" name="consent" required> Send me deal emails, at most one a day. I am 18 or over.</label>
-<p class="notice">We keep only your email and the choices above, to send you deals that fit them. No cookies, no tracking of you, never shared or sold. Every email has a stop link; stopping deletes your details. <a href="privacy.html">Privacy</a></p></fieldset>
-<p id="err" class="err" role="alert"></p>
-<button type="submit" class="go">Sign me up</button>
-</form></section>
-</main>
-<footer>Prices change fast: check before you book. This is a test; nothing is booked through us. · <a href="privacy.html">Privacy</a></footer>
+<header class="nav"><div class="wrap">
+<a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#ff5b3a"/><path d="M7 18l18-7-6 13-3-5-5 2z" fill="#fff"/></svg>Pravasa Club</a>
+<nav><a href="#how">How it works</a><a href="deals.html">Deals</a><a href="#plans">Plans</a><a href="#faq">FAQ</a><a class="cta" href="join.html">Join free</a></nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+<div class="pitch">
+<p class="kicker">Invite only · free for your first year</p>
+<h1>Cheap flights from your city, the day they appear</h1>
+<p class="lede">We watch fares from Bengaluru, Mumbai, Delhi and tier 2 cities every day, and write to you only when a price falls well below normal. You book directly with the airline.</p>
+<div class="btns"><a class="btn dark" href="join.html">Join free</a><a class="btn ghost" href="deals.html">See this week's deals</a></div>
+</div>
+<div class="herocard" id="hero"></div>
+</div></section>
+
+<section class="facts" aria-label="Plain facts"><div class="wrap">
+<div class="fact"><b>We don't sell tickets.</b> We never take payment for flights or a commission. Our links open Google Flights on purpose, so you see the live fare for yourself, then you book with the airline or a site you trust.</div>
+<div class="fact"><b>What a deal means.</b> A fare at least 30% below the usual price. The usual price is Google's own usual price for those dates where Google gives one, otherwise the median of the fares we saw for that route and travel month. Every deal says which, with a 30-day price chart and when we last checked.</div>
+<div class="fact"><b>Free for your first year.</b> Invite only, so members are people who travel. <a href="past.html">Every deal from the last 90 days</a> is public, so you can judge us first.</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<p class="sentence" id="sentence">This week we found fares well below their usual price from your cities. <a href="deals.html">See them all</a>.</p>
+</div></section>
+
+<section class="band alt" id="how"><div class="wrap">
+<h2>How it works</h2>
+<p class="soft">Booking sites wait for you to search. We search for you, every day, and only speak up when it's worth it.</p>
+<div class="steps">
+<div class="step"><span class="n">One</span><h3>Tell us where you fly from</h3><p class="soft">Your home city, the places you dream about and when you can travel. Any airport counts, tier 2 cities too.</p></div>
+<div class="step"><span class="n">Two</span><h3>We watch the fares</h3><p class="soft">Twice a day we compare today's prices with what each route normally costs, India and abroad, and check every big drop.</p></div>
+<div class="step"><span class="n">Three</span><h3>You get an email and book</h3><p class="soft">One email a day at most, only with deals that fit you. Tap through to Google Flights and book with the airline or any site you like.</p></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Postcards from this week</h2>
+<p class="soft">A few of the fares we found in the last 7 days. Members get them the day we find them.</p>
+<div class="grid3" id="deals"></div>
+<a class="more" id="all" href="deals.html">See every deal we found, and search them</a>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>Stays worth the trip</h2>
+<p class="soft">At launch, Plus and Elite members also hear when stays like these fall well below their usual rate.</p>
+<div class="stays">
+<figure class="stay"><img src="img/stay-udaipur-pool.webp" alt="A palace hotel pool at sunset near Udaipur" width="800" height="480" loading="lazy" decoding="async"><figcaption><b>Palace pools in Udaipur</b><span>Photo: Mufaddal Photowala / Unsplash</span></figcaption></figure>
+<figure class="stay"><img src="img/stay-heritage-pool.webp" alt="A heritage hotel's pool in Rajasthan" width="800" height="480" loading="lazy" decoding="async"><figcaption><b>Heritage havelis in Rajasthan</b><span>Photo: Ish Consul / Unsplash</span></figcaption></figure>
+<figure class="stay"><img src="img/stay-jaisalmer-fort.webp" alt="A terrace table looking over Jaisalmer fort" width="800" height="480" loading="lazy" decoding="async"><figcaption><b>Fort-view terraces in Jaisalmer</b><span>Photo: Hotel Lal Garh Fort and Palace / Unsplash</span></figcaption></figure>
+<figure class="stay"><img src="img/stay-maldives.webp" alt="Water villas on a Maldives island" width="800" height="480" loading="lazy" decoding="async"><figcaption><b>Water villas in the Maldives</b><span>Photo: Rayyu Maldives / Unsplash</span></figcaption></figure>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Is this for you?</h2>
+<div class="fit">
+<div class="fitcol"><h3>Your dates are fixed</h3><p>Use Google Flights or Skyscanner. They're free and excellent when you already know where and when. You don't need us for that, and we'd rather say so.</p></div>
+<div class="fitcol yes"><h3>You're flexible</h3><p>That's us. We watch every route from your airport, tier 2 cities too, twice a day, and only write when a fare drops well below its usual price. You don't have to search.</p></div>
+</div>
+</div></section>
+
+<section class="band alt" id="promise"><div class="wrap">
+<h2>Our promise</h2>
+<ul class="promise">
+<li><b>Free for your first year.</b> Every feature, no card asked. Before the year ends we email you, and nothing renews by itself.</li>
+<li><b>Every email tells you what we've sent you so far:</b> how many deals, how far below the usual price, and the biggest gap. Once a month you get the list of every deal from your airport and how long each lasted. You decide if it's worth it.</li>
+<li><b>No paid influencers, no made-up reviews.</b> No "someone just booked this" banners, and no old fares in our ads.</li>
+<li><b>No fake urgency.</b> No countdown timers, no "3 seats left". If a deal is gone, we say so.</li>
+</ul>
+</div></section>
+
+<section class="band alt" id="tip"><div class="wrap">
+<h2>Saved money? Leave a tip</h2>
+<p class="soft">Everything is free for your first year. If a deal saved you money and you'd like to say thanks, you'll be able to leave a tip of any amount here. Tips are never needed and change nothing about what you get.</p>
+<p><button type="button" class="btn dark" disabled>Tips open once our company is registered</button></p>
+</div></section>
+
+<section class="band ink" id="plans"><div class="wrap">
+<h2>Plans, after your free year</h2>
+<p class="soft">One flight deal usually pays for a whole year. Prices are per year, by where you live.</p>
+<div class="chips regions" id="regions" role="group" aria-label="Prices for"></div>
+<div class="plans" id="plancards"></div>
+<p class="testnote">After your free year, these are the plans, and paying is your choice: you can stay on Free. We email you before the year ends; nothing renews by itself and nobody is charged without choosing a plan.</p>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>Coming at launch</h2>
+<p class="soft">What we are building for the public launch, next month.</p>
+<div class="grid3">
+<div class="feature"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 32V14l14-8 14 8v18H6zm8 0v-8h12v8M12 16h4v4h-4zm12 0h4v4h-4z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg><h3>Hotels and boutique stays</h3><p class="soft">Hotel prices well below their usual rate in the places you pick, from city hotels to heritage homestays.</p></div>
+<div class="feature"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="6" width="26" height="24" rx="5" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M7 19h26M13 30l-3 5M27 30l3 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="13" cy="25" r="2" fill="currentColor"/><circle cx="27" cy="25" r="2" fill="currentColor"/></svg><h3>Buses and trains for the last stretch</h3><p class="soft">For towns with no airport: the best bus or train from the nearest cheap flight, so the whole trip is cheaper.</p></div>
+<div class="feature"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="9" width="32" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M4 16h32M9 25h8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><h3>Cards and points</h3><p class="soft">Bank offers that cut a fare, and the points sweet spots that turn card rewards into business seats.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="who"><div class="wrap">
+<h2>Who we are</h2>
+<p>Pravasa Club is being set up under Gandharv, a company being registered in India. Everyone who gets in is free for the first year.</p>
+<p class="muted">WhatsApp support starts at launch. Until then, reply to any of our emails and we read every one.</p>
+</div></section>
+
+<section class="band" id="faq"><div class="narrow">
+<h2>Questions</h2>
+<details><summary>Is this a scam?</summary><p>No. We never take payment for flights or ask for card details for a ticket. Every deal shows the usual price and when we found it, and every deal from the last 90 days is on the <a href="past.html">past deals page</a>, so you can judge for yourself before you pay anything.</p></details>
+<details><summary>Why pay when Google Flights is free?</summary><p>If your dates are fixed, don't: Google Flights is great for that. We are for when you are flexible. We watch every route from your airport every day and only write when a fare is well below its usual price, so you don't have to search.</p></details>
+<details><summary>How do you work out the usual price?</summary><p>Where Google gives a usual price for those dates, we use Google's. Otherwise it is the median of the fares we saw for that route and travel month. Each deal says which one it used, and its chart shows the lowest fare we saw each day for the last 30 days, with the usual price as a line. We never cross out a price the chart doesn't back up. If you find it cheaper on the same dates, reply to our email and we'll correct the deal.</p></details>
+<details><summary>The price was higher when I clicked.</summary><p>Deal fares often have few seats and can go within hours. Each deal shows when we last checked it, and the button opens a page that tells you before you go to Google Flights. If it's gone, we say so.</p></details>
+<details><summary>How do you find these fares?</summary><p>Our software checks fares from each home city twice a day, using Google Flights' data, and compares every price with what that route usually costs. Only drops of about 30% or more become deals, and the biggest ones are checked by hand before they go out.</p></details>
+<details><summary>Do I book through you?</summary><p>No. We don't sell tickets or take a cut. Each deal opens Google Flights, and you book with the airline or any site you trust.</p></details>
+<details><summary>Why can't MakeMyTrip or Goibibo do this?</summary><p>They could, but it doesn't suit how they earn. Booking sites are paid per ticket they sell, so they want you to search and book with them now, whatever the price. Their fare alerts watch one route you set yourself. A deal club works only for you: it watches routes you never thought to check, stays quiet until a price is truly low, and lets you book wherever it's cheapest, often the airline itself.</p></details>
+<details><summary>How fast do prices change?</summary><p>Very fast. The best fares often last hours or a day or two, which is why members get them the day we find them. Always check the price before you pay.</p></details>
+<details><summary>Can I choose tier 2 cities?</summary><p>Yes. Add any city with an airport when you join, as your home or as a place you want to go. Up to 10 places of your own.</p></details>
+<details><summary>What happens to my email?</summary><p>We keep your email and the choices you tick, only to send you deals. No cookies, no ads, never sold or shared. Every email has a stop link, and stopping deletes your details. <a href="privacy.html">Privacy</a></p></details>
+<details><summary>Is it really free?</summary><p>Yes. Everyone who gets in is free for their first year, every feature, with no card asked. After that the plans above are your choice, and you can stay on Free. We email you before the year ends; nothing renews by itself.</p></details>
+<details><summary>Why is it invite only?</summary><p>So the members are people who really travel and want these deals. Each member gets three invite codes for friends. No code? Sign up anyway and you join the waitlist; we let people in every week.</p></details>
+<details><summary>Why do your links open Google Flights?</summary><p>On purpose. Google Flights shows the live fare for the exact dates, so you can check our deal yourself before you book, on the airline's site or any site you trust. We take no commission and sell nothing, so we have no reason to send you anywhere else. What we do is the part Google doesn't: watch every route from your airport every day and tell you when one drops well below normal.</p></details>
+</div></section>
+
+<section class="band alt"><div class="narrow" style="text-align:center">
+<h2>Your next trip, for less</h2>
+<p class="soft">Join free in under a minute.</p>
+<div class="btns" style="justify-content:center"><a class="btn coral" href="join.html">Join free</a></div>
+</div></section>
+
+<nav class="tabs" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="deals.html">Deals</a><a href="index.html#plans">Plans</a><a class="cta" href="join.html">Join free</a></nav>
+<footer class="foot"><div class="wrap">
+<span>Pravasa Club, by Gandharv (being registered in India) · free for the first year, invite only</span>
+<span><a href="deals.html">Deals</a> · <a href="join.html">Join</a> · <a href="past.html">Past deals</a> · <a href="privacy.html">Privacy</a> · <a href="credits.html">Photo credits</a></span>
+<span>Prices change fast: check before you book. Nothing is booked through us.</span>
+</div></footer>
 <script src="config.js"></script>
+<script src="palette.js"></script>
 <script src="stats.js"></script>
-<script src="app.js"></script>
+<script src="plans.js"></script>
+<script src="scenes.js"></script>
+<script src="photos.js"></script>
+<script src="home.js"></script>
 </body></html>

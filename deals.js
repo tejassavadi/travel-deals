@@ -37,13 +37,21 @@
     p.appendChild(el("span", "pct", d.pct + "% less"));
     c.appendChild(p);
     var stops = d.stops_text || (d.stops === 0 ? "nonstop" : d.stops + " stop" + (d.stops > 1 ? "s" : ""));
-    c.appendChild(el("div", "muted", (d.airline ? d.airline + " · " : "") + stops + " · found " + ago(d.found)));
+    c.appendChild(el("div", "muted", (d.airline ? d.airline + " · " : "") + stops + " · found " + ago(d.first_found || d.found) +
+      (d.checked ? " · last checked " + ago(d.checked) : "")));
     if (d.long_wait) c.appendChild(el("div", "note", "⚠ Long wait at a stop: check the times before you book."));
     if (d.note) c.appendChild(el("div", "note", d.note));
     var facts = { deal: key(d), route: d.from + "-" + d.to, pct: d.pct, price: d.price };
-    if (/^https:\/\/www\.google\.com\//.test(d.link || "")) {
-      var a = el("a", "btn", "See it on Google Flights");
-      a.href = d.link; a.target = "_blank"; a.rel = "noopener";
+    if (window.tdaProof) {   // the proof (proof.js, 21 Dec 2026): open, not hidden
+      var more = el("details", "proofbox");
+      more.appendChild(el("summary", null, "Price history and when we checked"));
+      more.addEventListener("toggle", function () { if (more.open && more.children.length === 1) more.appendChild(window.tdaProof(d, all)); }, { once: false });
+      c.appendChild(more);
+    }
+    if (/^https:\/\/www\.google\.com\/travel\//.test(d.link || "")) {
+      // our "still there?" page first (go.html: the last check and, where it is set up, a live one), then Google Flights
+      var a = el("a", "btn", "Check it's still there");
+      a.href = "go.html?" + new URLSearchParams({ d: d.key || key(d) + "-" + (d.cabin || "economy"), src: "site", to: d.link }).toString();   // the key as tda/models.py Query.key
       a.addEventListener("click", function () { window.tdaTrack("deal-click", facts); });
       c.appendChild(a);
     }
@@ -139,4 +147,9 @@
   form.addEventListener("input", function () { show(); searched(); });
   form.addEventListener("change", function () { show(); searched(); });
   $("clear").onclick = function () { form.reset(); show(); };
+  $("more").onclick = function () {   // phones show two filters until this is tapped (style.css, 20 Dec 2026)
+    var open = form.classList.toggle("open");
+    this.setAttribute("aria-expanded", open ? "true" : "false");
+    this.textContent = open ? "Fewer filters" : "More filters";
+  };
 })();

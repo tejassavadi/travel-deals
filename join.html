@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Join: Pravasa Club</title>
+<meta name="claude:search" content="The sign-up page of Pravasa Club, a flight deal club for India: pick your home city, the places you want to go (any airport, even small ones), dates, cabin, your email and the plan you would choose. A one-page form in seven short steps.">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#fbf7f2">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Pravasa">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><div class="wrap">
+<a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#ff5b3a"/><path d="M7 18l18-7-6 13-3-5-5 2z" fill="#fff"/></svg>Pravasa Club</a>
+<nav><a href="index.html#how">How it works</a><a href="deals.html">Deals</a><a href="index.html#plans">Plans</a><a href="index.html#faq">FAQ</a><a class="cta" href="join.html">Join free</a></nav>
+</div></header>
+<main class="page"><div class="narrow">
+<h1>Get deals from your city</h1>
+<p class="soft">Seven quick steps, under a minute. <span class="tag">Free for your first year</span></p>
+<p class="preview" id="previewnote" hidden>Preview: this form sends nothing.</p>
+<form id="f" novalidate>
+<fieldset class="invite"><legend>Invite code</legend>
+<label class="small">If a member gave you a code, type it here<input name="invite" id="invite" maxlength="14" autocomplete="off" autocapitalize="characters" placeholder="PRV-XXXXXX"></label>
+<p class="small muted">We're invite only for now, so members are people who really travel. No code? Sign up anyway: you join the waitlist, and we let people in every week. Everyone who gets in is free for the first year.</p></fieldset>
+<fieldset><legend>1. Your home city</legend>
+<select name="home_base" id="home_base" required></select>
+<label class="small" id="otherbox" hidden>Your city or nearest airport (outside India)<input name="other_base" maxlength="60" placeholder="e.g. San Francisco (SFO)"></label>
+<label class="small">A second city (optional)<select name="extra_base" id="extra_base"></select></label></fieldset>
+<fieldset><legend>2. Where to? <span class="muted">(tap any; none = anywhere cheap)</span></legend>
+<h3 class="grp">India</h3><div class="chips" id="india"></div><h3 class="grp">Abroad</h3><div class="chips" id="abroad"></div>
+<h3 class="grp">Anywhere else</h3><div class="chips" id="own"></div>
+<button type="button" id="addplace" class="link">+ Add anything else (any city or airport, tier 2 cities too)</button>
+<div id="placebox" hidden><label class="small">Type a city, airport or its code<input id="placeq" type="search" maxlength="40" autocomplete="off" placeholder="A city, an airport or its 3-letter code"></label>
+<div class="chips" id="placehits"></div><p class="muted" id="placemsg"></p></div></fieldset>
+<fieldset><legend>3. When? <span class="muted">(optional)</span></legend>
+<div id="ranges"></div>
+<button type="button" id="addrange" class="link">+ Add a date range (up to 3)</button>
+<label class="small">Trip length<select name="trip_length"><option value="">Any</option><option value="weekend">Weekend</option>
+<option value="week">About a week</option><option value="two_weeks">Two weeks</option></select></label></fieldset>
+<fieldset><legend>4. Cabin</legend>
+<label class="radio"><input type="radio" name="cabin" value="economy" checked> Economy</label>
+<label class="radio"><input type="radio" name="cabin" value="business"> Business</label>
+<label class="radio"><input type="radio" name="cabin" value="both"> Both</label></fieldset>
+<fieldset><legend>5. Your email</legend>
+<label>Email <input type="email" name="email" autocomplete="email" required></label></fieldset>
+<fieldset><legend>6. Your plan</legend>
+<p class="notice">Free for your first year. Which plan would you pick after that? It only helps us plan: nobody is charged.</p>
+<div id="planpick"></div></fieldset>
+<fieldset><legend>7. Agree</legend>
+<label class="radio"><input type="checkbox" name="consent" required> Send me deal emails, at most one a day. I am 18 or over.</label>
+<p class="notice">We keep only your email and the choices above, to send you deals that fit them. No cookies, no tracking of you, never shared or sold. Every email has a stop link; stopping deletes your details. <a href="privacy.html">Privacy</a></p></fieldset>
+<p id="err" class="err" role="alert"></p>
+<button type="submit" class="go">Sign me up</button>
+</form></section>
+</div></main>
+<nav class="tabs" aria-label="Main"><a href="index.html">Home</a><a href="deals.html">Deals</a><a href="index.html#plans">Plans</a><a class="cta" href="join.html" aria-current="page">Join free</a></nav>
+<footer class="foot"><div class="wrap">
+<span>Pravasa Club, by Gandharv (being registered in India) · free for the first year, invite only</span>
+<span><a href="deals.html">Deals</a> · <a href="join.html">Join</a> · <a href="past.html">Past deals</a> · <a href="privacy.html">Privacy</a> · <a href="credits.html">Photo credits</a></span>
+<span>Prices change fast: check before you book. Nothing is booked through us.</span>
+</div></footer>
+<script src="config.js"></script>
+<script src="palette.js"></script>
+<script src="stats.js"></script>
+<script src="plans.js"></script>
+<script src="app.js"></script>
+</body></html>

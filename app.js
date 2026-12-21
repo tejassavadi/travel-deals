@@ -9,8 +9,35 @@
     if (cur === "INR") return "₹" + Number(n).toLocaleString("en-IN");
     return (SYM[cur] || cur + " ") + Number(n).toLocaleString("en-US");
   }
+  if ((window.TDA_SIGNUP || {}).preview && $("previewnote")) $("previewnote").hidden = false;
   var EMAIL = /^[^@\s]{1,64}@[^@\s]+\.[^@\s]{2,}$/;
-  var PAY = { "0": "no", "499": "₹499 a year", "999": "₹999 a year", "1999": "₹1,999 a year" };
+  // the plan they would pick (plans.js; owner, 20 Dec 2026), priced for their home region: sent as "would pay: Plus,
+  // ₹2,000 a year" (value "2000") or "would pay: Plus, $50 a year" (value "USD50"); tda/members.py PAY_LABELS reads both
+  var PLANS = window.TDA_PLANS || [], REG = window.TDA_REGIONS || { IN: { currency: "INR", prices: {} } }, PAY = {};
+  var region = ((location.search.match(/[?&]region=([A-Z]{2})/) || [])[1]) || "IN";
+  if (!REG[region]) region = "IN";
+  function priceOf(p, rid) { var r = REG[rid]; return r.prices[p.id] != null ? r.prices[p.id] : p.price; }
+  function payValue(p, rid) { var n = priceOf(p, rid), cur = REG[rid].currency; return !n ? "0" : cur === "INR" ? String(n) : cur + n; }
+  Object.keys(REG).forEach(function (rid) {
+    PLANS.forEach(function (p) { var n = priceOf(p, rid); PAY[payValue(p, rid)] = n ? p.name + ", " + money(n, REG[rid].currency) + " a year" : "Free plan"; });
+  });
+  function drawPlanPick() {
+    var box = $("planpick"), want = (location.search.match(/[?&]plan=([a-z]+)/) || [])[1];
+    if (!box) return;
+    var was = (box.querySelector("input:checked") || {}).id;
+    box.textContent = "";
+    PLANS.forEach(function (p) {
+      var l = document.createElement("label"), i = document.createElement("input"), t = document.createElement("div");
+      l.className = "choice"; i.type = "radio"; i.name = "would_pay"; i.value = payValue(p, region); i.id = "plan-" + p.id;
+      if (was ? was === i.id : p.id === want) i.checked = true;
+      var n = priceOf(p, region);
+      var b = document.createElement("b"); b.textContent = p.name + (n ? ", " + money(n, REG[region].currency) + " a year" : ", free");
+      var d = document.createElement("span"); d.textContent = p.has.concat(p.later).slice(0, 3).join(" · ");
+      t.appendChild(b); t.appendChild(d); l.appendChild(i); l.appendChild(t); box.appendChild(l);
+    });
+  }
+  function regionOf(code) { return (window.TDA_REGION_OF || {})[code] || ""; }
+  drawPlanPick();
   function chip(name, box) {
     var b = document.createElement("button");
     b.type = "button"; b.className = "chip"; b.textContent = name; b.setAttribute("aria-pressed", "false");
@@ -38,7 +65,16 @@
     Object.keys(p.india).forEach(function (n) { chip(n, $("india")); });
     Object.keys(p.abroad).forEach(function (n) { chip(n, $("abroad")); });
   });
-  $("home_base").onchange = function () { $("otherbox").hidden = this.value !== "OTHER"; };
+  $("home_base").onchange = function () {
+    $("otherbox").hidden = this.value !== "OTHER";
+    var r = this.value === "OTHER" ? "" : regionOf(this.value) || "IN";   // a home city abroad prices the plans there
+    if (r && r !== region) { region = r; drawPlanPick(); }
+  };
+  document.addEventListener("input", function (ev) {   // "Somewhere else": a US or European airport code in the text
+    if (!ev.target || ev.target.name !== "other_base") return;
+    var m = String(ev.target.value).toUpperCase().match(/\b([A-Z]{3})\b\)?\s*$/), r = m ? regionOf(m[1]) : "";
+    if (r && r !== region) { region = r; drawPlanPick(); }
+  });
 
   // "Add anything else" (owner, 20 Dec 2026: any destination, small airports too, e.g. Mumbai to Hubli or Belgaum):
   // search every airport (airports.json, loaded on first use: "CODE|City|Country|old names"), add it as "City (CODE)"
@@ -80,7 +116,8 @@
     if (!list.length) { $("placemsg").textContent = "Nothing found. Try the nearest airport's town or its 3-letter code."; return; }
     list.forEach(function (f) {
       var b = document.createElement("button");
-      b.type = "button"; b.className = "chip"; b.textContent = "+ " + f[1] + ", " + f[2] + " (" + f[0] + ")";
+      b.type = "button"; b.className = "chip";
+      b.textContent = "+ " + f[1] + ", " + f[2] + " (" + f[0] + ")" + (f[4] === "x" ? " · no flights now" : "");
       b.onclick = function () { addOwn(f[0], f[1]); };
       box.appendChild(b);
     });
@@ -101,23 +138,6 @@
     if (first) first.click();
   };
 
-  // the best few deals, each a link into the full list (deals.html) filtered to that place
-  fetch("deals.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (j) {
-    var list = (j.deals || []).slice().sort(function (a, b) { return b.pct - a.pct; }).slice(0, 6), box = $("deals");
-    box.textContent = "";
-    if (!list.length) { var e = document.createElement("li"); e.className = "muted"; e.textContent = "No deals this week yet."; box.appendChild(e); }
-    list.forEach(function (d) {
-      var li = document.createElement("li"), a = document.createElement("a");
-      a.href = "deals.html?from=" + encodeURIComponent(d.from) + "&q=" + encodeURIComponent(d.to);
-      a.addEventListener("click", function () { window.tdaTrack("top-deal-click", { route: d.from + "-" + d.to, pct: d.pct }); });
-      var b = document.createElement("strong"); b.textContent = d.from_name + " → " + d.to_name;
-      a.appendChild(b);
-      a.appendChild(document.createTextNode(": " + money(d.price, d.currency) + ", " + d.pct + "% less than usual" + (d.ret ? " (return)" : " (one way)")));
-      li.appendChild(a); box.appendChild(li);
-    });
-    $("all").textContent = "See all " + (j.count || 0) + " deals we found, and search them →";
-    $("all").addEventListener("click", function () { window.tdaTrack("see-all-deals"); });
-  }).catch(function () { $("deals").textContent = ""; });
   $("addrange").onclick = addRange;
 
   function asText(b) {   // one readable block per sign-up (the Google Form's single paragraph answer)
@@ -126,7 +146,7 @@
     return ["email: " + b.email, "home: " + home, "second city: " + (b.extra_base || "-"),
       "places: " + (b.places.join(", ") || "anywhere cheap"), "dates: " + (dates.join("; ") || "any"),
       "trip length: " + (b.trip_length || "any"), "cabin: " + b.cabin, "would pay: " + (PAY[b.would_pay] || "-"),
-      "consent: yes, " + new Date().toISOString(), "form: v3"].join("\n");   // read back by tda/members.py parse_signup
+      "invite: " + (b.invite || "-"), "consent: yes, " + new Date().toISOString(), "form: v5"].join("\n");   // read back by tda/members.py parse_signup
   }
   function check(b) {
     if (!EMAIL.test(b.email)) return "Please enter a valid email address.";
@@ -144,11 +164,16 @@
     var body = {
       home_base: v("home_base"), other_base: v("other_base"), extra_base: v("extra_base"), places: Object.keys(chosen),
       date_ranges: ranges, trip_length: v("trip_length"), cabin: f.elements.cabin.value, email: v("email").toLowerCase(),
-      would_pay: f.elements.would_pay.value, consent: f.elements.consent.checked   // only the email: no name or phone (owner, 19 Dec 2026)
+      would_pay: f.elements.would_pay.value, consent: f.elements.consent.checked,   // only the email: no name or phone (owner, 19 Dec 2026)
+      invite: f.elements.invite ? v("invite").toUpperCase().replace(/[^A-Z0-9-]/g, "").slice(0, 14) : ""   // invite only (21 Dec 2026)
     };
     var bad = check(body);
     if (bad) { $("err").textContent = bad; return; }
     var cfg = window.TDA_SIGNUP || {};
+    if (cfg.preview) {   // a private preview of the pages: nothing is sent anywhere
+      $("err").textContent = "Preview: this sign-up was not sent. On the live site it goes to the sign-up form.";
+      return;
+    }
     if (cfg.form && cfg.entry) {   // the live site: the owner's Google Form (its answer cannot be read: no-cors)
       var data = new URLSearchParams(); data.append(cfg.entry, asText(body));
       window.tdaTrack("sign-up", { home: body.home_base === "OTHER" ? "outside India" : body.home_base,

@@ -4,38 +4,116 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Opening Google Flights…</title>
+<title>Is it still there? Pravasa Club</title>
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#fbf7f2">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Pravasa">
 <link rel="stylesheet" href="style.css">
 <script src="config.js"></script>
 <script src="stats.js"></script>
+<script src="proof.js"></script>
 </head>
 <body>
-<main>
-  <p>Opening Google Flights…</p>
-  <p><a id="go" href="index.html">If nothing happens, tap here.</a></p>
-</main>
+<main class="page"><div class="narrow">
+<p class="kicker">Before you book</p>
+<h1 id="title">Is it still there?</h1>
+<p id="trip" class="muted"></p>
+<div id="price" class="price"></div>
+<section class="check" id="check" aria-live="polite"><p>Looking up this deal…</p></section>
+<p><a class="btn coral" id="go" href="index.html" rel="noopener">Open Google Flights for these dates</a></p>
+<p class="muted small">We send you to Google Flights on purpose: it shows the live fare for these exact dates, so you can
+check our deal yourself. We take no commission and sell nothing; you book with the airline or a site you trust.</p>
+<div id="proof"></div>
+<p class="booked"><button type="button" class="chip" id="booked" hidden>I booked this one</button></p>
+<p class="muted small">Pravasa Club, by Gandharv (being registered in India). <a href="index.html">Home</a> · <a href="past.html">Past deals</a></p>
+</div></main>
 <script>
 (function () {
   "use strict";
-  // The alert email's and WhatsApp's deal links come here first (tda/digest.py tracked()): one anonymous count of
-  // the click (the deal and where the link was: email or whatsapp; never who), then Google Flights at once (owner,
-  // 19 Dec 2026: "once they start getting emails from the alerts, can we check if they click on that email?").
-  // Only a google.com/travel link is ever opened, so this page can't send anyone anywhere else.
+  // The deal's "still there?" page (owner, 21 Dec 2026: "when the deal was sent out, and if they click it, you run a
+  // quick ... check whether that is still available"). Email, WhatsApp and the site's deal buttons come here: one
+  // anonymous count (the deal and where the link was; never who), then the deal's proof and our last check from
+  // deals.json, a live check where config.js TDA_CHECK.url is set (tools/check-worker; off until the owner sets it
+  // up), and the button to Google Flights, which shows the live fare itself. Only a google.com/travel link is ever
+  // opened, so this page can't send anyone anywhere else. Every value goes in with textContent.
   var p = new URLSearchParams(location.search), to = p.get("to") || "";
   var ok = /^https:\/\/www\.google\.com\/travel\//.test(to);
-  var dest = ok ? to : "index.html", done = false;
-  document.getElementById("go").href = dest;
-  function go() { if (!done) { done = true; location.replace(dest); } }
-  if (!ok || !(window.TDA_STATS || {}).umami) { go(); return; }
+  var dest = ok ? to : "index.html";
+  var $ = function (id) { return document.getElementById(id); };
+  $("go").href = dest;
+  var goLabel = $("go").textContent;
+  if (!ok) $("go").textContent = "See this week's deals";
   var src = (p.get("src") || "").replace(/[^a-z]/g, "").slice(0, 12) || "email";
   var deal = (p.get("d") || "").replace(/[^A-Za-z0-9_-]/g, "").slice(0, 60);
   var facts = { deal: deal, route: deal.split("-").slice(0, 2).join("-"), src: src };
   var tries = 0;
-  (function send() {   // the counting script loads in the background: wait for it, at most 1.5 s in all
-    if (window.umami && window.umami.track) Promise.resolve(window.umami.track(src + "-click", facts)).then(go, go);
-    else if (++tries < 30) setTimeout(send, 50);
+  (function send() {   // the counting script loads in the background; give up after 3 s, nothing waits on it
+    if (!(window.TDA_STATS || {}).umami) return;
+    if (window.umami && window.umami.track) window.umami.track(src + "-click", facts);
+    else if (++tries < 60) setTimeout(send, 50);
   })();
-  setTimeout(go, 1500);
+  $("go").addEventListener("click", function () { if (window.umami && window.umami.track) window.umami.track("book-click", facts); });
+
+  var P = window.tdaProof || {}, money = P.money || String, when = P.when || String, ago = P.ago || String;
+  function line(cls, text) { var e = document.createElement("p"); e.className = cls || ""; e.textContent = text; return e; }
+  function say(nodes) { var c = $("check"); c.textContent = ""; nodes.forEach(function (n) { c.appendChild(n); }); }
+
+  function lastCheck(d) {
+    return d.checked ? "Our last check: " + when(d.checked) + " (" + ago(d.checked) + "), " + money(d.checked_price, d.currency) + "."
+      : "Our last check was when we found it, " + when(d.first_found || d.found) + ".";
+  }
+  function live(d) {   // a live re-check, only where the owner has set one up (config.js TDA_CHECK.url)
+    var url = (window.TDA_CHECK || {}).url || "";
+    if (!/^https:\/\//.test(url)) {
+      say([line("", lastCheck(d)), line("muted", "We can't check live from this page yet. Google Flights below shows the live fare for these dates.")]);
+      return;
+    }
+    say([line("", lastCheck(d)), line("muted", "Checking the fare now…")]);
+    var ctl = new AbortController(), timer = setTimeout(function () { ctl.abort(); }, 12000);
+    fetch(url + "?d=" + encodeURIComponent(deal), { signal: ctl.signal }).then(function (r) { return r.json(); }).then(function (j) {
+      clearTimeout(timer);
+      var price = Number(j.price), at = j.at ? ago(j.at) : "just now";
+      if (j.reason) { say([line("", lastCheck(d)), line("muted", "The live check isn't available right now. Google Flights below shows the live fare.")]); return; }
+      if (!(price > 0)) { say([line("", lastCheck(d)), line("muted", "The live check found no fare for these dates right now. It may be gone: Google Flights below shows what is left.")]); return; }
+      var still = price <= Math.round(d.price * 1.05);
+      say([line(still ? "good" : "warn", (still ? "Still there: " : "Gone up: now ") + money(price, j.currency || d.currency) +
+        (still ? "" : ", was " + money(d.price, d.currency)) + " (checked " + at + ")."),
+        line("muted", "Usual price " + money(d.usual, d.currency) + ".")]);
+    }).catch(function () {
+      clearTimeout(timer);
+      say([line("", lastCheck(d)), line("muted", "The live check didn't answer. Google Flights below shows the live fare.")]);
+    });
+  }
+
+  fetch("deals.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (j) {
+    var keyOf = function (x) { return x.key || [x.from, x.to, x.out, x.ret || "ow", x.cabin || "economy"].join("-"); };   // an older deals.json has no key
+    var d = (j.deals || []).filter(function (x) { return keyOf(x) === deal; })[0];
+    if (!d) {
+      say([line("", "This deal is no longer in this week's list, so it may be gone. Google Flights below shows the live fare for the same dates.")]);
+      return;
+    }
+    if (!ok && /^https:\/\/www\.google\.com\/travel\//.test(d.link || "")) {   // a short link (WhatsApp): only the deal's key came
+      $("go").href = d.link; $("go").textContent = goLabel;
+    }
+    $("title").textContent = d.from_name + " → " + d.to_name;
+    $("trip").textContent = (d.ret ? "Return, " + d.out + " to " + d.ret : "One way, " + d.out) +
+      (d.cabin && d.cabin !== "economy" ? ", " + d.cabin : "") + (d.airline ? " · " + d.airline : "") + (d.stops_text ? " · " + d.stops_text : "");
+    var pr = $("price"); pr.textContent = "";
+    var b = document.createElement("strong"); b.textContent = money(d.price, d.currency); pr.appendChild(b);
+    pr.appendChild(document.createTextNode(" when we found it · usually " + money(d.usual, d.currency) + " · " + d.pct + "% less"));
+    if (window.tdaProof) $("proof").appendChild(window.tdaProof(d, j.deals));
+    live(d);
+    if ((window.TDA_STATS || {}).umami) {   // reported bookings, counted anonymously (no person); the only "saved" we count
+      var bk = $("booked"); bk.hidden = false;
+      bk.onclick = function () {
+        if (window.umami && window.umami.track) window.umami.track("booked", { deal: deal, route: facts.route, gap: d.usual - d.price, cur: d.currency });
+        bk.disabled = true; bk.textContent = "Thanks: noted. Enjoy the trip.";
+      };
+    }
+  }).catch(function () { say([line("", "We couldn't load the deal just now. Google Flights below shows the live fare.")]); });
 })();
 </script>
 </body>

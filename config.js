@@ -9,3 +9,8 @@ window.TDA_SIGNUP = {
 // Anonymous visit and click counts (site/stats.js): the owner's Umami Cloud website id. Not secret (it is in every
 // page's source by nature). Empty = nothing is counted.
 window.TDA_STATS = { umami: "c90c7b4b-2cdc-4d76-80cc-e4c9d755b27d" };
+
+// The live "still there?" check on go.html (21 Dec 2026): the address of the owner's own small check service
+// (tools/check-worker, a Cloudflare Worker that holds the fare key). Empty = no live check: the page shows our last
+// check and Google Flights' live fare instead. Not secret: the key stays inside the service.
+window.TDA_CHECK = { url: "" };

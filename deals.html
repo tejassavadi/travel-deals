@@ -4,14 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>All deals: Travel Deal Alerts</title>
+<title>All deals: Pravasa Club</title>
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#fbf7f2">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Pravasa">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><h1>All deals we found</h1>
+<header class="nav"><div class="wrap">
+<a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#ff5b3a"/><path d="M7 18l18-7-6 13-3-5-5 2z" fill="#fff"/></svg>Pravasa Club</a>
+<nav><a href="index.html#how">How it works</a><a href="deals.html">Deals</a><a href="index.html#plans">Plans</a><a href="index.html#faq">FAQ</a><a class="cta" href="join.html">Join free</a></nav>
+</div></header>
+<main class="page"><div class="wrap">
+<h1>All deals we found</h1>
 <p class="muted" id="updated">Loading…</p>
-<p><a href="index.html">← Get alerts by email</a></p></header>
-<main>
+<p><a href="join.html">Get deals like these by email, free</a></p>
 <form id="filters" class="filters" onsubmit="return false">
 <label class="small">From<select name="from" id="from"><option value="">All cities</option></select></label>
 <label class="small">Where<select name="where"><option value="">India and abroad</option><option value="india">India</option><option value="abroad">Abroad</option></select></label>
@@ -20,14 +30,23 @@
 <label class="small"><span id="maxlabel">Up to (₹)</span><input name="max" type="number" inputmode="numeric" min="0" step="500" placeholder="Any price"></label>
 <label class="small">Trip<select name="trip"><option value="">Return or one way</option><option value="return">Return</option><option value="oneway">One way</option></select></label>
 <label class="small">Sort<select name="sort"><option value="saving">Biggest saving</option><option value="price">Cheapest</option><option value="date">Soonest trip</option><option value="new">Newest find</option></select></label>
+<button type="button" id="more" class="link more" aria-expanded="false">More filters</button>
 <button type="button" id="clear" class="link">Clear</button>
 </form>
 <p id="count" class="muted"></p>
 <div id="list" class="deals"></div>
-</main>
+</div></main>
 <footer>Prices are what Google Flights showed when we found them and change fast: check before you book. We don't sell
-tickets; the button opens Google Flights. Free while we test. Visits and clicks are counted anonymously, without cookies. · <a href="privacy.html">Privacy</a></footer>
+tickets; the button opens Google Flights, on purpose, so you see the live fare. Free for your first year, invite only. Visits and clicks are counted anonymously, without cookies. · <a href="privacy.html">Privacy</a></footer>
+<nav class="tabs" aria-label="Main"><a href="index.html">Home</a><a href="deals.html" aria-current="page">Deals</a><a href="index.html#plans">Plans</a><a class="cta" href="join.html">Join free</a></nav>
+<footer class="foot"><div class="wrap">
+<span>Pravasa Club, by Gandharv (being registered in India) · free for the first year, invite only</span>
+<span><a href="deals.html">Deals</a> · <a href="join.html">Join</a> · <a href="past.html">Past deals</a> · <a href="privacy.html">Privacy</a> · <a href="credits.html">Photo credits</a></span>
+<span>Prices change fast: check before you book. Nothing is booked through us.</span>
+</div></footer>
 <script src="config.js"></script>
+<script src="palette.js"></script>
 <script src="stats.js"></script>
+<script src="proof.js"></script>
 <script src="deals.js"></script>
 </body></html>
