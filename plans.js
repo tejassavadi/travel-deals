@@ -2,6 +2,7 @@
 // 2,000 for economic flight and hotels deals, and 3,000 or 5,000 it will be for business flights as well, and boutique
 // hotels will also be in the 2,000 thing"). One place for the names, prices and what each holds: the home page's plan
 // cards and the sign-up's plan question are drawn from it. `later` lines are not built yet (shown as "at launch").
+// 21 Dec 2026 (owner: "build that within next 2-3 days"): stays, things to do and points moved from later to has.
 // Elite is ₹5,000 (owner, 20 Dec 2026: "for business class make it as 5,000 a year"). Nobody pays during
 // the test month; the sign-up only asks which plan they would choose.
 // Prices by home region (owner, 20 Dec 2026: "if they are doing in US, the rate would be maybe $30 for economy, plus
@@ -24,9 +25,12 @@ window.TDA_PLANS = [
       "Your own places, tier 2 cities too", "Rare fares 30 to 60% below normal, checked before they go out"],
     later: ["Bank and card offers that cut the fare"] },
   { id: "plus", name: "Plus", price: 2000, per: "About ₹167 a month", pick: "Most trips",
-    has: ["Everything in Economy"],
-    later: ["Hotel deals in the places you pick", "Boutique stays and heritage homestays", "Bus and train links to towns with no airport"] },
+    has: ["Everything in Economy", "Stays for each deal's dates: best value, top rated, boutique or heritage",
+      "Things to do at each deal's destination, picked by hand"],
+    later: ["Hotel price drops in the places you pick", "Bus and train links to towns with no airport"] },
   { id: "elite", name: "Elite", price: 5000, per: "About ₹417 a month", top: true,
-    has: ["Everything in Plus", "Business class deals from your city"],
-    later: ["Premium economy deals", "Points deals: fly business on credit card points", "First look: Elite alerts go out first"] }
+    has: ["Everything in Plus", "Business class deals from your city",
+      "Pay with points on every deal: the programmes that book its airline and the cards that feed them",
+      "The points guide: rates for 10 Indian banks' cards, step-by-step moves, best uses from India"],
+    later: ["Premium economy deals", "First look: Elite alerts go out first"] }
 ];

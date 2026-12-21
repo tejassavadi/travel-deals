@@ -12,10 +12,11 @@
 <link rel="icon" href="icons/favicon-48.png" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="Pravasa">
-<link rel="stylesheet" href="style.css?v=20261221">
+<link rel="stylesheet" href="style.css?v=20261221b">
 <script src="config.js"></script>
 <script src="stats.js"></script>
 <script src="proof.js"></script>
+<script src="guide.js?v=20261221b"></script>
 </head>
 <body>
 <main class="page"><div class="narrow">
@@ -28,8 +29,10 @@
 <p class="muted small">We send you to Google Flights on purpose: it shows the live fare for these exact dates, so you can
 check our deal yourself. We take no commission and sell nothing; you book with the airline or a site you trust.</p>
 <div id="proof"></div>
+<div id="stays"></div>
+<div id="guide"></div>
 <p class="booked"><button type="button" class="chip" id="booked" hidden>I booked this one</button></p>
-<p class="muted small">Pravasa Club, by Gandharv (being registered in India). <a href="index.html">Home</a> · <a href="past.html">Past deals</a></p>
+<p class="muted small">Pravasa Club, by Gandharv (being registered in India). <a href="index.html">Home</a> · <a href="past.html">Past deals</a> · <a href="points.html">Points and cards</a></p>
 </div></main>
 <script>
 (function () {
@@ -106,6 +109,10 @@ check our deal yourself. We take no commission and sell nothing; you book with t
     var b = document.createElement("strong"); b.textContent = money(d.price, d.currency); pr.appendChild(b);
     pr.appendChild(document.createTextNode(" when we found it · usually " + money(d.usual, d.currency) + " · " + d.pct + "% less"));
     if (window.tdaProof) $("proof").appendChild(window.tdaProof(d, j.deals));
+    if (window.tdaStays) { var st = window.tdaStays(d); if (st) $("stays").appendChild(st); }
+    if (window.tdaGuide) window.tdaGuide.load().then(function (g) {   // things to do (Plus) and points (Elite)
+      [window.tdaGuide.things(d, g), window.tdaGuide.points(d, g)].forEach(function (n) { if (n) $("guide").appendChild(n); });
+    }).catch(function () {});
     live(d);
     if ((window.TDA_STATS || {}).umami) {   // reported bookings, counted anonymously (no person); the only "saved" we count
       var bk = $("booked"); bk.hidden = false;

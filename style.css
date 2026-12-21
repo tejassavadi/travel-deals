@@ -256,3 +256,12 @@ table.past tr.gone td{color:var(--soft)}
   .sums{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:8px}.sum{padding:10px}.sum b{font-size:22px}
   table.past{font-size:14px}
 }
+.guide{margin:28px 0;padding-top:18px;border-top:1px solid var(--line,#e6ddd2)}
+.guide h2{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.guide h2 .tag{font-family:inherit;font-size:12px}
+.guide h3{font-size:17px;margin:14px 0 4px}
+.things{padding-left:18px}.things li{margin:6px 0}
+.way ul{padding-left:18px;margin:4px 0 10px}.way li{margin:5px 0}
+.bank{margin:10px 0}.bank summary{font-weight:700}
+table.pts{width:100%;border-collapse:collapse;font-size:15px}table.pts th,table.pts td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line,#e6ddd2);vertical-align:top}
+.spots li{margin:8px 0}

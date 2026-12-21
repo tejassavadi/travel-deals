@@ -1,0 +1,4814 @@
+{
+"airlines":{
+"ANA":{
+"alliance":"Star Alliance",
+"program":""
+},
+"Air Canada":{
+"alliance":"Star Alliance",
+"program":"aeroplan"
+},
+"Air China":{
+"alliance":"Star Alliance",
+"program":""
+},
+"Air France":{
+"alliance":"SkyTeam",
+"program":"flying_blue"
+},
+"Air India":{
+"alliance":"Star Alliance",
+"program":"air_india"
+},
+"Air India Express":{
+"alliance":"none",
+"program":"air_india"
+},
+"Air New Zealand":{
+"alliance":"Star Alliance",
+"program":""
+},
+"Akasa Air":{
+"alliance":"none",
+"program":""
+},
+"American":{
+"alliance":"oneworld",
+"program":""
+},
+"Austrian":{
+"alliance":"Star Alliance",
+"program":""
+},
+"British Airways":{
+"alliance":"oneworld",
+"program":"ba_avios"
+},
+"Cathay Pacific":{
+"alliance":"oneworld",
+"program":"asia_miles"
+},
+"China Eastern":{
+"alliance":"SkyTeam",
+"program":""
+},
+"Delta":{
+"alliance":"SkyTeam",
+"program":""
+},
+"EVA Air":{
+"alliance":"Star Alliance",
+"program":""
+},
+"EgyptAir":{
+"alliance":"Star Alliance",
+"program":""
+},
+"Emirates":{
+"alliance":"none",
+"program":"emirates"
+},
+"Ethiopian":{
+"alliance":"Star Alliance",
+"program":""
+},
+"Etihad":{
+"alliance":"none",
+"program":"etihad"
+},
+"Finnair":{
+"alliance":"oneworld",
+"program":"finnair"
+},
+"Garuda Indonesia":{
+"alliance":"SkyTeam",
+"program":""
+},
+"Iberia":{
+"alliance":"oneworld",
+"program":""
+},
+"IndiGo":{
+"alliance":"none",
+"program":""
+},
+"Japan Airlines":{
+"alliance":"oneworld",
+"program":"jal"
+},
+"KLM":{
+"alliance":"SkyTeam",
+"program":"flying_blue"
+},
+"Kenya Airways":{
+"alliance":"SkyTeam",
+"program":""
+},
+"Korean Air":{
+"alliance":"SkyTeam",
+"program":""
+},
+"LOT":{
+"alliance":"Star Alliance",
+"program":""
+},
+"Lufthansa":{
+"alliance":"Star Alliance",
+"program":""
+},
+"Malaysia Airlines":{
+"alliance":"oneworld",
+"program":""
+},
+"Qantas":{
+"alliance":"oneworld",
+"program":""
+},
+"Qatar Airways":{
+"alliance":"oneworld",
+"program":"qatar"
+},
+"Royal Jordanian":{
+"alliance":"oneworld",
+"program":""
+},
+"Saudia":{
+"alliance":"SkyTeam",
+"program":""
+},
+"Scoot":{
+"alliance":"none",
+"program":"krisflyer"
+},
+"Singapore Airlines":{
+"alliance":"Star Alliance",
+"program":"krisflyer"
+},
+"SpiceJet":{
+"alliance":"none",
+"program":""
+},
+"SriLankan":{
+"alliance":"oneworld",
+"program":""
+},
+"Swiss":{
+"alliance":"Star Alliance",
+"program":""
+},
+"TAP Air Portugal":{
+"alliance":"Star Alliance",
+"program":""
+},
+"Thai Airways":{
+"alliance":"Star Alliance",
+"program":"thai"
+},
+"Turkish Airlines":{
+"alliance":"Star Alliance",
+"program":"turkish"
+},
+"United":{
+"alliance":"Star Alliance",
+"program":"united"
+},
+"Vietnam Airlines":{
+"alliance":"SkyTeam",
+"program":"lotusmiles"
+},
+"Virgin Atlantic":{
+"alliance":"SkyTeam",
+"program":"virgin"
+}
+},
+"aliases":{
+"BVA":"CDG",
+"DMK":"BKK",
+"DWC":"DXB",
+"EWR":"JFK",
+"HND":"NRT",
+"LCY":"LHR",
+"LGA":"JFK",
+"LGW":"LHR",
+"LTN":"LHR",
+"NMI":"BOM",
+"ORY":"CDG",
+"SAW":"IST",
+"SEN":"LHR",
+"STN":"LHR",
+"SZB":"KUL",
+"VDY":"HBX"
+},
+"checked":"2026-12-21",
+"howto":[
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HDFC Bank",
+"cards":[
+"Infinia",
+"Diners Club Black",
+"Regalia Gold"
+],
+"note":"Transfers cannot be reversed. Air India credit 2-4 working days.",
+"source":"https://www.airindia.com/in/en/maharaja-club/partner-offers/hdfc-bank-credit-cards.html",
+"steps":[
+"Join the airline or hotel programme first, in the same name as the card.",
+"Log in to HDFC SmartBuy and open the Privileges / Miles Transfer section for your card.",
+"Pick the partner and enter or link your membership number.",
+"Enter the points (Air India: at least 100 partner points, in hundreds) and confirm.",
+"For KrisFlyer, convert in NetBanking instead (Singapore Airlines page); credit in 7-10 business days."
+],
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"Axis Bank",
+"cards":[
+"Atlas",
+"Olympus",
+"Horizon",
+"Magnus",
+"Reserve",
+"Burgundy Private"
+],
+"note":"A changed partner ID cannot be changed again for 60 days. Blogs say wait 5 working days after linking before the first transfer. Transfer before 31 Dec 2026 if you hold Atlas.",
+"source":"https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-of-features-of-axis-bank-atlas-credit-card.pdf",
+"steps":[
+"Log in to Travel EDGE in the Axis app or on the Travel EDGE site.",
+"Choose Points/Miles Transfer, then the airline or hotel.",
+"First time: choose Link Member and add your membership ID.",
+"Enter the miles/points and confirm with the OTP sent to your phone."
+],
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"American Express India",
+"cards":[
+"Platinum Travel",
+"Gold Charge",
+"Platinum Charge",
+"Membership Rewards Credit Card",
+"SmartEarn"
+],
+"note":"Air India: minimum 900 MR, usually instant. Points go only to your own account.",
+"source":"https://www.airindia.com/in/en/maharaja-club/partner-offers/american-express.html",
+"steps":[
+"Join the partner programme first.",
+"Log in to the Amex website or app.",
+"Website: Rewards & Benefits, View Rewards Activity, Transfer points. App: Rewards tab, Transfer Partners.",
+"Pick the partner, enter your member number and the points.",
+"Review, submit and complete the verification."
+],
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HSBC India",
+"cards":[
+"TravelOne"
+],
+"note":"HSBC page says conversion is in the app but gives no step-by-step; steps 2-4 are a summary, check in app. Most partners credit instantly or within 1 working day.",
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"steps":[
+"Sign up to the airline or hotel programme.",
+"Open the HSBC India app and select your TravelOne card.",
+"Go to rewards and choose the airline or hotel partner.",
+"Enter the points to convert and confirm."
+],
+"verified":false
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"SBI Card",
+"cards":[
+"MILES",
+"MILES PRIME",
+"MILES ELITE"
+],
+"note":"Primary cardholder only. Up to 21 days to process (Air India about 2 working days).",
+"source":"https://www.airindia.com/in/en/maharaja-club/partner-offers/sbi-miles-travel-card.html",
+"steps":[
+"Log in to the SBI Card app or website.",
+"Go to Rewards, then Air Miles.",
+"On the Miles Conversion page pick the partner and tap Transfer Now.",
+"First time: enter your membership ID to link it, then transfer."
+],
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"ICICI Bank",
+"cards":[
+"Emeralde Private Metal",
+"Times Black"
+],
+"note":"Credit within 5 working days; cannot be reversed.",
+"source":"https://www.airindia.com/jp/en/maharaja-club/partner-offers/icici.html",
+"steps":[
+"Log in to ICICI Internet Banking.",
+"Go to Cards and Loans, then ICICI Bank Rewards, then Redeem Now.",
+"Or in iMobile Pay: Transact, Cards & Forex, select the card, Redeem Now.",
+"Choose Air India Maharaja Club and enter your ID and points."
+],
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"IndusInd Bank",
+"cards":[
+"Pioneer Private",
+"Pinnacle",
+"Legend"
+],
+"note":"Credit in 2-4 working days.",
+"source":"https://www.airindia.com/in/en/maharaja-club/partner-offers/indusind-bank-credit-cards.html",
+"steps":[
+"Log in to IndusMoments with the last 4 card digits and your mobile number.",
+"Choose Redeem, then Maharaja Points - Maharaja Club.",
+"Enter your Maharaja Club details and the points.",
+"Confirm with the OTP."
+],
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"Kotak Mahindra Bank",
+"cards":[
+"Solitaire",
+"Air+"
+],
+"note":"Check your member ID carefully; transfers cannot be reversed.",
+"source":"https://www.airindia.com/jp/en/maharaja-club/partner-offers/kotak-mahindra-bank.html",
+"steps":[
+"Log in to your Kotak credit card account.",
+"Select the card and open Reward Points to see Air Miles.",
+"Choose Miles & Points Transfer in the Unbox catalogue.",
+"Pick Air India Maharaja Club (or another partner) and enter your ID."
+],
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"YES BANK",
+"cards":[
+"YES Private",
+"MARQUEE",
+"RESERV"
+],
+"note":"",
+"source":"https://www.airindia.com/in/en/maharaja-club/partner-offers/yes-bank-credit-cards.html",
+"steps":[
+"Log in to the YES Rewardz portal with your card details.",
+"Open Air Miles Redemption and enter your Maharaja Club ID.",
+"Choose the points to transfer (2,000 minimum the first time).",
+"Wait up to 7 working days."
+],
+"verified":true
+}
+],
+"places":{
+"ALA":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Ascension Cathedral (Zenkov's Cathedral)",
+"what":"Tall wooden cathedral in Panfilov Park",
+"when":""
+},
+{
+"name":"Kok-Tobe",
+"what":"Hilltop with mountain and city views, reached by cable car",
+"when":""
+},
+{
+"name":"Big Almaty Lake",
+"what":"Mountain lake for hiking, turquoise in autumn",
+"when":"Frozen in winter"
+},
+{
+"name":"Charyn Canyon",
+"what":"Sandstone canyon about 3 hours away, near the Chinese border",
+"when":""
+}
+],
+"name":"Almaty",
+"source":"https://en.wikivoyage.org/wiki/Almaty",
+"veg":"Georgian restaurants are a good choice for vegetarians"
+},
+"AMD":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Gandhi Aashram (Sabarmati Ashram)",
+"what":"Mahatma Gandhi's former home, founded by him in 1915",
+"when":""
+},
+{
+"name":"Adalaj Step-Well",
+"what":"Richly carved five-storey step-well in a village near Gandhinagar",
+"when":""
+},
+{
+"name":"Vishala",
+"what":"Gujarati thali restaurant with village-style decor and a utensil museum",
+"when":""
+},
+{
+"name":"Thol Bird Sanctuary",
+"what":"Bird sanctuary about 30 km west of the city centre",
+"when":"November to March"
+}
+],
+"name":"Ahmedabad",
+"source":"https://en.wikivoyage.org/wiki/Ahmedabad",
+"veg":"Gujaratis are mostly vegetarian, so local food is largely vegetarian"
+},
+"AYJ":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Ramkot (Ram Janmabhoomi)",
+"what":"Main place of worship, on raised ground in the west of the city",
+"when":"Busiest on Ram Navami (March-April)"
+},
+{
+"name":"Hanuman Garhi",
+"what":"Large temple shaped like a four-sided fort in the town centre",
+"when":""
+},
+{
+"name":"Kanak Bhawan",
+"what":"Temple known for images of Rama and Sita wearing gold crowns",
+"when":""
+},
+{
+"name":"Ram Lila",
+"what":"Stage enactments of the story of Rama",
+"when":"Around Vijayadashmi (late September or early October)"
+}
+],
+"name":"Ayodhya",
+"source":"https://en.wikivoyage.org/wiki/Ayodhya",
+"veg":"Local eateries serve largely vegetarian food"
+},
+"AYT":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Kaleici",
+"what":"Old quarter of narrow winding streets inside ancient city walls",
+"when":""
+},
+{
+"name":"Hadrianus Gate",
+"what":"Roman arch into the old city, built by emperor Hadrian",
+"when":""
+},
+{
+"name":"Aspendos",
+"what":"Well-preserved Roman theatre about half an hour away",
+"when":""
+},
+{
+"name":"Kursunlu Waterfall Nature Park",
+"what":"Park with waterfalls northeast of Antalya",
+"when":""
+}
+],
+"name":"Antalya",
+"source":"https://en.wikivoyage.org/wiki/Antalya"
+},
+"BHJ":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Aaina Mahal (Palace of Mirrors)",
+"what":"Palace restored after the 2001 earthquake, with a handicraft museum",
+"when":""
+},
+{
+"name":"Pragmahal Palace",
+"what":"Gothic-style palace of the former Kutch rulers",
+"when":""
+},
+{
+"name":"Bhujodi Village",
+"what":"Craft village where textiles and crafts are made and sold from homes",
+"when":""
+},
+{
+"name":"Dhordo",
+"what":"Village by the white desert, with tent stays for nights under the moon",
+"when":""
+}
+],
+"name":"Bhuj (Rann of Kutch)",
+"source":"https://en.wikivoyage.org/wiki/Bhuj",
+"veg":"Most places are vegetarian"
+},
+"BKK":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Grand Palace",
+"what":"Official royal residence; a strict dress code applies",
+"when":""
+},
+{
+"name":"Wat Pho",
+"what":"Large temple known for its giant reclining Buddha and Thai massage",
+"when":""
+},
+{
+"name":"Wat Saket and the Golden Mount",
+"what":"Temple on an artificial hill with a view over the city",
+"when":"Lantern fair in the first week of November"
+},
+{
+"name":"Thip Samai",
+"what":"Street-food spot known for pad thai",
+"when":""
+}
+],
+"name":"Bangkok",
+"source":"https://en.wikivoyage.org/wiki/Bangkok/Rattanakosin"
+},
+"BLR":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Bangalore Palace",
+"what":"Former palace of the Mysore Maharajas, now open to visitors",
+"when":""
+},
+{
+"name":"Lalbagh Botanical Garden",
+"what":"Historic garden with birdlife and a lake",
+"when":"Flower shows around 26 January and 15 August"
+},
+{
+"name":"Mavalli Tiffin Room (MTR)",
+"what":"Long-running restaurant for a traditional breakfast",
+"when":""
+},
+{
+"name":"Dodda Alada Mara",
+"what":"Banyan tree about 400 years old, 28 km out of town",
+"when":""
+}
+],
+"name":"Bengaluru",
+"source":"https://en.wikivoyage.org/wiki/Bangalore"
+},
+"BOM":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"The Gateway of India",
+"what":"City icon on the waterfront, overlooking the Arabian Sea",
+"when":""
+},
+{
+"name":"Elephanta Caves",
+"what":"UNESCO-listed rock-cut shrines dedicated to Lord Shiva",
+"when":""
+},
+{
+"name":"Marine Drive",
+"what":"Seaside promenade nicknamed the Queen's Necklace",
+"when":""
+},
+{
+"name":"Juhu Beach",
+"what":"Sandy beach known for street food and water sports",
+"when":""
+}
+],
+"name":"Mumbai",
+"source":"https://www.incredibleindia.gov.in/en/maharashtra/mumbai"
+},
+"BWN":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Omar Ali Saifuddien Mosque",
+"what":"Mosque open to visitors outside prayer times; robes provided",
+"when":""
+},
+{
+"name":"Kampong Ayer",
+"what":"Water village on stilts, reached by water taxi",
+"when":""
+},
+{
+"name":"Royal Regalia Museum",
+"what":"Museum of coronation regalia and gifts to the Sultan",
+"when":""
+},
+{
+"name":"Gerai Makan",
+"what":"Waterfront outdoor stalls serving cheap local food",
+"when":""
+}
+],
+"name":"Brunei",
+"source":"https://en.wikivoyage.org/wiki/Bandar_Seri_Begawan"
+},
+"CCU":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Victoria Memorial",
+"what":"Landmark building with a museum on the city's history",
+"when":""
+},
+{
+"name":"Durga Puja",
+"what":"Hindu festival with pandals and street celebrations across the city",
+"when":"September-October"
+},
+{
+"name":"Rosogolla",
+"what":"Chhena balls soaked in a light rose-scented syrup",
+"when":""
+},
+{
+"name":"Sundarbans National Park",
+"what":"Mangrove forest trip, home to Bengal tigers",
+"when":""
+}
+],
+"name":"Kolkata",
+"source":"https://en.wikivoyage.org/wiki/Kolkata",
+"veg":"Many vegetarian restaurants, from budget to expensive"
+},
+"CDG":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Eiffel Tower",
+"what":"Paris's most recognisable monument",
+"when":""
+},
+{
+"name":"The Louvre",
+"what":"Major art museum that houses the Mona Lisa",
+"when":""
+},
+{
+"name":"Sacre Coeur",
+"what":"Church on the highest point in Paris",
+"when":""
+},
+{
+"name":"Sainte-Chapelle",
+"what":"Chapel known for its stained glass",
+"when":""
+}
+],
+"name":"Paris",
+"source":"https://en.wikivoyage.org/wiki/Paris"
+},
+"CEB":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Basilica of Santo Nino",
+"what":"Historic church housing a revered Santo Nino statue",
+"when":""
+},
+{
+"name":"Magellan's Cross",
+"what":"Octagonal shrine holding a large wooden cross linked to Magellan",
+"when":""
+},
+{
+"name":"Tops Lookout",
+"what":"Hilltop viewpoint on Mt Busay with wide city views, best at night",
+"when":""
+},
+{
+"name":"Bohol",
+"what":"Island by ferry, known for the Chocolate Hills and tarsiers",
+"when":""
+}
+],
+"name":"Cebu",
+"source":"https://en.wikivoyage.org/wiki/Cebu_City"
+},
+"CMB":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Temple of the Tooth",
+"what":"Shrine holding a relic said to be a tooth of the Buddha",
+"when":""
+},
+{
+"name":"Royal Botanical Garden in Peradeniya",
+"what":"Large garden with a banyan tree, an orchid house and a suspension bridge",
+"when":""
+},
+{
+"name":"Kandyan dancing",
+"what":"Traditional dance shows, including at the cultural centre by the lake",
+"when":""
+},
+{
+"name":"Perahera",
+"what":"Ten-day festival with processions through Kandy",
+"when":"Usually August"
+}
+],
+"name":"Sri Lanka (Kandy)",
+"source":"https://en.wikivoyage.org/wiki/Kandy"
+},
+"COK":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Chinese Fishing Nets (Cheenavala)",
+"what":"Large shore-operated fishing nets along Fort Kochi Beach",
+"when":""
+},
+{
+"name":"Dutch Palace (Mattancherry Kottaram)",
+"what":"Former royal palace with Ramayana and Mahabharata murals",
+"when":""
+},
+{
+"name":"Paradesi Synagogue",
+"what":"One of the few functioning synagogues in India, in Jew Town",
+"when":""
+},
+{
+"name":"Cherai Beach",
+"what":"Beach north of Vypin Island beside backwaters, with occasional dolphins",
+"when":""
+}
+],
+"name":"Kochi",
+"source":"https://en.wikivoyage.org/wiki/Kochi/Old_Kochi"
+},
+"CPT":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Table Mountain Aerial Cableway",
+"what":"Cable car to the top of Table Mountain",
+"when":""
+},
+{
+"name":"Bo-Kaap (Malay Quarter)",
+"what":"Hillside quarter of colourful houses and mosques",
+"when":""
+},
+{
+"name":"Kirstenbosch National Botanical Garden",
+"what":"Garden with plants from every South African region",
+"when":""
+},
+{
+"name":"Robben Island",
+"what":"Former political prison, toured by boat from the V&A Waterfront",
+"when":""
+}
+],
+"name":"Cape Town",
+"source":"https://en.wikivoyage.org/wiki/Cape_Town",
+"veg":"A notably vegan and vegetarian friendly city"
+},
+"CTA":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Mount Etna",
+"what":"Volcano over 3,000 m high, with a daily bus up to Rifugio Sapienza",
+"when":""
+},
+{
+"name":"Piazza del Duomo",
+"what":"Lively baroque square with the elephant fountain",
+"when":""
+},
+{
+"name":"La Piscaria",
+"what":"Large fish market near Piazza Duomo",
+"when":""
+},
+{
+"name":"Granita",
+"what":"Almond or mulberry granita, eaten for breakfast with a brioche",
+"when":"Summer"
+}
+],
+"name":"Catania (Sicily, Etna)",
+"source":"https://en.wikivoyage.org/wiki/Catania"
+},
+"DEL":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Red Fort",
+"what":"Shah Jahan's Mughal palace-fort, a UNESCO World Heritage Site",
+"when":""
+},
+{
+"name":"Qutub Minar",
+"what":"72.5 m minaret in Mehrauli, a UNESCO World Heritage Site",
+"when":""
+},
+{
+"name":"Humayun's Tomb",
+"what":"Red sandstone Mughal tomb set in a Persian-style garden",
+"when":""
+},
+{
+"name":"Dilli Haat",
+"what":"Crafts market where artisans sell their own goods",
+"when":""
+}
+],
+"name":"Delhi",
+"source":"https://en.wikivoyage.org/wiki/Delhi"
+},
+"DPS":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Tanah Lot Temple",
+"what":"16th-century sea temple, known for sunset views",
+"when":""
+},
+{
+"name":"Monkey Forest",
+"what":"Ubud forest full of monkeys; keep hold of your belongings",
+"when":""
+},
+{
+"name":"Kecak",
+"what":"The 'monkey dance', performed by a large group of chanting dancers",
+"when":""
+},
+{
+"name":"Nusa Penida",
+"what":"Wild, rugged island offshore, away from the busy areas",
+"when":""
+}
+],
+"name":"Bali",
+"source":"https://en.wikivoyage.org/wiki/Bali",
+"veg":"Tourist restaurants nearly always have some vegetarian options"
+},
+"DXB":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Gold Souk",
+"what":"Historic market selling gold by weight",
+"when":""
+},
+{
+"name":"Spice Souk",
+"what":"Historic spice market in old Deira",
+"when":""
+},
+{
+"name":"Al Ahmadiya School and Heritage House",
+"what":"Dubai's first school, built in 1912 and now restored",
+"when":""
+},
+{
+"name":"Mamzar Beach Park",
+"what":"Beach and park for swimming and strolling",
+"when":""
+}
+],
+"name":"Dubai",
+"source":"https://en.wikivoyage.org/wiki/Dubai/Deira"
+},
+"GOI":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Old Goa",
+"what":"Area of 16th-century churches, convents and monuments",
+"when":""
+},
+{
+"name":"Dudh Sagar Waterfall",
+"what":"Waterfall in Sanguem dropping about 600 m from top to bottom",
+"when":""
+},
+{
+"name":"Palolem beach",
+"what":"Quiet, scenic beach in the far south with small islands nearby",
+"when":"November to early May for safe swimming"
+},
+{
+"name":"Mapusa market",
+"what":"Traditional weekly market, with goldsmiths among the sellers",
+"when":"Fridays"
+}
+],
+"name":"Goa",
+"source":"https://en.wikivoyage.org/wiki/Goa"
+},
+"GYD":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Baku's Old City",
+"what":"Historic core of Baku, a UNESCO World Heritage Site",
+"when":""
+},
+{
+"name":"Maiden's Tower",
+"what":"Landmark tower in the Old City",
+"when":""
+},
+{
+"name":"Gobustan",
+"what":"Site with over 6,000 ancient rock carvings",
+"when":""
+},
+{
+"name":"Flame Towers",
+"what":"Towers that are landmarks of the Baku skyline",
+"when":""
+}
+],
+"name":"Baku",
+"source":"https://azerbaijan.travel/"
+},
+"HAN":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Hoan Kiem Lake",
+"what":"Central lake and park linked to the legend of the returned sword",
+"when":""
+},
+{
+"name":"Temple of Literature",
+"what":"Founded in 1070 and later Vietnam's first university",
+"when":""
+},
+{
+"name":"Thang Long Water Puppet Theatre",
+"what":"Water puppet shows telling Vietnamese folk legends",
+"when":""
+},
+{
+"name":"Ha Long Bay",
+"what":"Sea karst scenery, the most popular side trip from Hanoi",
+"when":""
+}
+],
+"name":"Hanoi",
+"source":"https://en.wikivoyage.org/wiki/Hanoi",
+"veg":"Vegetarian restaurants are less common here than elsewhere in Vietnam"
+},
+"HBX":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Vitthala Temple Complex",
+"what":"Temple complex with the Stone Chariot and musical pillars",
+"when":""
+},
+{
+"name":"Virupaksha Temple",
+"what":"Sacred Shiva shrine in the Hampi ruins",
+"when":""
+},
+{
+"name":"Hampi Bazaar",
+"what":"Old street market that served the Vijayanagara empire",
+"when":""
+},
+{
+"name":"Coracle Crossings",
+"what":"Round basket boats that ferry people across the Tungabhadra",
+"when":""
+}
+],
+"name":"Hubballi (Hampi)",
+"source":"https://www.incredibleindia.gov.in/en/karnataka/hampi"
+},
+"HKT":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Patong Beach",
+"what":"Phuket's most developed beach, about 3 km long",
+"when":""
+},
+{
+"name":"Freedom Beach",
+"what":"Quieter beach on the far side of the hill from Patong",
+"when":""
+},
+{
+"name":"Bangla Rd",
+"what":"Nightlife street packed with pubs and bars",
+"when":""
+},
+{
+"name":"Ali Baba",
+"what":"Indian and Arabic restaurants in Patong",
+"when":""
+}
+],
+"name":"Phuket",
+"source":"https://en.wikivoyage.org/wiki/Patong"
+},
+"HYD":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Golconda Fort",
+"what":"Former Qutb Shahi capital with a very large outer wall",
+"when":""
+},
+{
+"name":"Qutb Shahi Tombs",
+"what":"Tombs of the Qutb Shahi dynasty rulers",
+"when":""
+},
+{
+"name":"Shadaab",
+"what":"Restaurant known for Hyderabadi mutton biryani",
+"when":""
+},
+{
+"name":"Ramoji Film City",
+"what":"Film studios over 2,000 acres, suited to a day trip",
+"when":""
+}
+],
+"name":"Hyderabad",
+"source":"https://en.wikivoyage.org/wiki/Hyderabad"
+},
+"IST":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Hagia Sophia",
+"what":"Ancient monument by Sultanahmet Square from Roman to Ottoman times",
+"when":""
+},
+{
+"name":"Basilica Cistern",
+"what":"Roman-built underground cistern in Sultanahmet",
+"when":""
+},
+{
+"name":"Princes' Islands",
+"what":"Car-free islands with wooden mansions and pine groves",
+"when":""
+},
+{
+"name":"Turkish Delight",
+"what":"Buy it fresh from a shop, in many flavours",
+"when":""
+}
+],
+"name":"Istanbul",
+"source":"https://en.wikivoyage.org/wiki/Istanbul"
+},
+"IXB":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Darjeeling Himalayan Railway",
+"what":"UNESCO-listed hill railway, running since 1881",
+"when":""
+},
+{
+"name":"Tiger Hill",
+"what":"Viewpoint at 2,590 m, 13 km from town, for sunrise over Kanchenjunga",
+"when":""
+},
+{
+"name":"Happy Valley Tea Estate",
+"what":"Tea estate with a history going back to 1854",
+"when":""
+},
+{
+"name":"Singalila National Park",
+"what":"Park on the Singalila Ridge trek, with views of Kanchenjunga and Everest",
+"when":""
+}
+],
+"name":"Bagdogra (Darjeeling)",
+"source":"https://www.incredibleindia.gov.in/en/west-bengal/darjeeling"
+},
+"IXE":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Kadri Manjunatha Temple",
+"what":"Shiva temple dating back to the 10th century",
+"when":""
+},
+{
+"name":"Panambur Beach",
+"what":"Beach for walks, water sports and picnics",
+"when":""
+},
+{
+"name":"Pilikula Nisargadhama",
+"what":"Eco-park with a zoo, botanical garden and a boating lake",
+"when":""
+},
+{
+"name":"Kudremukh National Park",
+"what":"National park near the city, popular for trekking",
+"when":"Monsoon for treks"
+}
+],
+"name":"Mangaluru",
+"source":"https://www.incredibleindia.gov.in/en/karnataka/mangalore"
+},
+"IXL":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Thiksey Monastery",
+"what":"Active Buddhist monastery known for its two-storey Maitreya statue",
+"when":""
+},
+{
+"name":"Pangong Lake",
+"what":"64 km long soda lake stretching between India and China",
+"when":""
+},
+{
+"name":"Nubra Valley",
+"what":"River valley with sand dunes, monasteries and fruit orchards",
+"when":""
+},
+{
+"name":"Tibetan market",
+"what":"Market for jewellery, souvenirs and Pashmina shawls",
+"when":""
+}
+],
+"name":"Leh-Ladakh",
+"source":"https://en.wikivoyage.org/wiki/Leh"
+},
+"IXZ":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Cellular Jail",
+"what":"Former British prison for political prisoners, now a national monument with a light show",
+"when":""
+},
+{
+"name":"North Bay Island",
+"what":"Snorkelling and glass-bottomed boat rides over coral",
+"when":""
+},
+{
+"name":"Ross Island",
+"what":"Former British administrative capital, now home to deer; a half-day trip",
+"when":""
+},
+{
+"name":"Havelock Island",
+"what":"Island reached by government and private ferries from Port Blair",
+"when":""
+}
+],
+"name":"Andaman (Port Blair and Havelock)",
+"source":"https://en.wikivoyage.org/wiki/Port_Blair"
+},
+"JAI":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Amber Fort",
+"what":"Fort-palace complex in Amber, known for the mirror-tiled Sheesh Mahal",
+"when":""
+},
+{
+"name":"Hawa Mahal",
+"what":"Five-storey sandstone palace with rows of windows over the street",
+"when":""
+},
+{
+"name":"Jantar Mantar",
+"what":"UNESCO-listed observatory with fourteen major astronomical instruments",
+"when":""
+},
+{
+"name":"Chokhi Dhani",
+"what":"Village-style venue with folk performances and a traditional Rajasthani meal",
+"when":"Best outside the rainy season"
+}
+],
+"name":"Jaipur",
+"source":"https://en.wikivoyage.org/wiki/Jaipur"
+},
+"JFK":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Empire State Building",
+"what":"Iconic 1931 skyscraper with an outdoor observation deck",
+"when":""
+},
+{
+"name":"Grand Central Terminal",
+"what":"Rail terminal with an astronomical ceiling over the main concourse",
+"when":""
+},
+{
+"name":"Rockefeller Center",
+"what":"Art Deco complex with shops, dining and a winter skating rink",
+"when":"Christmas tree and rink in winter"
+},
+{
+"name":"Bryant Park",
+"what":"Shady park behind the library with food kiosks and a carousel",
+"when":""
+}
+],
+"name":"New York",
+"source":"https://en.wikivoyage.org/wiki/Manhattan/Midtown"
+},
+"JRH":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Majuli Island",
+"what":"River island in the Brahmaputra with Hindu monasteries and tribal villages",
+"when":""
+},
+{
+"name":"Hoollongapar Gibbon Sanctuary",
+"what":"Evergreen forest near Mariani that protects hoolock gibbons",
+"when":""
+},
+{
+"name":"Kaziranga National Park",
+"what":"Park about 96 km away, known for one-horned rhinos",
+"when":"November to April"
+},
+{
+"name":"Sivasagar",
+"what":"Historic city to the east with Ahom-era monuments",
+"when":""
+}
+],
+"name":"Jorhat (Majuli)",
+"source":"https://en.wikivoyage.org/wiki/Jorhat"
+},
+"KEF":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Hallgrimskirkja",
+"what":"Hilltop church whose tower gives views over the city",
+"when":""
+},
+{
+"name":"Whale watching",
+"what":"Boat trips from the old harbour to see minke and humpback whales",
+"when":""
+},
+{
+"name":"Golden Circle",
+"what":"One-day loop to Thingvellir, Gullfoss and Geysir",
+"when":""
+},
+{
+"name":"Blue Lagoon",
+"what":"Geothermal spa southwest of Reykjavik, warm all year",
+"when":""
+}
+],
+"name":"Reykjavik / Iceland",
+"source":"https://en.wikivoyage.org/wiki/Reykjav%C3%ADk"
+},
+"KHH":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Fo Guang Shan Buddha Museum and Memorial Building",
+"what":"Large Buddhist monastery complex in Dashu, free to visit",
+"when":""
+},
+{
+"name":"Spring & Autumn Pavilions",
+"what":"Taoist temples on Lotus Lake with a dragon you can walk through",
+"when":""
+},
+{
+"name":"Love River",
+"what":"Riverside promenade for evening strolls, with live music and cafes",
+"when":""
+},
+{
+"name":"Liouhe Night Market",
+"what":"Busy night market known for seafood and snacks",
+"when":""
+}
+],
+"name":"Kaohsiung",
+"source":"https://en.wikivoyage.org/wiki/Kaohsiung"
+},
+"KTM":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Boudha Stupa (Boudhanath)",
+"what":"Huge stupa, one of Tibetan Buddhism's most sacred sites",
+"when":""
+},
+{
+"name":"Pashupatinath",
+"what":"Shiva temple with cremation ghats on the Bagmati; only Hindus enter",
+"when":""
+},
+{
+"name":"Mountain Flights",
+"what":"One-hour sightseeing flights along the Himalaya from the airport",
+"when":""
+},
+{
+"name":"Patan",
+"what":"Nearby city with the UNESCO-listed Patan Durbar Square",
+"when":""
+}
+],
+"name":"Kathmandu",
+"source":"https://en.wikivoyage.org/wiki/Kathmandu"
+},
+"KUL":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Petronas Twin Towers",
+"what":"Twin towers with a skybridge and an observation deck",
+"when":""
+},
+{
+"name":"KL Forest Eco Park",
+"what":"Rainforest park in the city with walking trails",
+"when":""
+},
+{
+"name":"Jalan Alor Food Stalls",
+"what":"Street of Malay, Chinese and Thai restaurants and stalls",
+"when":""
+},
+{
+"name":"Aquaria KLCC",
+"what":"Large aquarium with an underwater tunnel",
+"when":""
+}
+],
+"name":"Kuala Lumpur",
+"source":"https://en.wikivoyage.org/wiki/Kuala_Lumpur/Golden_Triangle"
+},
+"LAX":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Universal Studios Hollywood",
+"what":"Film studio theme park with rides such as Fast & Furious: Hollywood Drift",
+"when":""
+},
+{
+"name":"Walk of Fame Ceremony",
+"what":"Attend a star ceremony on the Hollywood Walk of Fame",
+"when":""
+},
+{
+"name":"Griffith Park",
+"what":"City park popular for biking",
+"when":""
+},
+{
+"name":"Academy Museum of Motion Pictures",
+"what":"Museum of motion pictures",
+"when":""
+}
+],
+"name":"Los Angeles",
+"source":"https://www.discoverlosangeles.com/things-to-do"
+},
+"LHR":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Tower of London",
+"what":"Historic fortress and palace, home to the Crown Jewels",
+"when":""
+},
+{
+"name":"Westminster Abbey",
+"what":"Coronation church with royal tombs and Poets' Corner",
+"when":""
+},
+{
+"name":"London Eye",
+"what":"Observation wheel with 32 glass capsules by the Thames",
+"when":""
+},
+{
+"name":"Tate Modern",
+"what":"Art gallery in the former Bankside Power Station",
+"when":""
+}
+],
+"name":"London",
+"source":"https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/top-ten-attractions"
+},
+"LUX":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Bock Casemates",
+"what":"UNESCO-listed underground casemates, described as the longest in the world",
+"when":""
+},
+{
+"name":"UNESCO Old Town and fortress walking tour",
+"what":"2.5 km walking route through the Old Town and fortress walls",
+"when":""
+},
+{
+"name":"Grand Ducal Palace",
+"what":"Town residence of the Grand Duke",
+"when":""
+},
+{
+"name":"Neumunster Abbey",
+"what":"Abbey on the Alzette river near the Grund district",
+"when":""
+}
+],
+"name":"Luxembourg",
+"source":"https://www.visitluxembourg.com/en/place/misc/luxembourg-old-quarters-and-fortifications"
+},
+"MAA":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Fort St. George",
+"what":"Fort from 1644, the first English fortress in India, with a museum",
+"when":""
+},
+{
+"name":"Marina Beach",
+"what":"Long city beach along the Bay of Bengal",
+"when":""
+},
+{
+"name":"Kapaleeswarar Temple",
+"what":"Shiva temple known for its Dravidian-style architecture",
+"when":""
+},
+{
+"name":"San Thome Basilica",
+"what":"Neo-Gothic church built over the tomb of Saint Thomas the Apostle",
+"when":""
+}
+],
+"name":"Chennai",
+"source":"https://www.incredibleindia.gov.in/en/tamil-nadu/chennai"
+},
+"MLA":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"St. John's Co Cathedral",
+"what":"Ornate church with a painted ceiling and knights' marble tombs",
+"when":""
+},
+{
+"name":"The Upper Barrakka Gardens",
+"what":"Raised gardens with views over the Grand Harbour",
+"when":""
+},
+{
+"name":"Fort St. Elmo",
+"what":"16th-century fort that held out in the Great Siege of 1565",
+"when":""
+},
+{
+"name":"Hal Saflieni Hypogeum",
+"what":"Prehistoric underground temple; daily visits are limited, so book ahead",
+"when":""
+}
+],
+"name":"Malta",
+"source":"https://en.wikivoyage.org/wiki/Valletta"
+},
+"MLE":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Hukuru Miskiy & Munnaaru",
+"what":"Mosque and minaret in Male City",
+"when":""
+},
+{
+"name":"Boduai Thila",
+"what":"Newly explored dive site with underwater pinnacles in North Male Atoll",
+"when":""
+},
+{
+"name":"Whale Sharks: Gnaviyani Atoll",
+"what":"Atoll known for whale shark encounters",
+"when":""
+},
+{
+"name":"Sandbank picnics",
+"what":"Private sandbank picnics, offered on couples' trips",
+"when":""
+}
+],
+"name":"Maldives",
+"source":"https://visitmaldives.com/en"
+},
+"MPH":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"White Beach",
+"what":"Long white-sand beach and the island's main hub",
+"when":"Calm November to April; rough June to October"
+},
+{
+"name":"Puka Beach",
+"what":"Quiet northern beach known for puka shells",
+"when":""
+},
+{
+"name":"Ariel's Point",
+"what":"Cliff diving, snorkelling and kayaking, a short boat ride away",
+"when":""
+},
+{
+"name":"D'Talipapa",
+"what":"Station 3 market selling vegetables, meat and live seafood",
+"when":""
+}
+],
+"name":"Boracay",
+"source":"https://en.wikivoyage.org/wiki/Boracay"
+},
+"MRU":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Le Morne cultural landscape",
+"what":"UNESCO-listed peninsula and mountain in the southwest",
+"when":""
+},
+{
+"name":"Ganga Talao - Grand Bassin",
+"what":"Crater lake and pilgrimage site for Mauritian Hindus",
+"when":""
+},
+{
+"name":"Black River Gorges",
+"what":"National park protecting the island's remaining native forest",
+"when":""
+},
+{
+"name":"Ile aux Cerfs",
+"what":"Island day trip by boat from Trou d'Eau Douce",
+"when":""
+}
+],
+"name":"Mauritius",
+"source":"https://en.wikivoyage.org/wiki/Mauritius"
+},
+"MUC":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Neues Rathaus",
+"what":"New Town Hall, known for its animated figurines",
+"when":""
+},
+{
+"name":"Englischer Garten",
+"what":"Large park in the north of the city",
+"when":"Best in the warmer months"
+},
+{
+"name":"River-Surfing (Eisbach)",
+"what":"Surfers riding a standing wave on the Eisbach river, all year",
+"when":""
+},
+{
+"name":"Viktualienmarkt",
+"what":"Fresh food market in the old town",
+"when":""
+}
+],
+"name":"Munich",
+"source":"https://en.wikivoyage.org/wiki/Munich",
+"veg":"Vegetarian dishes are available in some of the main restaurants"
+},
+"NRT":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Kaminarimon",
+"what":"Thunder Gate with a giant lantern and statues of Raijin and Fujin",
+"when":""
+},
+{
+"name":"Nakamise",
+"what":"Covered shopping street from Kaminarimon to the temple",
+"when":""
+},
+{
+"name":"Gojunoto",
+"what":"Five-storey pagoda said to hold some of the Buddha's ashes",
+"when":""
+},
+{
+"name":"Sanja Matsuri",
+"what":"Big festival with a procession of portable shrines",
+"when":"Third weekend of May"
+}
+],
+"name":"Tokyo",
+"source":"https://en.wikivoyage.org/wiki/Tokyo/Asakusa"
+},
+"SEA":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Space Needle",
+"what":"Seattle's landmark tower with a 360-degree observation deck",
+"when":""
+},
+{
+"name":"Pike Place Market",
+"what":"Market known for its seafood and produce stands",
+"when":""
+},
+{
+"name":"Seattle Underground Tour",
+"what":"Tour of underground parts of the Pioneer Square district",
+"when":""
+},
+{
+"name":"Mount Rainier National Park",
+"what":"Mountain park two hours away, with glaciers, wildflowers and waterfalls",
+"when":""
+}
+],
+"name":"Seattle",
+"source":"https://en.wikivoyage.org/wiki/Seattle"
+},
+"SGN":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Central Post Office",
+"what":"Landmark building in the centre, near the cathedral and Independence Palace",
+"when":""
+},
+{
+"name":"Cu Chi Tunnels",
+"what":"Large underground tunnel network from the war years",
+"when":""
+},
+{
+"name":"Ben Thanh Market",
+"what":"Market for shopping and street food",
+"when":""
+},
+{
+"name":"Cho Lon",
+"what":"District of temples, assembly halls and food culture",
+"when":""
+}
+],
+"name":"Ho Chi Minh City",
+"source":"https://vietnam.travel/places-to-go/southern-vietnam/ho-chi-minh-city"
+},
+"SIN":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Gardens by the Bay",
+"what":"Free outdoor gardens known for their Supertrees",
+"when":""
+},
+{
+"name":"Sands SkyPark",
+"what":"Rooftop observation deck on top of the Marina Bay Sands towers",
+"when":""
+},
+{
+"name":"Singapore Flyer",
+"what":"150 m observation wheel by the bay",
+"when":""
+},
+{
+"name":"Gluttons Bay",
+"what":"Outdoor eating spot with a row of well-known hawker stalls",
+"when":""
+}
+],
+"name":"Singapore",
+"source":"https://en.wikivoyage.org/wiki/Singapore/Marina_Bay"
+},
+"SKD":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Registan Square",
+"what":"Main square framed by the Ulugbek, Sherdor and Tilla-Kari madrasahs",
+"when":""
+},
+{
+"name":"Gur Emir Mausoleum",
+"what":"Tomb of Amir Timur (Tamerlane) and members of his family",
+"when":""
+},
+{
+"name":"Shahi Zinda Necropolis",
+"what":"Historic necropolis, one of the city's main sights",
+"when":""
+},
+{
+"name":"Siab bazaar",
+"what":"Market near Bibi-Hanum Mosque for dried fruit, nuts and sweets",
+"when":""
+}
+],
+"name":"Samarkand",
+"source":"https://uzbekistan.travel/en/i/samarkand"
+},
+"SXR":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Shikara ride in Dal Lake",
+"what":"Boat tour of Dal Lake, known for its shikaras and floating markets",
+"when":""
+},
+{
+"name":"Shalimar Bagh",
+"what":"Mughal garden on the northeast shore of Dal Lake, built for Nur Jahan",
+"when":""
+},
+{
+"name":"Kahwah",
+"what":"Traditional Kashmiri green tea with saffron, cinnamon and cardamom",
+"when":""
+},
+{
+"name":"Gulmarg",
+"what":"Hill station at 2,730 m, a trip from Srinagar, with winter skiing",
+"when":"December to March for skiing"
+}
+],
+"name":"Srinagar",
+"source":"https://en.wikivoyage.org/wiki/Srinagar"
+},
+"SZX":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Window of The World",
+"what":"Theme park with 1:3 scale replicas of famous landmarks",
+"when":""
+},
+{
+"name":"Dafen Oil Painting Village",
+"what":"Old Hakka village full of painting shops",
+"when":""
+},
+{
+"name":"Wutong Mountain National Park",
+"what":"Mountain near Hong Kong, popular with keen hikers",
+"when":""
+},
+{
+"name":"Huaqiangbei",
+"what":"Electronics shopping district with large markets",
+"when":""
+}
+],
+"name":"Shenzhen",
+"source":"https://en.wikivoyage.org/wiki/Shenzhen"
+},
+"TAS":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Kukeldash Madrassa",
+"what":"16th-century Quran school, one of Central Asia's largest",
+"when":""
+},
+{
+"name":"Chorsu Bazaar",
+"what":"Large Old Town market for spices, dried fruit and crafts",
+"when":""
+},
+{
+"name":"Central Asian Plov Center",
+"what":"Plov cooked outdoors in giant cauldrons",
+"when":""
+},
+{
+"name":"Lake Charvak",
+"what":"Reservoir resort about 100 km northeast, popular with locals",
+"when":""
+}
+],
+"name":"Tashkent",
+"source":"https://en.wikivoyage.org/wiki/Tashkent"
+},
+"TBS":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Narikala Fortress",
+"what":"Crumbling fortress above the old town with views over the city",
+"when":""
+},
+{
+"name":"Sulphur Baths",
+"what":"Historic bathhouses in the Abanotubani district",
+"when":""
+},
+{
+"name":"Dry Bridge Market",
+"what":"Flea market for antiques, jewellery and old instruments",
+"when":""
+},
+{
+"name":"Mestia / Svaneti region",
+"what":"Mountain region with Svan towers, glaciers and hiking",
+"when":""
+}
+],
+"name":"Tbilisi",
+"source":"https://en.wikivoyage.org/wiki/Tbilisi"
+},
+"TOS":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Northern lights",
+"what":"Aurora viewing on your own or on guided tours",
+"when":"September to early April"
+},
+{
+"name":"Whale watching",
+"what":"Trips to see orcas and humpback whales in the wild",
+"when":"November to January"
+},
+{
+"name":"Polaria",
+"what":"Arctic marine centre with seal feeding and a panoramic theatre",
+"when":""
+},
+{
+"name":"Fjord excursions",
+"what":"Boat tours of the Arctic fjords around Tromso",
+"when":""
+}
+],
+"name":"Tromso",
+"source":"https://www.visittromso.no/"
+},
+"TRV":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Sree Padmanabhaswamy Temple",
+"what":"Major Vishnu temple in the city",
+"when":""
+},
+{
+"name":"Kovalam Beach",
+"what":"Beach near the city suited to a relaxed day by the sea",
+"when":""
+},
+{
+"name":"Ponmudi",
+"what":"Hill area known for scenic trails",
+"when":""
+},
+{
+"name":"Poovar Beach",
+"what":"Beach with backwaters close by",
+"when":""
+}
+],
+"name":"Thiruvananthapuram",
+"source":"https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram"
+},
+"UDR":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"City Palace",
+"what":"Large palace complex on Lake Pichola with museum sections and gardens",
+"when":""
+},
+{
+"name":"Pichola Lake",
+"what":"Lake dotted with island palaces and bathing ghats, home to the Lake Palace",
+"when":""
+},
+{
+"name":"Dharohar Dance Show",
+"what":"Rajasthani folk dance and puppet show at Bagore-ki-Haveli",
+"when":""
+},
+{
+"name":"Kumbhalgarh",
+"what":"Day trip to a 15th-century fortress with long walls, temples and a sanctuary",
+"when":""
+}
+],
+"name":"Udaipur",
+"source":"https://en.wikivoyage.org/wiki/Udaipur"
+},
+"VNS":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Dashashwamedh Ghat",
+"what":"Main ghat on the Ganges and site of the evening aarti",
+"when":""
+},
+{
+"name":"Boat rides",
+"what":"Sunrise or sunset boat rides along the ghats",
+"when":""
+},
+{
+"name":"Kashi Vishwanath Temple",
+"what":"Famous Shiva temple, one of the 12 Jyotirlingas",
+"when":""
+},
+{
+"name":"Sarnath",
+"what":"Short trip to where the Buddha gave his first teaching",
+"when":""
+}
+],
+"name":"Varanasi",
+"source":"https://en.wikivoyage.org/wiki/Varanasi"
+},
+"XIY":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Army of Terracotta Warriors and Horses",
+"what":"Pits of terracotta soldiers, horses and chariots",
+"when":""
+},
+{
+"name":"Xi'an City Wall",
+"what":"Restored Ming-era city wall you can walk or cycle on",
+"when":""
+},
+{
+"name":"Big (Wild) Goose Pagoda",
+"what":"Tang-era pagoda and a symbol of the city",
+"when":""
+},
+{
+"name":"Hui Muslim Quarter",
+"what":"Food and souvenir streets around the Great Mosque",
+"when":""
+}
+],
+"name":"Xi'an",
+"source":"https://en.wikivoyage.org/wiki/Xi%27an"
+},
+"YVR":{
+"checked":"2026-12-21",
+"items":[
+{
+"name":"Stanley Park",
+"what":"Vancouver's most popular attraction, with trails, beaches and totem poles",
+"when":""
+},
+{
+"name":"Seawall",
+"what":"Paved path of about 22 km around Stanley Park and the shoreline",
+"when":""
+},
+{
+"name":"Granville Island",
+"what":"Arts area with a public market and shops",
+"when":""
+},
+{
+"name":"Whistler",
+"what":"Ski destination about 1.5 hours away",
+"when":"Skiing in winter, mountain biking in summer"
+}
+],
+"name":"Vancouver",
+"source":"https://en.wikivoyage.org/wiki/Vancouver",
+"veg":"The city has become much more vegetarian and vegan friendly"
+}
+},
+"programs":[
+{
+"alliance":"Star Alliance",
+"as_of":"2026-04-01",
+"good_for":"Air India flights in India and nonstop to Europe, North America and Australia; region-based award prices since April 2026.",
+"id":"air_india",
+"kind":"airline",
+"name":"Air India Maharaja Club",
+"note":"Award facts read on Air India's own press release; alliance membership not read on staralliance.com (page would not open).",
+"partners":[],
+"source":"https://www.airindia.com/content/dam/air-india/newsroom/press-releases/pdf/Press-Release-Maharaja-Club-Changes-01Apr26.pdf",
+"verified":false
+},
+{
+"alliance":"Star Alliance",
+"as_of":"2022-07-05 chart; changed 2025-11-01",
+"good_for":"Saver seats on Singapore Airlines from six Indian cities to Singapore and onward to Asia and Australia.",
+"id":"krisflyer",
+"kind":"airline",
+"name":"Singapore Airlines KrisFlyer",
+"note":"Alliance not read on staralliance.com (page would not open).",
+"partners":[],
+"source":"https://singaporeair.com/content/dam/sia/web-assets/pdfs/ppsclub-krisflyer/charts/SQ_AwdChart.pdf",
+"verified":false
+},
+{
+"alliance":"SkyTeam",
+"as_of":"2026-12-21 (read)",
+"good_for":"Air France and KLM flights from India to Europe; prices change by date, with monthly Promo Rewards.",
+"id":"flying_blue",
+"kind":"airline",
+"name":"Air France-KLM Flying Blue",
+"note":"Only SkyTeam membership verified (Air France, KLM listed). Award pricing and Promo Rewards not verified: flyingblue.com would not open.",
+"partners":[],
+"source":"https://www.skyteam.com/en/about/faq/general-alliance-questions",
+"verified":true
+},
+{
+"alliance":"oneworld",
+"as_of":"2026-12-21 (read)",
+"good_for":"Avios for oneworld flights; Avios can be moved between BA, Qatar and Finnair accounts.",
+"id":"ba_avios",
+"kind":"airline",
+"name":"British Airways Club (Avios)",
+"note":"oneworld membership verified on oneworld.com; Avios moving between programmes is from a blog (cardadvisor), not verified.",
+"partners":[
+"Qatar Airways",
+"Finnair"
+],
+"source":"https://www.oneworld.com/members",
+"verified":false
+},
+{
+"alliance":"oneworld",
+"as_of":"2026-12-21 (read)",
+"good_for":"Qatar flights from many Indian cities via Doha to Europe, Africa and the Americas.",
+"id":"qatar",
+"kind":"airline",
+"name":"Qatar Airways Privilege Club (Avios)",
+"note":"Only oneworld membership verified. Qatar award calculator showed 'service not available' when read.",
+"partners":[
+"British Airways",
+"Finnair"
+],
+"source":"https://www.oneworld.com/members",
+"verified":true
+},
+{
+"alliance":"oneworld",
+"as_of":"2026-12-21 (read)",
+"good_for":"A route to get Avios from HDFC at 1:1, then move them to BA or Qatar.",
+"id":"finnair",
+"kind":"airline",
+"name":"Finnair Plus (Avios)",
+"note":"oneworld membership verified; the HDFC to Finnair to BA/Qatar route is from a blog (cardadvisor 2026-12-13).",
+"partners":[
+"British Airways",
+"Qatar Airways"
+],
+"source":"https://www.oneworld.com/members",
+"verified":false
+},
+{
+"alliance":"oneworld",
+"as_of":"2026-12-21 (read)",
+"good_for":"Cathay Pacific via Hong Kong and oneworld partners.",
+"id":"asia_miles",
+"kind":"airline",
+"name":"Cathay Asia Miles",
+"note":"Only oneworld membership verified; Cathay award chart page returned no figures.",
+"partners":[],
+"source":"https://www.oneworld.com/members",
+"verified":true
+},
+{
+"alliance":"oneworld",
+"as_of":"2026-12-21 (read)",
+"good_for":"JAL to Japan and oneworld partner awards.",
+"id":"jal",
+"kind":"airline",
+"name":"Japan Airlines Mileage Bank",
+"note":"Only oneworld membership verified.",
+"partners":[],
+"source":"https://www.oneworld.com/members",
+"verified":true
+},
+{
+"alliance":"none",
+"as_of":"2026-12-21 (read)",
+"good_for":"Etihad flights from India via Abu Dhabi; site says flights from 10,000 miles.",
+"id":"etihad",
+"kind":"airline",
+"name":"Etihad Guest",
+"note":"Etihad page does not name an alliance; 'none' is from general knowledge.",
+"partners":[],
+"source":"https://www.etihad.com/en-in/etihadguest",
+"verified":false
+},
+{
+"alliance":"none",
+"as_of":"2026-12-21 (read)",
+"good_for":"Emirates flights from India via Dubai.",
+"id":"emirates",
+"kind":"airline",
+"name":"Emirates Skywards",
+"note":"Only SBI Card lists it as a partner (2:1). Amex India transfers to Emirates paused since 28 May 2025 (blog). Alliance from general knowledge.",
+"partners":[],
+"source":"https://sbicard.com/sbi-card-en/assets/docs/pdf/tnc/rewards-program-TnC-miles.pdf",
+"verified":false
+},
+{
+"alliance":"Star Alliance",
+"as_of":"2026-12-21 (read)",
+"good_for":"Fixed region chart for Star Alliance partner awards, e.g. India to Europe in business.",
+"id":"turkish",
+"kind":"airline",
+"name":"Turkish Airlines Miles&Smiles",
+"note":"Turkish page shows a 'Star Alliance and other partner airlines' award chart.",
+"partners":[],
+"source":"https://www.turkishairlines.com/en-int/miles-and-smiles/awards/",
+"verified":true
+},
+{
+"alliance":"Star Alliance",
+"as_of":"2026-12-21 (read)",
+"good_for":"Star Alliance awards booked through United; prices vary.",
+"id":"united",
+"kind":"airline",
+"name":"United MileagePlus",
+"note":"Source only confirms it is an HSBC transfer partner; alliance and pricing not verified.",
+"partners":[],
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"verified":false
+},
+{
+"alliance":"Star Alliance",
+"as_of":"2026-06-01",
+"good_for":"Distance-based chart; India sits in the Atlantic zone with Europe, so India to Europe is priced as one zone.",
+"id":"aeroplan",
+"kind":"airline",
+"name":"Air Canada Aeroplan",
+"note":"Zone rules read on Air Canada's page. Etihad and Emirates appear on Aeroplan's 'Select Partners' list in the June 2026 chart PDF. Alliance not read on staralliance.com.",
+"partners":[
+"Etihad Airways",
+"Emirates"
+],
+"source":"https://www.aircanada.com/in/en/aco/home/aeroplan/news/2026-an-update-on-the-aeroplan-flight-reward-chart.html",
+"verified":false
+},
+{
+"alliance":"Star Alliance",
+"as_of":"2026-12-21 (read)",
+"good_for":"Thai Airways via Bangkok to Southeast Asia.",
+"id":"thai",
+"kind":"airline",
+"name":"Thai Royal Orchid Plus",
+"note":"Source only confirms it is an HSBC transfer partner.",
+"partners":[],
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"verified":false
+},
+{
+"alliance":"SkyTeam",
+"as_of":"2026-12-21 (read)",
+"good_for":"Vietnam Airlines from India to Vietnam and on to East Asia.",
+"id":"lotusmiles",
+"kind":"airline",
+"name":"Vietnam Airlines Lotusmiles",
+"note":"Only SkyTeam membership verified (Vietnam Airlines listed).",
+"partners":[],
+"source":"https://www.skyteam.com/en/about/faq/general-alliance-questions",
+"verified":true
+},
+{
+"alliance":"SkyTeam",
+"as_of":"2026-12-21 (read)",
+"good_for":"Virgin Atlantic and SkyTeam partner awards; Amex India moves points at 5:4.",
+"id":"virgin",
+"kind":"airline",
+"name":"Virgin Atlantic Flying Club",
+"note":"Only SkyTeam membership verified (Virgin Atlantic listed).",
+"partners":[],
+"source":"https://www.skyteam.com/en/about/faq/general-alliance-questions",
+"verified":true
+},
+{
+"alliance":"none",
+"as_of":"2026-12-21 (read)",
+"good_for":"Largest hotel group in India; points prices change by date (no fixed chart).",
+"id":"marriott",
+"kind":"hotel",
+"name":"Marriott Bonvoy",
+"note":"Pricing statement from general knowledge; Marriott help page did not load. Axis removed Marriott in April 2026 (blog).",
+"partners":[],
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"verified":false
+},
+{
+"alliance":"none",
+"as_of":"2026-12-21 (read)",
+"good_for":"Fixed value: 2,000 ALL points = EUR 40 off a stay at Accor hotels (Novotel, Pullman, Sofitel, ibis etc.).",
+"id":"accor",
+"kind":"hotel",
+"name":"Accor Live Limitless (ALL)",
+"note":"EUR 40 per 2,000 points read on Accor's own HDFC terms page.",
+"partners":[],
+"source":"https://all.accor.com/loyalty-program/partners/conditions/hdfc/index.en.shtml",
+"verified":true
+},
+{
+"alliance":"none",
+"as_of":"2026-12-21 (read)",
+"good_for":"Holiday Inn, Crowne Plaza, InterContinental in India; points prices vary.",
+"id":"ihg",
+"kind":"hotel",
+"name":"IHG One Rewards",
+"note":"Source only confirms it is an HSBC transfer partner.",
+"partners":[],
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"verified":false
+},
+{
+"alliance":"none",
+"as_of":"2026-12-21 (read)",
+"good_for":"ITC hotels in India; reward nights booked on the ITC site or app.",
+"id":"club_itc",
+"kind":"hotel",
+"name":"Club ITC (Green Points)",
+"note":"ITC page gives no points-per-night figures (e-gift card: 1 Green Point = INR 0.80). Axis removed Club ITC in Sept 2026 (blog).",
+"partners":[],
+"source":"https://www.itchotels.com/in/en/clubitc/rewards",
+"verified":false
+},
+{
+"alliance":"none",
+"as_of":"2026-12-21 (read)",
+"good_for":"Wyndham hotels; often used to reach other partners.",
+"id":"wyndham",
+"kind":"hotel",
+"name":"Wyndham Rewards",
+"note":"Source only confirms it is an HSBC transfer partner; value claim not verified.",
+"partners":[],
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"verified":false
+},
+{
+"alliance":"none",
+"as_of":"2026-12-21 (read)",
+"good_for":"Radisson hotels, which are widespread in Indian tier-2 cities.",
+"id":"radisson",
+"kind":"hotel",
+"name":"Radisson Rewards",
+"note":"Source only confirms it is an SBI Card transfer partner.",
+"partners":[],
+"source":"https://sbicard.com/sbi-card-en/assets/docs/pdf/tnc/rewards-program-TnC-miles.pdf",
+"verified":false
+},
+{
+"alliance":"none",
+"as_of":"2026-08-18",
+"good_for":"Hilton, Conrad and DoubleTree hotels; Amex India gives 1.5 Hilton points per MR point.",
+"id":"hilton",
+"kind":"hotel",
+"name":"Hilton Honors",
+"note":"Blog source.",
+"partners":[],
+"source":"https://livefromalounge.com/american-express-membership-rewards-gets-a-rare-rerating-in-india-with-better-transfers-to-virgin-atlantic-and-hilton-honors/",
+"verified":false
+}
+],
+"sweet_spots":[
+{
+"as_of":"2026-10-28",
+"cabin":"economy",
+"cash_note":"",
+"from":[
+"BLR",
+"MAA",
+"DEL",
+"BOM",
+"HYD",
+"CCU"
+],
+"note":"Official 2022 chart showed 20,000; Singapore Airlines cut Economy Saver ~5% from 1 Nov 2025.",
+"points":"about 19,000 KrisFlyer miles one way (Saver)",
+"program":"krisflyer",
+"source":"https://mainlymiles.com/2026/10/19/singapore-airlines-and-scoot-krisflyer-award-prices-by-route/",
+"title":"Indian cities to Singapore in economy (Saver)",
+"to":[
+"SIN"
+],
+"verified":false,
+"why":"Low miles for a 4-6 hour flight on a top airline; HSBC and HDFC (blog) move points 1:1."
+},
+{
+"as_of":"2026-10-28",
+"cabin":"business",
+"cash_note":"",
+"from":[
+"BLR",
+"MAA",
+"DEL",
+"BOM",
+"HYD",
+"CCU"
+],
+"note":"Official 2022 chart showed 43,000; Business Saver rose ~5% from 1 Nov 2025 (official page).",
+"points":"about 45,000 KrisFlyer miles one way (Saver)",
+"program":"krisflyer",
+"source":"https://mainlymiles.com/2026/10/19/singapore-airlines-and-scoot-krisflyer-award-prices-by-route/",
+"title":"Indian cities to Singapore in business (Saver)",
+"to":[
+"SIN"
+],
+"verified":false,
+"why":"Lie-flat business to Singapore for far less than cash fares."
+},
+{
+"as_of":"2026-12-21 (read)",
+"cabin":"business",
+"cash_note":"",
+"from":[
+"DEL",
+"BOM",
+"BLR"
+],
+"note":"Partner (not Turkish-operated) flights. Chart read from page layout; check live page. Seat availability decides everything.",
+"points":"55,000 Miles&Smiles one way to Europe 1; 60,000 to Europe 2",
+"program":"turkish",
+"source":"https://www.turkishairlines.com/en-int/miles-and-smiles/awards/",
+"title":"India to Europe in business on Star Alliance partners",
+"to":[
+"Europe"
+],
+"verified":true,
+"why":"Fixed chart, not dynamic; HDFC/SBI move points 2:1, HSBC 2:1."
+},
+{
+"as_of":"2026-12-21 (read)",
+"cabin":"economy",
+"cash_note":"",
+"from":[
+"DEL",
+"BOM",
+"BLR"
+],
+"note":"Same caveats as business row.",
+"points":"30,000 Miles&Smiles one way to Europe 1; 35,000 to Europe 2",
+"program":"turkish",
+"source":"https://www.turkishairlines.com/en-int/miles-and-smiles/awards/",
+"title":"India to Europe in economy on Star Alliance partners",
+"to":[
+"Europe"
+],
+"verified":true,
+"why":"Fixed chart helps in peak summer when cash fares jump."
+},
+{
+"as_of":"2026-06-01",
+"cabin":"business",
+"cash_note":"",
+"from":[
+"DEL",
+"BOM",
+"BLR"
+],
+"note":"Was 60,000 before 1 June 2026. Other distance bands not shown on page.",
+"points":"70,000 Aeroplan points one way for a 4,001-6,000 mile partner flight (from 1 Jun 2026); shorter trips cost less",
+"program":"aeroplan",
+"source":"https://www.aircanada.com/in/en/aco/home/aeroplan/news/2026-an-update-on-the-aeroplan-flight-reward-chart.html",
+"title":"India to Europe in business on partners (Aeroplan)",
+"to":[
+"Europe"
+],
+"verified":true,
+"why":"India and Europe share Aeroplan's Atlantic zone, so pricing is by distance only."
+},
+{
+"as_of":"2026-04-01",
+"cabin":"economy",
+"cash_note":"",
+"from":[
+"DEL",
+"BOM",
+"BLR",
+"HYD",
+"MAA",
+"CCU"
+],
+"note":"'Lowest fare' figures; Air India does not say if pricing is fixed or dynamic.",
+"points":"from 1,500 Maharaja Points one way; e.g. Delhi-Mumbai 5,000",
+"program":"air_india",
+"source":"https://www.airindia.com/content/dam/air-india/newsroom/press-releases/pdf/Press-Release-Maharaja-Club-Changes-01Apr26.pdf",
+"title":"Air India domestic award flights",
+"to":[
+"domestic"
+],
+"verified":true,
+"why":"Cheap way to use small balances; many banks move points to Air India."
+},
+{
+"as_of":"2026-04-01",
+"cabin":"business",
+"cash_note":"",
+"from":[
+"DEL",
+"BLR"
+],
+"note":"Delhi-Mumbai business: 20,000.",
+"points":"about 25,000 Maharaja Points one way (lowest)",
+"program":"air_india",
+"source":"https://www.airindia.com/content/dam/air-india/newsroom/press-releases/pdf/Press-Release-Maharaja-Club-Changes-01Apr26.pdf",
+"title":"Delhi-Bengaluru in business on Air India",
+"to":[
+"BLR",
+"DEL"
+],
+"verified":true,
+"why":"Business on a busy trunk route for modest points."
+},
+{
+"as_of":"2026-04-01",
+"cabin":"economy",
+"cash_note":"",
+"from":[
+"DEL"
+],
+"note":"Went up from 30,000 in April 2026.",
+"points":"from 35,000 Maharaja Points one way (Europe from 35,000)",
+"program":"air_india",
+"source":"https://www.airindia.com/content/dam/air-india/newsroom/press-releases/pdf/Press-Release-Maharaja-Club-Changes-01Apr26.pdf",
+"title":"Delhi to London in economy on Air India",
+"to":[
+"LHR"
+],
+"verified":true,
+"why":"Nonstop to Europe at a fixed regional starting price."
+},
+{
+"as_of":"2026-04-01",
+"cabin":"business",
+"cash_note":"",
+"from":[
+"DEL",
+"BOM"
+],
+"note":"Delhi-San Francisco and Mumbai-Newark examples. Economy to US from 40,000.",
+"points":"about 1,30,000 Maharaja Points one way (lowest)",
+"program":"air_india",
+"source":"https://www.airindia.com/content/dam/air-india/newsroom/press-releases/pdf/Press-Release-Maharaja-Club-Changes-01Apr26.pdf",
+"title":"India to the US in business on Air India nonstop",
+"to":[
+"SFO",
+"EWR"
+],
+"verified":true,
+"why":"Nonstop business to the US; cut from 1,85,000-2,00,000 in April 2026."
+},
+{
+"as_of":"2026-11-22",
+"cabin":"business",
+"cash_note":"",
+"from":[
+"BOM"
+],
+"note":"Conflict: flightpoints says ~26,000; awardtravelfinder (Oct 2026) says 37,500 off-peak. Qatar calculator was down when read.",
+"points":"dynamic: check Qatar's calculator; blogs report about 26,000 to 37,500 Avios one way",
+"program":"qatar",
+"source":"https://flightpoints.com/blogs/avios-sweet-spots-from-india-best-redemptions/",
+"title":"Mumbai to Doha in business (Avios)",
+"to":[
+"DOH"
+],
+"verified":false,
+"why":"Short business hop, also a first leg to Europe via Doha."
+},
+{
+"as_of":"2026-12-21 (read)",
+"cabin":"hotel",
+"cash_note":"",
+"from":[
+"DEL",
+"BOM",
+"BLR",
+"HYD",
+"MAA",
+"CCU"
+],
+"note":"HDFC/SBI/Kotak/Axis move at 2:1, which halves the value per bank point.",
+"points":"2,000 ALL points = EUR 40 off the bill (fixed)",
+"program":"accor",
+"source":"https://all.accor.com/loyalty-program/partners/conditions/hdfc/index.en.shtml",
+"title":"Accor hotels in India with ALL points",
+"to":[],
+"verified":true,
+"why":"Fixed value, no blackout dates; HSBC moves points 1:1 to Accor."
+}
+],
+"transfers":[
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":1,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 partner points, in multiples of 100",
+"note":"Blog says 1:1; Singapore Airlines' own page says 'up to 1 mile per point depending on card' and that HDFC conversion is done in NetBanking, not SmartBuy.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"krisflyer",
+"rate":"1 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"7 to 10 business days (Singapore Airlines page)",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":1,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 partner points, in multiples of 100",
+"note":"Blog figure; HDFC points to SmartBuy Miles Transfer for the live list.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"flying_blue",
+"rate":"1 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"instant to 72 hours (as SmartBuy shows, per blog)",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":1,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 partner points, in multiples of 100",
+"note":"Blog figure; HDFC points to SmartBuy Miles Transfer for the live list.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"finnair",
+"rate":"1 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"instant to 72 hours (as SmartBuy shows, per blog)",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":1,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 partner points, in multiples of 100",
+"note":"Blog figure; HDFC points to SmartBuy Miles Transfer for the live list.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"lotusmiles",
+"rate":"1 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"instant to 72 hours (as SmartBuy shows, per blog)",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":1,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 partner points, in multiples of 100",
+"note":"Blog figure; HDFC points to SmartBuy Miles Transfer for the live list.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"wyndham",
+"rate":"1 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"instant to 72 hours (as SmartBuy shows, per blog)",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":1,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 partner points, in multiples of 100",
+"note":"Blog figure; HDFC points to SmartBuy Miles Transfer for the live list.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"ihg",
+"rate":"1 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"instant to 72 hours (as SmartBuy shows, per blog)",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":1,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 partner points, in multiples of 100",
+"note":"Blog figure; HDFC points to SmartBuy Miles Transfer for the live list.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"radisson",
+"rate":"1 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"instant to 72 hours (as SmartBuy shows, per blog)",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":2,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 partner points, in multiples of 100",
+"note":"Blog figure; minimum 100 Green Points (200 RP).",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"club_itc",
+"rate":"2 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"instant to 72 hours (as SmartBuy shows, per blog)",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":2,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 partner points, in multiples of 100",
+"note":"Blog figure; HDFC points to SmartBuy Miles Transfer for the live list.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"united",
+"rate":"2 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"instant to 72 hours (as SmartBuy shows, per blog)",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":2,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 partner points, in multiples of 100",
+"note":"Cut from 1:1 to 2:1 in January 2024 (blogs). Blog figure.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"turkish",
+"rate":"2 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"instant to 72 hours (as SmartBuy shows, per blog)",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":2,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 partner points, in multiples of 100",
+"note":"Blog figure; HDFC points to SmartBuy Miles Transfer for the live list.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"ba_avios",
+"rate":"2 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"instant to 72 hours (as SmartBuy shows, per blog)",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":2,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 partner points, in multiples of 100",
+"note":"Blog figure; HDFC points to SmartBuy Miles Transfer for the live list.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"qatar",
+"rate":"2 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"instant to 72 hours (as SmartBuy shows, per blog)",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":2,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 partner points, in multiples of 100",
+"note":"Blog figure; HDFC points to SmartBuy Miles Transfer for the live list.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"aeroplan",
+"rate":"2 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"instant to 72 hours (as SmartBuy shows, per blog)",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":2,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 partner points, in multiples of 100",
+"note":"Blog figure; HDFC points to SmartBuy Miles Transfer for the live list.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"etihad",
+"rate":"2 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"instant to 72 hours (as SmartBuy shows, per blog)",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":2,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 partner points, in multiples of 100",
+"note":"Blog figure; HDFC points to SmartBuy Miles Transfer for the live list.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"thai",
+"rate":"2 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"instant to 72 hours (as SmartBuy shows, per blog)",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":2,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 partner points, in multiples of 100",
+"note":"Blog figure; HDFC points to SmartBuy Miles Transfer for the live list.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"marriott",
+"rate":"2 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"instant to 72 hours (as SmartBuy shows, per blog)",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HDFC Bank",
+"bank_points":2,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"100 Maharaja Points, in multiples of 100",
+"note":"Cap is from a blog, not the Air India page.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"air_india",
+"rate":"2 : 1",
+"source":"https://www.airindia.com/in/en/maharaja-club/partner-offers/hdfc-bank-credit-cards.html",
+"then":"",
+"then_rate":"",
+"time":"2 to 4 working days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HDFC Bank",
+"bank_points":2,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"",
+"note":"Cathay page: 100 points = 50 miles for Infinia and Diners Black.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"asia_miles",
+"rate":"2 : 1",
+"source":"https://www.cathaypacific.com/cx/en_AE/our-partners/hdfc-bank.html",
+"then":"",
+"then_rate":"",
+"time":"up to 1 working day (blog)",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HDFC Bank",
+"bank_points":2,
+"cap":"Infinia: 1,50,000 points a month; Diners Club Black: 75,000 a month (shared with SmartBuy flights and hotels)",
+"cards":[
+"Infinia",
+"Infinia Metal",
+"Diners Club Black",
+"Diners Club Black Metal"
+],
+"fee":"",
+"minimum":"",
+"note":"Accor page: 2,000 HDFC points = 1,000 ALL points (= EUR 40). Page names no specific cards.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"accor",
+"rate":"2 : 1",
+"source":"https://all.accor.com/loyalty-program/partners/conditions/hdfc/index.en.shtml",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HDFC Bank",
+"bank_points":3,
+"cap":"50,000 points a month (blog)",
+"cards":[
+"Regalia Gold"
+],
+"fee":"",
+"minimum":"100 Maharaja Points, in multiples of 100",
+"note":"",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"air_india",
+"rate":"3 : 1",
+"source":"https://www.airindia.com/in/en/maharaja-club/partner-offers/hdfc-bank-credit-cards.html",
+"then":"",
+"then_rate":"",
+"time":"2 to 4 working days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HDFC Bank",
+"bank_points":3,
+"cap":"50,000 points a month (blog)",
+"cards":[
+"Regalia Gold"
+],
+"fee":"",
+"minimum":"",
+"note":"Cathay page: 150 points = 50 miles.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"asia_miles",
+"rate":"3 : 1",
+"source":"https://www.cathaypacific.com/cx/en_AE/our-partners/hdfc-bank.html",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-13",
+"bank":"HDFC Bank",
+"bank_points":2,
+"cap":"50,000 points a month (blog)",
+"cards":[
+"Regalia Gold"
+],
+"fee":"",
+"minimum":"",
+"note":"Blog figure.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"krisflyer",
+"rate":"2 : 1",
+"source":"https://cardadvisor.in/articles/hdfc-reward-points-transfer-guide",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":1,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Group A. Ratio valid until 31 Dec 2026. From 1 Jan 2027 Atlas gets 2 EDGE Miles = 1 point for Group A and 1:1 for Group B (Axis notice reported by blogs, Dec 2026).",
+"partner_points":2,
+"points_name":"EDGE Miles",
+"program":"krisflyer",
+"rate":"1 : 2",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":[
+2,
+1
+],
+"then_rate":"2 : 1",
+"time":"up to 15 business days (Singapore Airlines page)",
+"until":"2026-12-31",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":1,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Group A. Ratio valid until 31 Dec 2026. From 1 Jan 2027 Atlas gets 2 EDGE Miles = 1 point for Group A and 1:1 for Group B (Axis notice reported by blogs, Dec 2026).",
+"partner_points":2,
+"points_name":"EDGE Miles",
+"program":"flying_blue",
+"rate":"1 : 2",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":[
+2,
+1
+],
+"then_rate":"2 : 1",
+"time":"",
+"until":"2026-12-31",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":1,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Group A. Ratio valid until 31 Dec 2026. From 1 Jan 2027 Atlas gets 2 EDGE Miles = 1 point for Group A and 1:1 for Group B (Axis notice reported by blogs, Dec 2026).",
+"partner_points":2,
+"points_name":"EDGE Miles",
+"program":"etihad",
+"rate":"1 : 2",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":[
+2,
+1
+],
+"then_rate":"2 : 1",
+"time":"",
+"until":"2026-12-31",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":1,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Group A. Ratio valid until 31 Dec 2026. From 1 Jan 2027 Atlas gets 2 EDGE Miles = 1 point for Group A and 1:1 for Group B (Axis notice reported by blogs, Dec 2026).",
+"partner_points":2,
+"points_name":"EDGE Miles",
+"program":"turkish",
+"rate":"1 : 2",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":[
+2,
+1
+],
+"then_rate":"2 : 1",
+"time":"",
+"until":"2026-12-31",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":1,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Group A. Ratio valid until 31 Dec 2026. From 1 Jan 2027 Atlas gets 2 EDGE Miles = 1 point for Group A and 1:1 for Group B (Axis notice reported by blogs, Dec 2026).",
+"partner_points":2,
+"points_name":"EDGE Miles",
+"program":"united",
+"rate":"1 : 2",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":[
+2,
+1
+],
+"then_rate":"2 : 1",
+"time":"",
+"until":"2026-12-31",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":1,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Group A. Ratio valid until 31 Dec 2026. From 1 Jan 2027 Atlas gets 2 EDGE Miles = 1 point for Group A and 1:1 for Group B (Axis notice reported by blogs, Dec 2026).",
+"partner_points":2,
+"points_name":"EDGE Miles",
+"program":"aeroplan",
+"rate":"1 : 2",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":[
+2,
+1
+],
+"then_rate":"2 : 1",
+"time":"",
+"until":"2026-12-31",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":1,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Group A. Ratio valid until 31 Dec 2026. From 1 Jan 2027 Atlas gets 2 EDGE Miles = 1 point for Group A and 1:1 for Group B (Axis notice reported by blogs, Dec 2026).",
+"partner_points":2,
+"points_name":"EDGE Miles",
+"program":"thai",
+"rate":"1 : 2",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":[
+2,
+1
+],
+"then_rate":"2 : 1",
+"time":"",
+"until":"2026-12-31",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":1,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Group A. Ratio valid until 31 Dec 2026. From 1 Jan 2027 Atlas gets 2 EDGE Miles = 1 point for Group A and 1:1 for Group B (Axis notice reported by blogs, Dec 2026).",
+"partner_points":2,
+"points_name":"EDGE Miles",
+"program":"jal",
+"rate":"1 : 2",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":[
+2,
+1
+],
+"then_rate":"2 : 1",
+"time":"",
+"until":"2026-12-31",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":1,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Group A. Ratio valid until 31 Dec 2026. From 1 Jan 2027 Atlas gets 2 EDGE Miles = 1 point for Group A and 1:1 for Group B (Axis notice reported by blogs, Dec 2026).",
+"partner_points":2,
+"points_name":"EDGE Miles",
+"program":"wyndham",
+"rate":"1 : 2",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":[
+2,
+1
+],
+"then_rate":"2 : 1",
+"time":"",
+"until":"2026-12-31",
+"verified":false
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"Axis Bank",
+"bank_points":1,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"",
+"note":"Group A (moved from B in Sept 2026, blog). Ratio valid until 31 Dec 2026. From 1 Jan 2027 Atlas gets 2 EDGE Miles = 1 point for Group A and 1:1 for Group B (Axis notice reported by blogs, Dec 2026).",
+"partner_points":2,
+"points_name":"EDGE Miles",
+"program":"air_india",
+"rate":"1 : 2",
+"source":"https://www.airindia.com/jp/ja/maharaja-club/partner-offers/axis.html",
+"then":[
+2,
+1
+],
+"then_rate":"2 : 1",
+"time":"within 5 business days",
+"until":"2026-12-31",
+"verified":true
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":2,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Lower-rate Group A partner (already 2:1). Accor and Qatar were dropped in April 2026 and later restored (blogs).",
+"partner_points":1,
+"points_name":"EDGE Miles",
+"program":"accor",
+"rate":"2 : 1",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":2,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Lower-rate Group A partner (already 2:1). Accor and Qatar were dropped in April 2026 and later restored (blogs).",
+"partner_points":1,
+"points_name":"EDGE Miles",
+"program":"asia_miles",
+"rate":"2 : 1",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":2,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Lower-rate Group A partner (already 2:1). Accor and Qatar were dropped in April 2026 and later restored (blogs).",
+"partner_points":1,
+"points_name":"EDGE Miles",
+"program":"qatar",
+"rate":"2 : 1",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":2,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Lower-rate Group A partner (already 2:1). Accor and Qatar were dropped in April 2026 and later restored (blogs).",
+"partner_points":1,
+"points_name":"EDGE Miles",
+"program":"ba_avios",
+"rate":"2 : 1",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":2,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Lower-rate Group A partner (already 2:1). Accor and Qatar were dropped in April 2026 and later restored (blogs).",
+"partner_points":1,
+"points_name":"EDGE Miles",
+"program":"finnair",
+"rate":"2 : 1",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":2,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Lower-rate Group A partner (already 2:1). Accor and Qatar were dropped in April 2026 and later restored (blogs).",
+"partner_points":1,
+"points_name":"EDGE Miles",
+"program":"lotusmiles",
+"rate":"2 : 1",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":1,
+"cap":"30,000 EDGE Miles a year to all Group A partners combined; 1,20,000 to Group B; 1,50,000 total",
+"cards":[
+"Atlas"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Group B, added in 2026. Ratio valid until 31 Dec 2026. From 1 Jan 2027 Atlas gets 2 EDGE Miles = 1 point for Group A and 1:1 for Group B (Axis notice reported by blogs, Dec 2026).",
+"partner_points":2,
+"points_name":"EDGE Miles",
+"program":"hilton",
+"rate":"1 : 2",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":[
+1,
+1
+],
+"then_rate":"1 : 1",
+"time":"",
+"until":"2026-12-31",
+"verified":false
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"Axis Bank",
+"bank_points":5,
+"cap":"1,00,000 EDGE Reward Points a year to Group A (blog)",
+"cards":[
+"Magnus",
+"Reserve"
+],
+"fee":"",
+"minimum":"",
+"note":"",
+"partner_points":2,
+"points_name":"EDGE Reward Points",
+"program":"air_india",
+"rate":"5 : 2",
+"source":"https://www.airindia.com/jp/ja/maharaja-club/partner-offers/axis.html",
+"then":"",
+"then_rate":"",
+"time":"within 5 business days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":5,
+"cap":"1,00,000 a year to Group A (blog)",
+"cards":[
+"Magnus",
+"Reserve"
+],
+"fee":"",
+"minimum":"300 EDGE Reward Points (blog)",
+"note":"Lower-rate Group A partners (Accor, Cathay, BA, Finnair, Qatar, Vietnam) are 5:1.",
+"partner_points":2,
+"points_name":"EDGE Reward Points",
+"program":"krisflyer",
+"rate":"5 : 2",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"Axis Bank",
+"bank_points":5,
+"cap":"3,00,000 a year to Group A (blog)",
+"cards":[
+"Burgundy Private"
+],
+"fee":"",
+"minimum":"",
+"note":"",
+"partner_points":4,
+"points_name":"EDGE Reward Points",
+"program":"air_india",
+"rate":"5 : 4",
+"source":"https://www.airindia.com/jp/ja/maharaja-club/partner-offers/axis.html",
+"then":"",
+"then_rate":"",
+"time":"within 5 business days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":1,
+"cap":"1,50,000 a year to Group A (blog)",
+"cards":[
+"Olympus"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Lower-rate Group A partners are 1:2.",
+"partner_points":4,
+"points_name":"EDGE Miles",
+"program":"krisflyer",
+"rate":"1 : 4",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":1,
+"cap":"1,00,000 a year to Group A (blog)",
+"cards":[
+"Horizon"
+],
+"fee":"",
+"minimum":"500 EDGE Miles (blog)",
+"note":"Lower-rate Group A partners are 2:1.",
+"partner_points":1,
+"points_name":"EDGE Miles",
+"program":"krisflyer",
+"rate":"1 : 1",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-02",
+"bank":"Axis Bank",
+"bank_points":5,
+"cap":"2,00,000 a year to Group A (blog)",
+"cards":[
+"Magnus for Burgundy"
+],
+"fee":"",
+"minimum":"",
+"note":"From 1 Jan 2027: 5:2 for Group A and 5:3 for Group B (blogs).",
+"partner_points":4,
+"points_name":"EDGE Reward Points",
+"program":"krisflyer",
+"rate":"5 : 4",
+"source":"https://cardmaven.in/axis-bank-transfer-partners/",
+"then":[
+5,
+2
+],
+"then_rate":"5 : 2",
+"time":"",
+"until":"2026-12-31",
+"verified":false
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"American Express India",
+"bank_points":2,
+"cap":"",
+"cards":[
+"Platinum Travel",
+"Gold Charge",
+"Platinum Charge",
+"Membership Rewards Credit Card",
+"SmartEarn"
+],
+"fee":"",
+"minimum":"",
+"note":"Blog figure; Amex says check the live ratio after logging in. Since 15 Nov 2026 each card keeps its own MR balance (blog). Singapore Airlines' page confirms Amex is a partner but says to ask Amex for the ratio.",
+"partner_points":1,
+"points_name":"Membership Rewards points",
+"program":"krisflyer",
+"rate":"2 : 1",
+"source":"https://cardadvisor.in/articles/amex-membership-rewards-guide-2026",
+"then":"",
+"then_rate":"",
+"time":"up to 15 working days",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"American Express India",
+"bank_points":2,
+"cap":"",
+"cards":[
+"Platinum Travel",
+"Gold Charge",
+"Platinum Charge",
+"Membership Rewards Credit Card",
+"SmartEarn"
+],
+"fee":"",
+"minimum":"",
+"note":"Blog figure; Amex says check the live ratio after logging in. Since 15 Nov 2026 each card keeps its own MR balance (blog).",
+"partner_points":1,
+"points_name":"Membership Rewards points",
+"program":"ba_avios",
+"rate":"2 : 1",
+"source":"https://cardadvisor.in/articles/amex-membership-rewards-guide-2026",
+"then":"",
+"then_rate":"",
+"time":"3 to 5 working days",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"American Express India",
+"bank_points":2,
+"cap":"",
+"cards":[
+"Platinum Travel",
+"Gold Charge",
+"Platinum Charge",
+"Membership Rewards Credit Card",
+"SmartEarn"
+],
+"fee":"",
+"minimum":"",
+"note":"Blog figure; Amex says check the live ratio after logging in. Since 15 Nov 2026 each card keeps its own MR balance (blog).",
+"partner_points":1,
+"points_name":"Membership Rewards points",
+"program":"qatar",
+"rate":"2 : 1",
+"source":"https://cardadvisor.in/articles/amex-membership-rewards-guide-2026",
+"then":"",
+"then_rate":"",
+"time":"3 to 5 working days",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"American Express India",
+"bank_points":2,
+"cap":"",
+"cards":[
+"Platinum Travel",
+"Gold Charge",
+"Platinum Charge",
+"Membership Rewards Credit Card",
+"SmartEarn"
+],
+"fee":"",
+"minimum":"",
+"note":"Blog figure; Amex says check the live ratio after logging in. Since 15 Nov 2026 each card keeps its own MR balance (blog).",
+"partner_points":1,
+"points_name":"Membership Rewards points",
+"program":"asia_miles",
+"rate":"2 : 1",
+"source":"https://cardadvisor.in/articles/amex-membership-rewards-guide-2026",
+"then":"",
+"then_rate":"",
+"time":"3 to 5 working days",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"American Express India",
+"bank_points":1,
+"cap":"",
+"cards":[
+"Platinum Travel",
+"Gold Charge",
+"Platinum Charge",
+"Membership Rewards Credit Card",
+"SmartEarn"
+],
+"fee":"",
+"minimum":"100 MR, in multiples of 100",
+"note":"Blog figure; Amex says check the live ratio after logging in. Since 15 Nov 2026 each card keeps its own MR balance (blog).",
+"partner_points":1,
+"points_name":"Membership Rewards points",
+"program":"marriott",
+"rate":"1 : 1",
+"source":"https://cardadvisor.in/articles/amex-membership-rewards-guide-2026",
+"then":"",
+"then_rate":"",
+"time":"instant, up to 7 days",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-08-18",
+"bank":"American Express India",
+"bank_points":5,
+"cap":"",
+"cards":[
+"Platinum Travel",
+"Gold Charge",
+"Platinum Charge",
+"Membership Rewards Credit Card",
+"SmartEarn"
+],
+"fee":"",
+"minimum":"800 MR, then multiples of 400 (cardadvisor)",
+"note":"Improved from 2:1 on 18 Aug 2026 (blog).",
+"partner_points":4,
+"points_name":"Membership Rewards points",
+"program":"virgin",
+"rate":"5 : 4",
+"source":"https://livefromalounge.com/american-express-membership-rewards-gets-a-rare-rerating-in-india-with-better-transfers-to-virgin-atlantic-and-hilton-honors/",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-08-18",
+"bank":"American Express India",
+"bank_points":2,
+"cap":"",
+"cards":[
+"Platinum Travel",
+"Gold Charge",
+"Platinum Charge",
+"Membership Rewards Credit Card",
+"SmartEarn"
+],
+"fee":"",
+"minimum":"1,000 MR (cardadvisor)",
+"note":"Improved from 1:0.9 to 1:1.5 on 18 Aug 2026 (blog).",
+"partner_points":3,
+"points_name":"Membership Rewards points",
+"program":"hilton",
+"rate":"2 : 3",
+"source":"https://livefromalounge.com/american-express-membership-rewards-gets-a-rare-rerating-in-india-with-better-transfers-to-virgin-atlantic-and-hilton-honors/",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"American Express India",
+"bank_points":3,
+"cap":"900,000 MR per transfer or calendar year",
+"cards":[
+"Platinum Travel",
+"Gold Charge",
+"Membership Rewards Credit Card",
+"SmartEarn",
+"Platinum Reserve"
+],
+"fee":"",
+"minimum":"900 MR per transfer",
+"note":"Added 8 Dec 2026 (blog).",
+"partner_points":1,
+"points_name":"Membership Rewards points",
+"program":"air_india",
+"rate":"3 : 1",
+"source":"https://www.airindia.com/in/en/maharaja-club/partner-offers/american-express.html",
+"then":"",
+"then_rate":"",
+"time":"usually instant; up to 48 hours, rarely 7 days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"American Express India",
+"bank_points":5,
+"cap":"900,000 MR per transfer or calendar year",
+"cards":[
+"Platinum Charge",
+"Centurion"
+],
+"fee":"",
+"minimum":"900 MR per transfer",
+"note":"",
+"partner_points":2,
+"points_name":"Membership Rewards points",
+"program":"air_india",
+"rate":"5 : 2",
+"source":"https://www.airindia.com/in/en/maharaja-club/partner-offers/american-express.html",
+"then":"",
+"then_rate":"",
+"time":"usually instant; up to 48 hours, rarely 7 days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HSBC India",
+"bank_points":1,
+"cap":"",
+"cards":[
+"TravelOne"
+],
+"fee":"",
+"minimum":"",
+"note":"HSBC page gives no minimum amount, fee or cap; it says the list may change. Premier card not checked.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"air_india",
+"rate":"1 : 1",
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"then":"",
+"then_rate":"",
+"time":"5 working days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HSBC India",
+"bank_points":1,
+"cap":"",
+"cards":[
+"TravelOne"
+],
+"fee":"",
+"minimum":"",
+"note":"HSBC page gives no minimum amount, fee or cap; it says the list may change. Premier card not checked.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"flying_blue",
+"rate":"1 : 1",
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"then":"",
+"then_rate":"",
+"time":"instant or 1 working day",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HSBC India",
+"bank_points":1,
+"cap":"",
+"cards":[
+"TravelOne"
+],
+"fee":"",
+"minimum":"",
+"note":"HSBC page gives no minimum amount, fee or cap; it says the list may change. Premier card not checked.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"ba_avios",
+"rate":"1 : 1",
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"then":"",
+"then_rate":"",
+"time":"instant or 1 working day",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HSBC India",
+"bank_points":1,
+"cap":"",
+"cards":[
+"TravelOne"
+],
+"fee":"",
+"minimum":"",
+"note":"HSBC page gives no minimum amount, fee or cap; it says the list may change. Premier card not checked.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"etihad",
+"rate":"1 : 1",
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"then":"",
+"then_rate":"",
+"time":"instant or 1 working day",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HSBC India",
+"bank_points":1,
+"cap":"",
+"cards":[
+"TravelOne"
+],
+"fee":"",
+"minimum":"",
+"note":"HSBC page gives no minimum amount, fee or cap; it says the list may change. Premier card not checked.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"jal",
+"rate":"1 : 1",
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"then":"",
+"then_rate":"",
+"time":"10 working days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HSBC India",
+"bank_points":1,
+"cap":"",
+"cards":[
+"TravelOne"
+],
+"fee":"",
+"minimum":"",
+"note":"HSBC page gives no minimum amount, fee or cap; it says the list may change. Premier card not checked.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"krisflyer",
+"rate":"1 : 1",
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"then":"",
+"then_rate":"",
+"time":"instant or 1 working day",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HSBC India",
+"bank_points":1,
+"cap":"",
+"cards":[
+"TravelOne"
+],
+"fee":"",
+"minimum":"",
+"note":"HSBC page gives no minimum amount, fee or cap; it says the list may change. Premier card not checked.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"qatar",
+"rate":"1 : 1",
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"then":"",
+"then_rate":"",
+"time":"instant or 1 working day",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HSBC India",
+"bank_points":1,
+"cap":"",
+"cards":[
+"TravelOne"
+],
+"fee":"",
+"minimum":"",
+"note":"HSBC page gives no minimum amount, fee or cap; it says the list may change. Premier card not checked.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"thai",
+"rate":"1 : 1",
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"then":"",
+"then_rate":"",
+"time":"instant or 1 working day",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HSBC India",
+"bank_points":2,
+"cap":"",
+"cards":[
+"TravelOne"
+],
+"fee":"",
+"minimum":"",
+"note":"HSBC page gives no minimum amount, fee or cap; it says the list may change. Premier card not checked.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"turkish",
+"rate":"2 : 1",
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"then":"",
+"then_rate":"",
+"time":"instant or 1 working day",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HSBC India",
+"bank_points":2,
+"cap":"",
+"cards":[
+"TravelOne"
+],
+"fee":"",
+"minimum":"",
+"note":"HSBC page gives no minimum amount, fee or cap; it says the list may change. Premier card not checked.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"united",
+"rate":"2 : 1",
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"then":"",
+"then_rate":"",
+"time":"instant or 1 working day",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HSBC India",
+"bank_points":1,
+"cap":"",
+"cards":[
+"TravelOne"
+],
+"fee":"",
+"minimum":"",
+"note":"HSBC page gives no minimum amount, fee or cap; it says the list may change. Premier card not checked.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"lotusmiles",
+"rate":"1 : 1",
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"then":"",
+"then_rate":"",
+"time":"instant or 1 working day",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HSBC India",
+"bank_points":1,
+"cap":"",
+"cards":[
+"TravelOne"
+],
+"fee":"",
+"minimum":"",
+"note":"HSBC page gives no minimum amount, fee or cap; it says the list may change. Premier card not checked.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"accor",
+"rate":"1 : 1",
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"then":"",
+"then_rate":"",
+"time":"instant or 1 business day",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HSBC India",
+"bank_points":1,
+"cap":"",
+"cards":[
+"TravelOne"
+],
+"fee":"",
+"minimum":"",
+"note":"HSBC page gives no minimum amount, fee or cap; it says the list may change. Premier card not checked.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"ihg",
+"rate":"1 : 1",
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"then":"",
+"then_rate":"",
+"time":"instant or 1 business day",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HSBC India",
+"bank_points":1,
+"cap":"",
+"cards":[
+"TravelOne"
+],
+"fee":"",
+"minimum":"",
+"note":"HSBC page gives no minimum amount, fee or cap; it says the list may change. Premier card not checked.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"marriott",
+"rate":"1 : 1",
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"then":"",
+"then_rate":"",
+"time":"instant or 1 business day",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"HSBC India",
+"bank_points":1,
+"cap":"",
+"cards":[
+"TravelOne"
+],
+"fee":"",
+"minimum":"",
+"note":"HSBC page gives no minimum amount, fee or cap; it says the list may change. Premier card not checked.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"wyndham",
+"rate":"1 : 1",
+"source":"https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/",
+"then":"",
+"then_rate":"",
+"time":"instant or 1 business day",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"SBI Card",
+"bank_points":1,
+"cap":"",
+"cards":[
+"MILES",
+"MILES PRIME",
+"MILES ELITE"
+],
+"fee":"",
+"minimum":"blocks of 2,000 (blog)",
+"note":"Primary cardholder only; final once done. Terms PDF has no date.",
+"partner_points":1,
+"points_name":"Travel Credits",
+"program":"ba_avios",
+"rate":"1 : 1",
+"source":"https://sbicard.com/sbi-card-en/assets/docs/pdf/tnc/rewards-program-TnC-miles.pdf",
+"then":"",
+"then_rate":"",
+"time":"processed within up to 21 days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"SBI Card",
+"bank_points":1,
+"cap":"",
+"cards":[
+"MILES",
+"MILES PRIME",
+"MILES ELITE"
+],
+"fee":"",
+"minimum":"blocks of 2,000 (blog)",
+"note":"Primary cardholder only; final once done. Terms PDF has no date.",
+"partner_points":1,
+"points_name":"Travel Credits",
+"program":"asia_miles",
+"rate":"1 : 1",
+"source":"https://sbicard.com/sbi-card-en/assets/docs/pdf/tnc/rewards-program-TnC-miles.pdf",
+"then":"",
+"then_rate":"",
+"time":"processed within up to 21 days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"SBI Card",
+"bank_points":2,
+"cap":"",
+"cards":[
+"MILES",
+"MILES PRIME",
+"MILES ELITE"
+],
+"fee":"",
+"minimum":"blocks of 2,000 (blog)",
+"note":"Primary cardholder only; final once done. Terms PDF has no date.",
+"partner_points":1,
+"points_name":"Travel Credits",
+"program":"emirates",
+"rate":"2 : 1",
+"source":"https://sbicard.com/sbi-card-en/assets/docs/pdf/tnc/rewards-program-TnC-miles.pdf",
+"then":"",
+"then_rate":"",
+"time":"processed within up to 21 days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"SBI Card",
+"bank_points":1,
+"cap":"",
+"cards":[
+"MILES",
+"MILES PRIME",
+"MILES ELITE"
+],
+"fee":"",
+"minimum":"blocks of 2,000 (blog)",
+"note":"Primary cardholder only; final once done. Terms PDF has no date.",
+"partner_points":1,
+"points_name":"Travel Credits",
+"program":"aeroplan",
+"rate":"1 : 1",
+"source":"https://sbicard.com/sbi-card-en/assets/docs/pdf/tnc/rewards-program-TnC-miles.pdf",
+"then":"",
+"then_rate":"",
+"time":"processed within up to 21 days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"SBI Card",
+"bank_points":2,
+"cap":"",
+"cards":[
+"MILES",
+"MILES PRIME",
+"MILES ELITE"
+],
+"fee":"",
+"minimum":"blocks of 2,000 (blog)",
+"note":"Primary cardholder only; final once done. Terms PDF has no date.",
+"partner_points":1,
+"points_name":"Travel Credits",
+"program":"jal",
+"rate":"2 : 1",
+"source":"https://sbicard.com/sbi-card-en/assets/docs/pdf/tnc/rewards-program-TnC-miles.pdf",
+"then":"",
+"then_rate":"",
+"time":"processed within up to 21 days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"SBI Card",
+"bank_points":1,
+"cap":"",
+"cards":[
+"MILES",
+"MILES PRIME",
+"MILES ELITE"
+],
+"fee":"",
+"minimum":"blocks of 2,000 (blog)",
+"note":"Primary cardholder only; final once done. Terms PDF has no date.",
+"partner_points":1,
+"points_name":"Travel Credits",
+"program":"thai",
+"rate":"1 : 1",
+"source":"https://sbicard.com/sbi-card-en/assets/docs/pdf/tnc/rewards-program-TnC-miles.pdf",
+"then":"",
+"then_rate":"",
+"time":"processed within up to 21 days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"SBI Card",
+"bank_points":2,
+"cap":"",
+"cards":[
+"MILES",
+"MILES PRIME",
+"MILES ELITE"
+],
+"fee":"",
+"minimum":"blocks of 2,000 (blog)",
+"note":"Primary cardholder only; final once done. Terms PDF has no date.",
+"partner_points":1,
+"points_name":"Travel Credits",
+"program":"turkish",
+"rate":"2 : 1",
+"source":"https://sbicard.com/sbi-card-en/assets/docs/pdf/tnc/rewards-program-TnC-miles.pdf",
+"then":"",
+"then_rate":"",
+"time":"processed within up to 21 days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"SBI Card",
+"bank_points":2,
+"cap":"",
+"cards":[
+"MILES",
+"MILES PRIME",
+"MILES ELITE"
+],
+"fee":"",
+"minimum":"blocks of 2,000 (blog)",
+"note":"Primary cardholder only; final once done. Terms PDF has no date.",
+"partner_points":1,
+"points_name":"Travel Credits",
+"program":"united",
+"rate":"2 : 1",
+"source":"https://sbicard.com/sbi-card-en/assets/docs/pdf/tnc/rewards-program-TnC-miles.pdf",
+"then":"",
+"then_rate":"",
+"time":"processed within up to 21 days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"SBI Card",
+"bank_points":1,
+"cap":"",
+"cards":[
+"MILES",
+"MILES PRIME",
+"MILES ELITE"
+],
+"fee":"",
+"minimum":"blocks of 2,000 (blog)",
+"note":"Primary cardholder only; final once done. Terms PDF has no date.",
+"partner_points":1,
+"points_name":"Travel Credits",
+"program":"lotusmiles",
+"rate":"1 : 1",
+"source":"https://sbicard.com/sbi-card-en/assets/docs/pdf/tnc/rewards-program-TnC-miles.pdf",
+"then":"",
+"then_rate":"",
+"time":"processed within up to 21 days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"SBI Card",
+"bank_points":2,
+"cap":"",
+"cards":[
+"MILES",
+"MILES PRIME",
+"MILES ELITE"
+],
+"fee":"",
+"minimum":"blocks of 2,000 (blog)",
+"note":"Primary cardholder only; final once done. Terms PDF has no date.",
+"partner_points":1,
+"points_name":"Travel Credits",
+"program":"accor",
+"rate":"2 : 1",
+"source":"https://sbicard.com/sbi-card-en/assets/docs/pdf/tnc/rewards-program-TnC-miles.pdf",
+"then":"",
+"then_rate":"",
+"time":"processed within up to 21 days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"SBI Card",
+"bank_points":1,
+"cap":"",
+"cards":[
+"MILES",
+"MILES PRIME",
+"MILES ELITE"
+],
+"fee":"",
+"minimum":"blocks of 2,000 (blog)",
+"note":"Primary cardholder only; final once done. Terms PDF has no date.",
+"partner_points":1,
+"points_name":"Travel Credits",
+"program":"ihg",
+"rate":"1 : 1",
+"source":"https://sbicard.com/sbi-card-en/assets/docs/pdf/tnc/rewards-program-TnC-miles.pdf",
+"then":"",
+"then_rate":"",
+"time":"processed within up to 21 days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"SBI Card",
+"bank_points":2,
+"cap":"",
+"cards":[
+"MILES",
+"MILES PRIME",
+"MILES ELITE"
+],
+"fee":"",
+"minimum":"blocks of 2,000 (blog)",
+"note":"Primary cardholder only; final once done. Terms PDF has no date.",
+"partner_points":1,
+"points_name":"Travel Credits",
+"program":"club_itc",
+"rate":"2 : 1",
+"source":"https://sbicard.com/sbi-card-en/assets/docs/pdf/tnc/rewards-program-TnC-miles.pdf",
+"then":"",
+"then_rate":"",
+"time":"processed within up to 21 days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"SBI Card",
+"bank_points":1,
+"cap":"",
+"cards":[
+"MILES",
+"MILES PRIME",
+"MILES ELITE"
+],
+"fee":"",
+"minimum":"blocks of 2,000 (blog)",
+"note":"Primary cardholder only; final once done. Terms PDF has no date.",
+"partner_points":1,
+"points_name":"Travel Credits",
+"program":"wyndham",
+"rate":"1 : 1",
+"source":"https://sbicard.com/sbi-card-en/assets/docs/pdf/tnc/rewards-program-TnC-miles.pdf",
+"then":"",
+"then_rate":"",
+"time":"processed within up to 21 days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"SBI Card",
+"bank_points":1,
+"cap":"",
+"cards":[
+"MILES",
+"MILES PRIME",
+"MILES ELITE"
+],
+"fee":"",
+"minimum":"blocks of 2,000 (blog)",
+"note":"Primary cardholder only; final once done. Terms PDF has no date.",
+"partner_points":1,
+"points_name":"Travel Credits",
+"program":"radisson",
+"rate":"1 : 1",
+"source":"https://sbicard.com/sbi-card-en/assets/docs/pdf/tnc/rewards-program-TnC-miles.pdf",
+"then":"",
+"then_rate":"",
+"time":"processed within up to 21 days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"SBI Card",
+"bank_points":1,
+"cap":"",
+"cards":[
+"MILES",
+"MILES PRIME",
+"MILES ELITE"
+],
+"fee":"",
+"minimum":"",
+"note":"SBI terms PDF also lists 1:1 (as 'Flying Returns').",
+"partner_points":1,
+"points_name":"Travel Credits",
+"program":"air_india",
+"rate":"1 : 1",
+"source":"https://www.airindia.com/in/en/maharaja-club/partner-offers/sbi-miles-travel-card.html",
+"then":"",
+"then_rate":"",
+"time":"about 2 working days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"ICICI Bank",
+"bank_points":1,
+"cap":"",
+"cards":[
+"Emeralde Private Metal",
+"Times Black"
+],
+"fee":"",
+"minimum":"",
+"note":"Other eligible ICICI cards: 6:1 with a 2,000-point minimum. Air India is ICICI's only airline transfer partner (blog).",
+"partner_points":1,
+"points_name":"ICICI Bank Reward Points",
+"program":"air_india",
+"rate":"1 : 1",
+"source":"https://www.airindia.com/jp/en/maharaja-club/partner-offers/icici.html",
+"then":"",
+"then_rate":"",
+"time":"within 5 working days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"IndusInd Bank",
+"bank_points":1,
+"cap":"",
+"cards":[
+"Pioneer Private",
+"Tiger"
+],
+"fee":"",
+"minimum":"100 Maharaja Points, in multiples of 100",
+"note":"IndusInd also converts to KrisFlyer at 4:1, 2:1 or 1:1 by card (Singapore Airlines page), card split not published there.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"air_india",
+"rate":"1 : 1",
+"source":"https://www.airindia.com/in/en/maharaja-club/partner-offers/indusind-bank-credit-cards.html",
+"then":"",
+"then_rate":"",
+"time":"2 to 4 working days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"IndusInd Bank",
+"bank_points":2,
+"cap":"",
+"cards":[
+"Pinnacle",
+"Heritage",
+"Indulge"
+],
+"fee":"",
+"minimum":"100 Maharaja Points, in multiples of 100",
+"note":"IndusInd also converts to KrisFlyer at 4:1, 2:1 or 1:1 by card (Singapore Airlines page), card split not published there.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"air_india",
+"rate":"2 : 1",
+"source":"https://www.airindia.com/in/en/maharaja-club/partner-offers/indusind-bank-credit-cards.html",
+"then":"",
+"then_rate":"",
+"time":"2 to 4 working days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"IndusInd Bank",
+"bank_points":4,
+"cap":"",
+"cards":[
+"Legend"
+],
+"fee":"",
+"minimum":"100 Maharaja Points, in multiples of 100",
+"note":"IndusInd also converts to KrisFlyer at 4:1, 2:1 or 1:1 by card (Singapore Airlines page), card split not published there.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"air_india",
+"rate":"4 : 1",
+"source":"https://www.airindia.com/in/en/maharaja-club/partner-offers/indusind-bank-credit-cards.html",
+"then":"",
+"then_rate":"",
+"time":"2 to 4 working days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"Kotak Mahindra Bank",
+"bank_points":1,
+"cap":"",
+"cards":[
+"Solitaire"
+],
+"fee":"",
+"minimum":"",
+"note":"",
+"partner_points":1,
+"points_name":"Air Miles",
+"program":"air_india",
+"rate":"1 : 1",
+"source":"https://www.airindia.com/jp/en/maharaja-club/partner-offers/kotak-mahindra-bank.html",
+"then":"",
+"then_rate":"",
+"time":"within 3 working days (page also says within 72 hours)",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"Kotak Mahindra Bank",
+"bank_points":2,
+"cap":"",
+"cards":[
+"Air+"
+],
+"fee":"",
+"minimum":"",
+"note":"",
+"partner_points":1,
+"points_name":"Air Miles",
+"program":"air_india",
+"rate":"2 : 1",
+"source":"https://www.airindia.com/jp/en/maharaja-club/partner-offers/kotak-mahindra-bank.html",
+"then":"",
+"then_rate":"",
+"time":"within 3 working days (page also says within 72 hours)",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"Kotak Mahindra Bank",
+"bank_points":2,
+"cap":"",
+"cards":[
+"White Reserve",
+"White",
+"Solitaire",
+"Air+",
+"Air"
+],
+"fee":"",
+"minimum":"",
+"note":"Accor says 'starting from'; done in Kotak Unbox via the Kotak app. Card lists on the page do not fully match.",
+"partner_points":1,
+"points_name":"Kotak Points",
+"program":"accor",
+"rate":"2 : 1",
+"source":"https://all.accor.com/a/en/loyalty-program/partners/credit-card-rewards/kotak.html",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"YES BANK",
+"bank_points":8,
+"cap":"",
+"cards":[
+"YES Private",
+"YES Private Prime"
+],
+"fee":"",
+"minimum":"2,000 points for the first conversion",
+"note":"",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"air_india",
+"rate":"8 : 1",
+"source":"https://www.airindia.com/in/en/maharaja-club/partner-offers/yes-bank-credit-cards.html",
+"then":"",
+"then_rate":"",
+"time":"up to 7 working days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2026-12-21 (read)",
+"bank":"YES BANK",
+"bank_points":10,
+"cap":"",
+"cards":[
+"MARQUEE",
+"RESERV",
+"ELITE+",
+"SELECT",
+"ACE"
+],
+"fee":"",
+"minimum":"2,000 points for the first conversion",
+"note":"Many other YES cards also 10:1; see page.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"air_india",
+"rate":"10 : 1",
+"source":"https://www.airindia.com/in/en/maharaja-club/partner-offers/yes-bank-credit-cards.html",
+"then":"",
+"then_rate":"",
+"time":"up to 7 working days",
+"until":"",
+"verified":true
+},
+{
+"as_of":"2025-07-22",
+"bank":"AU Small Finance Bank",
+"bank_points":3,
+"cap":"",
+"cards":[
+"Zenith+"
+],
+"fee":"",
+"minimum":"",
+"note":"1.5:1 per blog; Air India's AU page did not show AU details when read.",
+"partner_points":2,
+"points_name":"Reward Points",
+"program":"air_india",
+"rate":"3 : 2",
+"source":"https://cardinsider.com/blog/au-bank-yes-bank-indusind-join-air-india-maharaja-club-new-points-transfer-partners/",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":false
+},
+{
+"as_of":"2025-07-22",
+"bank":"AU Small Finance Bank",
+"bank_points":6,
+"cap":"",
+"cards":[
+"Zenith",
+"Vetta",
+"LIT",
+"Altura Plus",
+"Xcite"
+],
+"fee":"",
+"minimum":"",
+"note":"Blog only; not confirmed on an official page.",
+"partner_points":1,
+"points_name":"Reward Points",
+"program":"air_india",
+"rate":"6 : 1",
+"source":"https://cardinsider.com/blog/au-bank-yes-bank-indusind-join-air-india-maharaja-club-new-points-transfer-partners/",
+"then":"",
+"then_rate":"",
+"time":"",
+"until":"",
+"verified":false
+}
+]
+}
