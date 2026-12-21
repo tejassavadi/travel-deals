@@ -33,7 +33,9 @@
       if (big) img.setAttribute("fetchpriority", "high"); else img.loading = "lazy";
       img.onerror = function () { pic.removeChild(img); pic.removeChild(credit); pic.insertAdjacentHTML("afterbegin", scene); };
       pic.appendChild(img);
-      var credit = el("span", "credit", "Photo: " + ph.by + " / Unsplash");   // the full list with links: credits.html
+      // what the photo shows and who took it (owner, 21 Dec 2026: "How do I get to know if the image from the same
+      // place"): a country's photo on a city's deal reads as the country; the full list with links: credits.html
+      var credit = el("span", "credit", (ph.place ? ph.place + " · " : "") + "Photo: " + ph.by + " / Unsplash");
       pic.appendChild(credit);
     } else {
       pic.innerHTML = scene;

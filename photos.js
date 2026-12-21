@@ -128,7 +128,7 @@
     }
     return names[h % names.length];
   }
-  // tdaPhoto(code, "Place, Country", used) -> {name, src, alt, by, link} or null; used: {name: true} of photos
+  // tdaPhoto(code, "Place, Country", used) -> {name, src, alt, by, place, link} or null; used: {name: true} of photos
   // already on the page (optional), so a grid doesn't repeat one when the place has another
   window.tdaPhoto = function (code, placeName, used) {
     var country = String(placeName || "").split(", ").pop();
@@ -138,7 +138,7 @@
     var name = pick(list, code, used), p = P[name];
     if (!p) return null;
     if (used) used[name] = true;
-    return { name: name, src: "img/" + name + ".webp", alt: p.alt, by: p.by, link: "https://unsplash.com/photos/" + p.page };
+    return { name: name, src: "img/" + name + ".webp", alt: p.alt, by: p.by, place: p.place, link: "https://unsplash.com/photos/" + p.page };
   };
   window.TDA_PHOTOS = P;
 })();
