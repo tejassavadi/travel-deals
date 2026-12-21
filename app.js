@@ -60,21 +60,22 @@
     var codes = Object.keys(p.bases), outside = Object.keys(abroad);
     function opts(list) { return list.map(function (c) { return "<option value='" + c + "'>" + bases[c] + "</option>"; }).join(""); }
     $("home_base").innerHTML = "<option value=''>Choose…</option>" + opts(codes) + (outside.length ? "<optgroup label='Outside India'>" + opts(outside) + "</optgroup>" : "") +
-      "<option value='OTHER'>Somewhere else (outside India)</option>";
-    $("extra_base").innerHTML = "<option value=''>None</option>" + opts(codes.concat(outside));
+      "<option value='OTHER'>Somewhere else (any airport in the world)</option>";
+    $("extra_base").innerHTML = "<option value=''>None</option>" + opts(codes.concat(outside)) +
+      "<option value='OTHER'>Somewhere else (any airport in the world)</option>";
     Object.keys(p.india).forEach(function (n) { chip(n, $("india")); });
     Object.keys(p.abroad).forEach(function (n) { chip(n, $("abroad")); });
   });
   $("home_base").onchange = function () {
     $("otherbox").hidden = this.value !== "OTHER";
+    if (this.value === "OTHER") { $("home_q").focus(); loadAirports(); }
     var r = this.value === "OTHER" ? "" : regionOf(this.value) || "IN";   // a home city abroad prices the plans there
     if (r && r !== region) { region = r; drawPlanPick(); }
   };
-  document.addEventListener("input", function (ev) {   // "Somewhere else": a US or European airport code in the text
-    if (!ev.target || ev.target.name !== "other_base") return;
-    var m = String(ev.target.value).toUpperCase().match(/\b([A-Z]{3})\b\)?\s*$/), r = m ? regionOf(m[1]) : "";
-    if (r && r !== region) { region = r; drawPlanPick(); }
-  });
+  $("extra_base").onchange = function () {
+    $("extrabox").hidden = this.value !== "OTHER";
+    if (this.value === "OTHER") { $("extra_q").focus(); loadAirports(); }
+  };
 
   // "Add anything else" (owner, 20 Dec 2026: any destination, small airports too, e.g. Mumbai to Hubli or Belgaum):
   // search every airport (airports.json, loaded on first use: "CODE|City|Country|old names"), add it as "City (CODE)"
@@ -122,14 +123,64 @@
       box.appendChild(b);
     });
   }
+  var waiting = [];
+  function loadAirports(done) {   // airports.json once, for the destination picker and both home-city pickers
+    if (airports) { if (done) done(); return; }
+    waiting.push(done || function () {});
+    if (waiting.length > 1) return;
+    fetch("airports.json").then(function (r) { return r.json(); })
+      .then(function (a) { airports = a; waiting.splice(0).forEach(function (f) { f(); }); })
+      .catch(function () { waiting.splice(0); ["placemsg", "home_msg", "extra_msg"].forEach(function (id) {
+        $(id).textContent = "Could not load the airport list. Check your connection and try again."; }); });
+  }
   $("addplace").onclick = function () {
     $("placebox").hidden = false; $("placeq").focus();
     if (airports) return;
     $("placemsg").textContent = "Loading the airport list…";
-    fetch("airports.json").then(function (r) { return r.json(); })
-      .then(function (a) { airports = a; $("placemsg").textContent = ""; showHits(); })
-      .catch(function () { $("placemsg").textContent = "Could not load the airport list. Check your connection and tap again."; });
+    loadAirports(function () { $("placemsg").textContent = ""; showHits(); });
   };
+  // Home city and second city "Somewhere else" (owner, 21 Dec 2026: "give an option of adding another city that is
+  // outside of India"): any airport in the world, picked from airports.json, sent as "City (CODE)". A city we don't
+  // search from yet is saved and the member is told we'll start from there soon (nothing silently dropped).
+  function cityPicker(key, select) {
+    var q = $(key + "_q"), box = $(key + "_hits"), msg = $(key + "_msg"), out = $(key === "home" ? "other_base" : "extra_other");
+    function pick(f) {
+      var code = f[0], name = f[1].replace(/[,()]/g, " ").replace(/\s+/g, " ").trim() + " (" + code + ")";
+      box.textContent = "";
+      if (bases[code]) {   // a city on the list: choose it there
+        select.value = code; out.value = ""; select.onchange(); msg.textContent = "";
+        return;
+      }
+      out.value = name; q.value = name;
+      msg.textContent = "Picked " + name + ". We don't search fares from there yet. We've saved it and will start soon; until then your emails cover your other choices.";
+      if (key === "home") { var r = regionOf(code); if (r && r !== region) { region = r; drawPlanPick(); } }
+      window.tdaTrack("add-home", { code: code });
+    }
+    function show() {
+      var t = q.value.trim();
+      out.value = ""; box.textContent = ""; msg.textContent = "";
+      if (t.length < 2) return;
+      if (!airports) { msg.textContent = "Loading the airport list…"; loadAirports(show); return; }
+      var list = hits(t);
+      if (!list.length) { msg.textContent = "Nothing found. Try the nearest airport's town or its 3-letter code."; return; }
+      list.forEach(function (f) {
+        var b = document.createElement("button");
+        b.type = "button"; b.className = "chip";
+        b.textContent = "+ " + f[1] + ", " + f[2] + " (" + f[0] + ")";
+        b.onclick = function () { pick(f); };
+        box.appendChild(b);
+      });
+    }
+    q.oninput = show;
+    q.onkeydown = function (ev) {
+      if (ev.key !== "Enter") return;
+      ev.preventDefault();
+      var first = box.querySelector("button");
+      if (first) first.click();
+    };
+  }
+  cityPicker("home", $("home_base"));
+  cityPicker("extra", $("extra_base"));
   $("placeq").oninput = showHits;
   $("placeq").onkeydown = function (ev) {   // Enter adds the first match, never sends the form
     if (ev.key !== "Enter") return;
@@ -143,15 +194,16 @@
   function asText(b) {   // one readable block per sign-up (the Google Form's single paragraph answer)
     var home = b.home_base === "OTHER" ? "other: " + b.other_base : (bases[b.home_base] || "") + " (" + b.home_base + ")";
     var dates = b.date_ranges.filter(function (r) { return r.from || r.to; }).map(function (r) { return r.from + " to " + (r.to || r.from); });
-    return ["email: " + b.email, "home: " + home, "second city: " + (b.extra_base || "-"),
+    return ["email: " + b.email, "home: " + home, "second city: " + (b.extra_base === "OTHER" ? b.extra_other : b.extra_base || "-"),
       "places: " + (b.places.join(", ") || "anywhere cheap"), "dates: " + (dates.join("; ") || "any"),
       "trip length: " + (b.trip_length || "any"), "cabin: " + b.cabin, "would pay: " + (PAY[b.would_pay] || "-"),
-      "invite: " + (b.invite || "-"), "consent: yes, " + new Date().toISOString(), "form: v5"].join("\n");   // read back by tda/members.py parse_signup
+      "invite: " + (b.invite || "-"), "consent: yes, " + new Date().toISOString(), "form: v6"].join("\n");   // read back by tda/members.py parse_signup
   }
   function check(b) {
     if (!EMAIL.test(b.email)) return "Please enter a valid email address.";
     if (!b.home_base) return "Please choose your home city.";
-    if (b.home_base === "OTHER" && !b.other_base) return "Please type your city or nearest airport.";
+    if (b.home_base === "OTHER" && !b.other_base) return "Please type your city or nearest airport, then tap it in the list.";
+    if (b.extra_base === "OTHER" && !b.extra_other) return "Please type your second city, then tap it in the list (or choose None).";
     if (!b.consent) return "Please tick the box to agree to receive deal emails.";
     return "";
   }
@@ -162,7 +214,7 @@
       var i = d.querySelectorAll("input"); return { from: i[0].value, to: i[1].value };
     });
     var body = {
-      home_base: v("home_base"), other_base: v("other_base"), extra_base: v("extra_base"), places: Object.keys(chosen),
+      home_base: v("home_base"), other_base: v("other_base"), extra_base: v("extra_base"), extra_other: v("extra_other"), places: Object.keys(chosen),
       date_ranges: ranges, trip_length: v("trip_length"), cabin: f.elements.cabin.value, email: v("email").toLowerCase(),
       would_pay: f.elements.would_pay.value, consent: f.elements.consent.checked,   // only the email: no name or phone (owner, 19 Dec 2026)
       invite: f.elements.invite ? v("invite").toUpperCase().replace(/[^A-Z0-9-]/g, "").slice(0, 14) : ""   // invite only (21 Dec 2026)

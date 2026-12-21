@@ -30,8 +30,13 @@
 <p class="small muted">We're invite only for now, so members are people who really travel. No code? Sign up anyway: you join the waitlist, and we let people in every week. Everyone who gets in is free for the first year.</p></fieldset>
 <fieldset><legend>1. Your home city</legend>
 <select name="home_base" id="home_base" required></select>
-<label class="small" id="otherbox" hidden>Your city or nearest airport (outside India)<input name="other_base" maxlength="60" placeholder="e.g. San Francisco (SFO)"></label>
-<label class="small">A second city (optional)<select name="extra_base" id="extra_base"></select></label></fieldset>
+<div id="otherbox" hidden><label class="small">Type your city or nearest airport, anywhere in the world<input id="home_q" type="search" maxlength="40" autocomplete="off" placeholder="e.g. San Francisco, Dubai or SFO"></label>
+<div class="chips" id="home_hits"></div><p class="muted" id="home_msg" aria-live="polite"></p></div>
+<input type="hidden" name="other_base" id="other_base">
+<label class="small">A second city (optional)<select name="extra_base" id="extra_base"></select></label>
+<div id="extrabox" hidden><label class="small">Type the second city or its airport, anywhere in the world<input id="extra_q" type="search" maxlength="40" autocomplete="off" placeholder="e.g. Seattle, London or SEA"></label>
+<div class="chips" id="extra_hits"></div><p class="muted" id="extra_msg" aria-live="polite"></p></div>
+<input type="hidden" name="extra_other" id="extra_other"></fieldset>
 <fieldset><legend>2. Where to? <span class="muted">(tap any; none = anywhere cheap)</span></legend>
 <h3 class="grp">India</h3><div class="chips" id="india"></div><h3 class="grp">Abroad</h3><div class="chips" id="abroad"></div>
 <h3 class="grp">Anywhere else</h3><div class="chips" id="own"></div>
@@ -69,5 +74,5 @@
 <script src="palette.js"></script>
 <script src="stats.js"></script>
 <script src="plans.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=20261221"></script>
 </body></html>
