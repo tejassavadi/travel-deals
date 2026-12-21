@@ -1,20 +1,20 @@
 /* Travel Deal Alerts: one stylesheet for every page (20 Dec 2026: the member website, in the spirit of Going).
    Type: Rozha One (Indian Type Foundry) for headings and prices, Mukta (Ek Type) for text: two Indian typefaces, both
    SIL Open Font License, served from site/fonts/ so no request goes to another site (the privacy page promises no
-   tracking). Colours: soft sunset coral by default, two more under data-palette; always light. */
+   tracking). Colours: soft coral and monsoon teal together, one palette; always light. */
 @font-face{font-family:"Rozha One";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/rozha-one-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Rozha One";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/rozha-one-devanagari-400-normal.woff2) format("woff2");unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF}
 @font-face{font-family:Mukta;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/mukta-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:Mukta;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/mukta-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:Mukta;font-style:normal;font-weight:800;font-display:swap;src:url(fonts/mukta-latin-800-normal.woff2) format("woff2")}
 :root{color-scheme:light;   /* light always (owner, 20 Dec 2026: "why is it in dark mode? ... options for light mode") */
+  /* one palette, coral and monsoon teal together (owner, 21 Dec 2026: "a website which is both coral and ... monsoon
+     teal ... make that uniform"): coral = every action (buttons, Join, "Check it's still there"); teal = every saving
+     (the % badge, "% less", a deal that's still there, the price chart) and links. Text 4.5:1 or more everywhere. */
   --bg:#fbf7f2;--ink:#2a2230;--soft:#635a68;--card:#ffffff;--line:#ecdfd3;
-  --hero:#f7dccf;--heroink:#2a2230;--accent:#c4472d;--accentink:#fff;--deep:#2a2230;--alt:#f6ece3;--panel:#f9e6dc;
-  --sky:#1d5bc4;--good:#137a43;--sun:#ffc94a;--r:14px}
-/* three calm light palettes to compare (owner, 20 Dec 2026: "monsoon teal or sunset coral ... tone it down ... make a
-   new one"; 12:44 PM: "final is between Soft Coral and Monsoon Teal"); the default is soft sunset coral. Every text colour is checked at 4.5:1 or more on its background. */
-:root[data-palette=teal]{--bg:#f5f9f8;--ink:#17323a;--soft:#536870;--line:#d8e7e3;--hero:#d6ebe6;--heroink:#17323a;
-  --accent:#1b6f68;--deep:#17323a;--alt:#e9f3f0;--panel:#e1efeb}
+  --hero:#d6ebe6;--heroink:#17323a;--accent:#c4472d;--accentink:#fff;--teal:#1b6f68;--tealink:#fff;--tint:#e1efeb;
+  --deep:#17323a;--alt:#f6ece3;--panel:#f9e6dc;
+  --sky:#1b6f68;--good:#1b6f68;--sun:#ffc94a;--r:14px}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
@@ -47,7 +47,7 @@ h3{font-size:18px}
 .hero .badge{display:inline-block;background:color-mix(in srgb,var(--heroink) 18%,transparent);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:600;margin-bottom:14px}
 .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 .btn,.go{display:inline-block;border:0;border-radius:999px;padding:14px 22px;font-size:17px;font-weight:700;text-decoration:none;cursor:pointer;text-align:center}
-.btn.dark,.go{background:var(--deep);color:#fff}
+.btn.dark,.go{background:var(--accent);color:var(--accentink)}
 .btn.light{background:#fff;color:var(--deep)}
 .btn.ghost{background:transparent;color:var(--heroink);box-shadow:inset 0 0 0 2px var(--heroink)}
 .btn.coral{background:var(--accent);color:var(--accentink)}
@@ -62,7 +62,7 @@ h3{font-size:18px}
 .postcard .pic svg{display:block;width:100%;height:100%}
 /* the saving: a solid, high-contrast badge (20 Dec 2026, owner: the perforated stamp hid the number) */
 .postcard .stamp{position:absolute;top:12px;right:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;
-  min-width:78px;padding:8px 12px;text-align:center;background:var(--deep);color:#fff;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+  min-width:78px;padding:8px 12px;text-align:center;background:var(--teal);color:var(--tealink);border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
 .postcard .stamp b{font-family:Mukta,system-ui,sans-serif;font-weight:800;font-size:30px;line-height:1;color:#fff}
 .postcard .stamp span{font-size:12px;font-weight:600;line-height:1.15;color:#fff;opacity:.9}
 .postcard .body{padding:14px 18px 18px}
@@ -75,7 +75,7 @@ h3{font-size:18px}
 .herocard .postcard .place{font-size:38px}.herocard .postcard .stamp{min-width:92px;padding:10px 14px}.herocard .postcard .stamp b{font-size:36px}
 @media(prefers-reduced-motion:no-preference){.postcard{transition:transform .25s}.grid3 .postcard:hover{transform:translateY(-3px) rotate(-.6deg)}}
 .sentence{font-size:clamp(26px,3.6vw,40px);line-height:1.2;max-width:24em;margin:0}
-.sentence em{font-style:normal;color:var(--accent)}
+.sentence em{font-style:normal;color:var(--teal)}
 .sentence a{font-family:Mukta,system-ui,sans-serif;font-size:18px;font-weight:600;white-space:nowrap}
 
 /* bands */
@@ -125,7 +125,7 @@ details[open] summary::after{content:"–"}
 details p{margin:10px 0 0;color:var(--soft)}
 
 /* footer */
-.foot{background:var(--deep);color:#c9c4dc;font-size:14px;padding-block:30px}
+.foot{background:var(--deep);color:#cfe3df;font-size:14px;padding-block:30px}
 .foot a{color:#fff}
 .foot .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
 
@@ -151,7 +151,7 @@ h3.grp{font-size:14px;margin:12px 0 6px;color:var(--soft)}
 .range{display:flex;gap:8px}.range input{flex:1}
 .link{background:none;border:0;color:var(--sky);font-size:15px;padding:10px 0;cursor:pointer;font-weight:600;text-align:left}
 .err{color:#d93025;min-height:1.4em;font-weight:600}.muted{color:var(--soft);font-weight:normal;font-size:14px}
-.tag{background:light-dark(#e6f4ea,#1f3b2b);color:var(--good);font-size:13px;padding:2px 9px;border-radius:999px;font-weight:600}
+.tag{background:var(--tint);color:var(--teal);font-size:13px;padding:2px 9px;border-radius:999px;font-weight:600}
 .notice{font-size:14px;color:var(--soft)}
 .preview{background:var(--sun);color:#3b2600;padding:10px 14px;border-radius:10px;font-weight:600}
 
@@ -163,9 +163,9 @@ h3.grp{font-size:14px;margin:12px 0 6px;color:var(--soft)}
 @media(min-width:800px){.deals{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .deals>div{margin:0!important}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px}
-.card.great{border:2px solid var(--accent)}
+.card.great{border:2px solid var(--teal)}
 .route{font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:22px}.price{margin:6px 0;font-size:16px}.price strong{font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:26px}
-.pct{color:var(--good);font-weight:800}.note{font-size:14px;background:light-dark(#fff6dc,#3a3220);border-radius:8px;padding:6px 9px;margin:6px 0}
+.pct{color:var(--teal);font-weight:800}.note{font-size:14px;background:#fff3dc;border-radius:8px;padding:6px 9px;margin:6px 0}
 .card .btn{font-size:15px;padding:10px 16px;margin-top:10px;background:var(--accent);color:var(--accentink)}
 .top{list-style:none;padding:0;margin:0}
 .votes{margin-top:10px;font-size:14px}.vote{font-size:18px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;margin-left:6px;cursor:pointer;min-height:40px}
@@ -236,12 +236,12 @@ h3.grp{font-size:14px;margin:12px 0 6px;color:var(--soft)}
 .proof{margin-top:6px}.proof .how{margin:0 0 8px;font-size:15px}
 .range{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
 .hist{margin:0}.hist svg{display:block;width:100%;height:auto;max-height:110px;background:var(--alt);border-radius:8px}
-.hist .line{fill:none;stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round}
-.hist .usual{stroke:var(--soft);stroke-width:1.5;stroke-dasharray:5 4}.hist .dot{fill:var(--accent)}
+.hist .line{fill:none;stroke:var(--teal);stroke-width:2.5;stroke-linejoin:round}
+.hist .usual{stroke:var(--soft);stroke-width:1.5;stroke-dasharray:5 4}.hist .dot{fill:var(--teal)}
 .hist figcaption{font-size:14px;margin-top:4px}
 .times{list-style:none;padding:0;margin:10px 0 0;font-size:15px;display:grid;gap:3px}
 .check{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;margin:14px 0}
-.check p{margin:4px 0}.check .good{color:var(--good);font-weight:800;font-size:19px}.check .warn{color:#b3261e;font-weight:800;font-size:19px}
+.check p{margin:4px 0}.check .good{color:var(--teal);font-weight:800;font-size:19px}.check .warn{color:#b3261e;font-weight:800;font-size:19px}
 .small{font-size:14px}
 .sums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
 .sum{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px}.sum b{display:block;font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:30px;line-height:1.1}
