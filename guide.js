@@ -146,9 +146,34 @@
     s.appendChild(ul);
     if (p.veg) s.appendChild(el("p", "small", "Food: " + p.veg));
     var src = el("p", "muted small", "Picked by hand for " + p.name + " from ");
-    src.appendChild(link(p.source, p.source.indexOf("wikivoyage") >= 0 ? "Wikivoyage" : "the tourism board's page"));
+    src.appendChild(link(p.source, p.source.indexOf("wikivoyage") >= 0 ? "Wikivoyage" : p.source.indexOf("wikipedia") >= 0 ? "Wikipedia" : "the tourism board's page"));
     src.appendChild(document.createTextNode(", checked " + day(p.checked) + "."));
     s.appendChild(src);
+    return s;
+  }
+
+  // "On by train or bus" (config/laststretch.toml, Plus): towns with no useful airport near this deal's airport. How to
+  // go on and when train bookings open for this trip; never a fare or a time (we don't have them).
+  var RAIL_DAYS = 60;   // trains open for booking 60 days before the journey
+  function onward(d, g) {
+    var list = (g.towns || []).filter(function (t) { return t.airports.indexOf(d.to) >= 0; });
+    if (!list.length) return null;
+    var s = el("section", "guide"), h = el("h2", null, "Going further by train or bus"), ul = el("ul", "things"), rail = false;
+    h.appendChild(el("span", "tag", "Plus")); s.appendChild(h);
+    list.forEach(function (t) {
+      var li = el("li"); li.appendChild(el("b", null, t.name));
+      li.appendChild(document.createTextNode(": " + t.known_for + ". " + t.how + "." + (t.station ? " Railway station: " + t.station + "." : "") + " "));
+      li.appendChild(link(t.source, "source"));
+      rail = rail || !!t.station; ul.appendChild(li);
+    });
+    s.appendChild(ul);
+    if (rail && /^\d{4}-\d\d-\d\d$/.test(d.out || "")) {
+      var open = new Date(Date.parse(d.out + "T00:00:00Z") - RAIL_DAYS * 864e5).toISOString().slice(0, 10);
+      var p = el("p", "small", open <= today() ? "Train seats for your dates are open now: book early. " :
+        "Trains open " + RAIL_DAYS + " days ahead: from " + day(open) + " for this trip. ");
+      p.appendChild(link("https://www.irctc.co.in/", "IRCTC, the railway's own booking site")); s.appendChild(p);
+    }
+    s.appendChild(el("p", "muted small", "We don't sell or price trains and buses. Check times before you book the flight."));
     return s;
   }
 
@@ -219,6 +244,6 @@
     return s;
   };
 
-  window.tdaGuide = { liveSales: liveSales, buyPrice: buyPrice, pointsNeeded: pointsNeeded, inr: inr, rupees: rupees, load: load, things: things, points: points, programsFor: programsFor, transfersTo: transfersTo,
+  window.tdaGuide = { onward: onward, liveSales: liveSales, buyPrice: buyPrice, pointsNeeded: pointsNeeded, inr: inr, rupees: rupees, load: load, things: things, points: points, programsFor: programsFor, transfersTo: transfersTo,
     rate: rate, ratio: ratio, basis: basis, day: day, el: el, link: link };
 })();

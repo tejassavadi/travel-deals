@@ -12,11 +12,12 @@
 <link rel="icon" href="icons/favicon-48.png" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="Pravasa">
-<link rel="stylesheet" href="style.css?v=20261221b">
+<link rel="stylesheet" href="style.css?v=20261226a">
 <script src="config.js"></script>
 <script src="stats.js"></script>
 <script src="proof.js"></script>
-<script src="guide.js?v=20261221d"></script>
+<script src="photos.js?v=20261226b"></script>
+<script src="guide.js?v=20261226b"></script>
 </head>
 <body>
 <main class="page"><div class="narrow">
@@ -63,6 +64,7 @@ check our deal yourself. We take no commission and sell nothing; you book with t
 
   var P = window.tdaProof || {}, money = P.money || String, when = P.when || String, ago = P.ago || String;
   function line(cls, text) { var e = document.createElement("p"); e.className = cls || ""; e.textContent = text; return e; }
+  function date(iso) { return new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }); }
   function say(nodes) { var c = $("check"); c.textContent = ""; nodes.forEach(function (n) { c.appendChild(n); }); }
 
   function lastCheck(d) {
@@ -103,15 +105,17 @@ check our deal yourself. We take no commission and sell nothing; you book with t
       $("go").href = d.link; $("go").textContent = goLabel;
     }
     $("title").textContent = d.from_name + " → " + d.to_name;
-    $("trip").textContent = (d.ret ? "Return, " + d.out + " to " + d.ret : "One way, " + d.out) +
+    $("trip").textContent = (d.ret ? "Return, " + date(d.out) + " to " + date(d.ret) : "One way, " + date(d.out)) +
       (d.cabin && d.cabin !== "economy" ? ", " + d.cabin : "") + (d.airline ? " · " + d.airline : "") + (d.stops_text ? " · " + d.stops_text : "");
     var pr = $("price"); pr.textContent = "";
     var b = document.createElement("strong"); b.textContent = money(d.price, d.currency); pr.appendChild(b);
     pr.appendChild(document.createTextNode(" when we found it · usually " + money(d.usual, d.currency) + " · " + d.pct + "% less"));
+    var pic = window.tdaPicture ? window.tdaPicture(d.to, d.to_name) : null;
+    if (pic) $("trip").parentNode.insertBefore(pic, $("trip"));
     if (window.tdaProof) $("proof").appendChild(window.tdaProof(d, j.deals));
     if (window.tdaStays) { var st = window.tdaStays(d); if (st) $("stays").appendChild(st); }
     if (window.tdaGuide) window.tdaGuide.load().then(function (g) {   // things to do (Plus) and points (Elite)
-      [window.tdaGuide.things(d, g), window.tdaGuide.points(d, g)].forEach(function (n) { if (n) $("guide").appendChild(n); });
+      [window.tdaGuide.things(d, g), window.tdaGuide.onward(d, g), window.tdaGuide.points(d, g)].forEach(function (n) { if (n) $("guide").appendChild(n); });
     }).catch(function () {});
     live(d);
     if ((window.TDA_STATS || {}).umami) {   // reported bookings, counted anonymously (no person); the only "saved" we count

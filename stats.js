@@ -16,6 +16,7 @@
   s.src = "https://cloud.umami.is/script.js";
   s.setAttribute("data-website-id", cfg.umami);
   s.setAttribute("data-domains", "tejassavadi.github.io");
+  s.setAttribute("data-exclude-hash", "true");   // a member's "change your choices" link keeps its details after the #
   s.onload = function () {
     pending.splice(0).forEach(function (e) { window.umami && window.umami.track(e[0], e[1]); });
   };

@@ -13,7 +13,7 @@
 <link rel="icon" href="icons/favicon-48.png" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="Pravasa">
-<link rel="stylesheet" href="style.css?v=20261221b">
+<link rel="stylesheet" href="style.css?v=20261226a">
 </head>
 <body>
 <header class="nav"><div class="wrap">
@@ -21,11 +21,11 @@
 <nav><a href="index.html#how">How it works</a><a href="deals.html">Deals</a><a href="index.html#plans">Plans</a><a href="index.html#faq">FAQ</a><a class="cta" href="join.html">Join free</a></nav>
 </div></header>
 <main class="page"><div class="narrow">
-<h1>Get deals from your city</h1>
-<p class="soft">Seven quick steps, under a minute. <span class="tag">Free for your first year</span></p>
+<h1 id="title">Get deals from your city</h1>
+<p class="soft" id="lead">Seven quick steps, under a minute. <span class="tag">Free for your first year</span></p>
 <p class="preview" id="previewnote" hidden>Preview: this form sends nothing.</p>
 <form id="f" novalidate>
-<fieldset class="invite"><legend>Invite code</legend>
+<fieldset class="invite new"><legend>Invite code</legend>
 <label class="small">If a member gave you a code, type it here<input name="invite" id="invite" maxlength="14" autocomplete="off" autocapitalize="characters" placeholder="PRV-XXXXXX"></label>
 <p class="small muted">We're invite only for now, so members are people who really travel. No code? Sign up anyway: you join the waitlist, and we let people in every week. Everyone who gets in is free for the first year.</p></fieldset>
 <fieldset><legend>1. Your home city</legend>
@@ -52,16 +52,16 @@
 <label class="radio"><input type="radio" name="cabin" value="economy" checked> Economy</label>
 <label class="radio"><input type="radio" name="cabin" value="business"> Business</label>
 <label class="radio"><input type="radio" name="cabin" value="both"> Both</label></fieldset>
-<fieldset><legend>5. Your email</legend>
+<fieldset class="new"><legend>5. Your email</legend>
 <label>Email <input type="email" name="email" autocomplete="email" required></label></fieldset>
-<fieldset><legend>6. Your plan</legend>
+<fieldset class="new"><legend>6. Your plan</legend>
 <p class="notice">Free for your first year. Which plan would you pick after that? It only helps us plan: nobody is charged.</p>
 <div id="planpick"></div></fieldset>
-<fieldset><legend>7. Agree</legend>
+<fieldset class="new"><legend>7. Agree</legend>
 <label class="radio"><input type="checkbox" name="consent" required> Send me deal emails, at most one a day. I am 18 or over.</label>
 <p class="notice">We keep only your email and the choices above, to send you deals that fit them. No cookies, no tracking of you, never shared or sold. Every email has a stop link; stopping deletes your details. <a href="privacy.html">Privacy</a></p></fieldset>
 <p id="err" class="err" role="alert"></p>
-<button type="submit" class="go">Sign me up</button>
+<button type="submit" class="go" id="go">Sign me up</button>
 </form></section>
 </div></main>
 <nav class="tabs" aria-label="Main"><a href="index.html">Home</a><a href="deals.html">Deals</a><a href="index.html#plans">Plans</a><a class="cta" href="join.html" aria-current="page">Join free</a></nav>
@@ -72,7 +72,7 @@
 </div></footer>
 <script src="config.js"></script>
 <script src="palette.js"></script>
-<script src="stats.js"></script>
+<script src="stats.js?v=20261226a"></script>
 <script src="plans.js"></script>
-<script src="app.js?v=20261221"></script>
+<script src="app.js?v=20261226b"></script>
 </body></html>

@@ -27,6 +27,8 @@
 
   function card(d) {
     var c = el("div", "card" + (d.grade === "great" ? " great" : ""));
+    var pic = window.tdaPicture ? window.tdaPicture(d.to, d.to_name) : null;   // only ever of the destination (photos.js)
+    if (pic) c.appendChild(pic);
     c.appendChild(el("div", "route", d.from_name + " → " + d.to_name + " (" + d.to + ")"));
     var trip = d.ret ? "Return, " + day(d.out) + " to " + day(d.ret) : "One way, " + day(d.out);
     if (d.cabin && d.cabin !== "economy") trip += ", " + d.cabin;

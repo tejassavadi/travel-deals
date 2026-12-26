@@ -182,21 +182,31 @@
 }
 },
 "aliases":{
+"AVV":"MEL",
+"BBU":"OTP",
+"BMA":"ARN",
 "BVA":"CDG",
+"CIA":"FCO",
 "DMK":"BKK",
 "DWC":"DXB",
 "EWR":"JFK",
+"GMP":"ICN",
+"GOX":"GOI",
+"HLA":"JNB",
 "HND":"NRT",
+"ITM":"KIX",
 "LCY":"LHR",
 "LGA":"JFK",
 "LGW":"LHR",
 "LTN":"LHR",
 "NMI":"BOM",
+"OAK":"SFO",
 "ORY":"CDG",
 "SAW":"IST",
 "SEN":"LHR",
 "STN":"LHR",
 "SZB":"KUL",
+"UKB":"KIX",
 "VDY":"HBX"
 },
 "buy_points":[
@@ -585,6 +595,114 @@
 }
 ],
 "places":{
+"ABV":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Zuma Rock",
+"what":"Huge single rock by the road north of the city",
+"when":""
+},
+{
+"name":"Aso Rock",
+"what":"400 m rock that towers over the city",
+"when":""
+},
+{
+"name":"Millennium Park",
+"what":"The city's largest park",
+"when":""
+},
+{
+"name":"Nigerian National Mosque",
+"what":"Landmark mosque, opposite the National Christian Centre",
+"when":""
+}
+],
+"name":"Abuja",
+"source":"https://en.wikipedia.org/wiki/Abuja"
+},
+"ADB":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Kemeraltı bazaar",
+"what":"Old Ottoman market streets",
+"when":""
+},
+{
+"name":"Agora of Smyrna",
+"what":"Well-kept ruins of the ancient market square",
+"when":""
+},
+{
+"name":"Clock Tower",
+"what":"Marble tower of 1901 on Konak Square",
+"when":""
+},
+{
+"name":"İzmir Bird Paradise",
+"what":"Wetland where 205 bird species have been recorded",
+"when":""
+}
+],
+"name":"İzmir",
+"source":"https://en.wikipedia.org/wiki/%C4%B0zmir"
+},
+"ADD":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"National Museum of Ethiopia",
+"what":"Holds Lucy, the famous early human skeleton",
+"when":""
+},
+{
+"name":"Holy Trinity Cathedral",
+"what":"Burial place of Emperor Haile Selassie",
+"when":""
+},
+{
+"name":"Merkato",
+"what":"Described as Africa's largest open market",
+"when":""
+},
+{
+"name":"Entoto Mountains",
+"what":"Hills over 3,000 m on the city's northern edge",
+"when":""
+}
+],
+"name":"Addis Ababa",
+"source":"https://en.wikipedia.org/wiki/Addis_Ababa"
+},
+"AGX":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Snorkelling and diving",
+"what":"Coral reef around the island",
+"when":"Not in the south-west monsoon"
+},
+{
+"name":"Kayaking",
+"what":"Paddling in the lagoon",
+"when":"Not in the south-west monsoon"
+},
+{
+"name":"Cycle the island",
+"what":"One road runs through it; rent a bicycle",
+"when":""
+},
+{
+"name":"Entry permit first",
+"what":"Lakshadweep needs an entry permit, given only with a confirmed place to stay",
+"when":""
+}
+],
+"name":"Agatti, Lakshadweep",
+"source":"https://en.wikipedia.org/wiki/Agatti_Island"
+},
 "ALA":{
 "checked":"2026-12-21",
 "items":[
@@ -641,6 +759,114 @@
 "source":"https://en.wikivoyage.org/wiki/Ahmedabad",
 "veg":"Gujaratis are mostly vegetarian, so local food is largely vegetarian"
 },
+"AMS":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Canal ring",
+"what":"Three rings of 17th-century canals, UNESCO-listed",
+"when":""
+},
+{
+"name":"Rijksmuseum",
+"what":"The great collection of classical Dutch art",
+"when":""
+},
+{
+"name":"Van Gogh Museum",
+"what":"The painter's own museum, among the city's most visited",
+"when":""
+},
+{
+"name":"Vondelpark",
+"what":"The city's largest park, good for a walk or a cycle",
+"when":""
+}
+],
+"name":"Amsterdam",
+"source":"https://en.wikipedia.org/wiki/Amsterdam"
+},
+"ARN":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Vasa Museum",
+"what":"A 17th-century warship that sank in 1628, raised nearly whole",
+"when":""
+},
+{
+"name":"Gamla Stan",
+"what":"The old town, still on its medieval streets",
+"when":""
+},
+{
+"name":"Skansen",
+"what":"The world's first open-air museum, with old houses and a zoo",
+"when":""
+},
+{
+"name":"Metro station art",
+"what":"Stations painted and carved, often called the world's longest art gallery",
+"when":""
+}
+],
+"name":"Stockholm",
+"source":"https://en.wikipedia.org/wiki/Stockholm"
+},
+"ATQ":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Golden Temple",
+"what":"Sikhism's holiest shrine, set in a sacred pool and lit up at night",
+"when":"Open 6 AM to 2 AM"
+},
+{
+"name":"Jallianwala Bagh",
+"what":"Garden and memorial at the site of the 1919 massacre",
+"when":""
+},
+{
+"name":"Wagah Border",
+"what":"The daily flag-lowering ceremony at the Pakistan border",
+"when":"Late afternoon; arrive by 3 PM"
+},
+{
+"name":"Gobindgarh Fort",
+"what":"Restored fort in the city centre with shows and museums",
+"when":""
+}
+],
+"name":"Amritsar",
+"source":"https://en.wikivoyage.org/wiki/Amritsar"
+},
+"AUH":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Sheikh Zayed Grand Mosque",
+"what":"White marble mosque with room for about 41,000 people",
+"when":""
+},
+{
+"name":"Louvre Abu Dhabi",
+"what":"Art museum under a great dome on Saadiyat Island",
+"when":""
+},
+{
+"name":"Qasr Al Watan",
+"what":"The presidential palace, open to visitors since 2019",
+"when":""
+},
+{
+"name":"Qasr Al Hosn",
+"what":"The city's oldest building, a 1761 fort that is now a museum",
+"when":""
+}
+],
+"name":"Abu Dhabi",
+"source":"https://en.wikipedia.org/wiki/Abu_Dhabi"
+},
 "AYJ":{
 "checked":"2026-12-21",
 "items":[
@@ -695,6 +921,33 @@
 ],
 "name":"Antalya",
 "source":"https://en.wikivoyage.org/wiki/Antalya"
+},
+"BEY":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Corniche",
+"what":"4.8 km seafront walk around the city",
+"when":""
+},
+{
+"name":"Pigeon Rocks",
+"what":"Rock arches in the sea off Raouché",
+"when":"Sunset"
+},
+{
+"name":"National Museum of Beirut",
+"what":"About 1,300 pieces, from prehistory to the Mamluks",
+"when":""
+},
+{
+"name":"Sursock Museum",
+"what":"Modern art in a 19th-century family villa",
+"when":""
+}
+],
+"name":"Beirut",
+"source":"https://en.wikipedia.org/wiki/Beirut"
 },
 "BHJ":{
 "checked":"2026-12-21",
@@ -751,6 +1004,33 @@
 "name":"Bangkok",
 "source":"https://en.wikivoyage.org/wiki/Bangkok/Rattanakosin"
 },
+"BLL":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Legoland Billund",
+"what":"The first Legoland, opened in 1968",
+"when":""
+},
+{
+"name":"Lego House",
+"what":"Hands-on Lego centre shaped like a stack of bricks",
+"when":""
+},
+{
+"name":"Lalandia",
+"what":"Large indoor water park",
+"when":""
+},
+{
+"name":"Skulpturpark Billund",
+"what":"Free 1.3 km art trail along a stream",
+"when":""
+}
+],
+"name":"Billund",
+"source":"https://en.wikipedia.org/wiki/Billund,_Denmark"
+},
 "BLR":{
 "checked":"2026-12-21",
 "items":[
@@ -777,6 +1057,33 @@
 ],
 "name":"Bengaluru",
 "source":"https://en.wikivoyage.org/wiki/Bangalore"
+},
+"BOD":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Place de la Bourse",
+"what":"Grand riverside square from the 1700s",
+"when":""
+},
+{
+"name":"Cité du Vin",
+"what":"Wine museum opened in 2016",
+"when":""
+},
+{
+"name":"Saint-André Cathedral",
+"what":"Consecrated by a Pope in 1096",
+"when":""
+},
+{
+"name":"Grosse Cloche",
+"what":"Great bell in a medieval city gate",
+"when":""
+}
+],
+"name":"Bordeaux",
+"source":"https://en.wikipedia.org/wiki/Bordeaux"
 },
 "BOM":{
 "checked":"2026-12-21",
@@ -996,6 +1303,28 @@
 "source":"https://en.wikivoyage.org/wiki/Cape_Town",
 "veg":"A notably vegan and vegetarian friendly city"
 },
+"CRK":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Puning Hot Springs",
+"what":"Hot springs reached through the hills near Sapangbato",
+"when":""
+},
+{
+"name":"Pamintuan Mansion",
+"what":"Heritage house, now a museum",
+"when":""
+},
+{
+"name":"Holy Rosary Church",
+"what":"Landmark church listed as an Important Cultural Property",
+"when":""
+}
+],
+"name":"Angeles and Clark",
+"source":"https://en.wikipedia.org/wiki/Angeles_City"
+},
 "CTA":{
 "checked":"2026-12-21",
 "items":[
@@ -1023,6 +1352,33 @@
 "name":"Catania (Sicily, Etna)",
 "source":"https://en.wikivoyage.org/wiki/Catania"
 },
+"DAR":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Bongoyo Island",
+"what":"Beach island, by boat from the Msasani Slipway",
+"when":""
+},
+{
+"name":"Village Museum",
+"what":"Traditional homes of 16 Tanzanian peoples, with music and dance",
+"when":""
+},
+{
+"name":"National Museum of Tanzania",
+"what":"Early human fossils from Olduvai",
+"when":""
+},
+{
+"name":"Kariakoo Market",
+"what":"The city's big, busy market",
+"when":""
+}
+],
+"name":"Dar es Salaam",
+"source":"https://en.wikipedia.org/wiki/Dar_es_Salaam"
+},
 "DEL":{
 "checked":"2026-12-21",
 "items":[
@@ -1049,6 +1405,33 @@
 ],
 "name":"Delhi",
 "source":"https://en.wikivoyage.org/wiki/Delhi"
+},
+"DHM":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Tsuglagkhang Complex",
+"what":"The largest Tibetan temple outside Tibet, home of the Dalai Lama's monastery",
+"when":""
+},
+{
+"name":"Triund",
+"what":"A trek to a 2,875 m ridge with views of the peaks and the plains",
+"when":""
+},
+{
+"name":"Bhagsu Waterfall",
+"what":"A 1 km stone path climbs from Bhagsu village to the falls",
+"when":""
+},
+{
+"name":"HPCA Cricket Stadium",
+"what":"Cricket ground at 1,457 m with snow peaks behind it",
+"when":""
+}
+],
+"name":"Dharamshala and McLeod Ganj",
+"source":"https://en.wikivoyage.org/wiki/Dharamsala"
 },
 "DPS":{
 "checked":"2026-12-21",
@@ -1078,6 +1461,60 @@
 "source":"https://en.wikivoyage.org/wiki/Bali",
 "veg":"Tourist restaurants nearly always have some vegetarian options"
 },
+"DUR":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Golden Mile",
+"what":"The city's long beachfront",
+"when":""
+},
+{
+"name":"uShaka Marine World",
+"what":"Marine park on the beachfront",
+"when":""
+},
+{
+"name":"Moses Mabhida Stadium",
+"what":"Arched stadium built for the 2010 World Cup",
+"when":""
+},
+{
+"name":"Phansi Museum",
+"what":"Large private collection of Southern African art",
+"when":""
+}
+],
+"name":"Durban",
+"source":"https://en.wikipedia.org/wiki/Durban"
+},
+"DVO":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Philippine Eagle Center",
+"what":"Home of the critically endangered Philippine eagle",
+"when":""
+},
+{
+"name":"Samal Island",
+"what":"Beach island just off the city",
+"when":""
+},
+{
+"name":"Mount Apo",
+"what":"The highest peak in the Philippines",
+"when":""
+},
+{
+"name":"Kadayawan Festival",
+"what":"Street festival of the area's indigenous peoples",
+"when":"August"
+}
+],
+"name":"Davao",
+"source":"https://en.wikipedia.org/wiki/Davao_City"
+},
 "DXB":{
 "checked":"2026-12-21",
 "items":[
@@ -1105,6 +1542,195 @@
 "name":"Dubai",
 "source":"https://en.wikivoyage.org/wiki/Dubai/Deira"
 },
+"DYU":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Rudaki Park",
+"what":"Central park from the 1930s",
+"when":""
+},
+{
+"name":"Dushanbe Flagpole",
+"what":"165 m flagpole, one of the tallest in the world",
+"when":""
+},
+{
+"name":"National Museum of Tajikistan",
+"what":"The country's main collections",
+"when":""
+},
+{
+"name":"Hulbuk",
+"what":"Medieval governor's palace, a trip out of the city",
+"when":""
+}
+],
+"name":"Dushanbe",
+"source":"https://en.wikipedia.org/wiki/Dushanbe"
+},
+"EIN":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Van Abbemuseum",
+"what":"Modern art, with Picasso, Kandinsky, Mondrian and Chagall",
+"when":""
+},
+{
+"name":"Strijp-S",
+"what":"Old Philips factories, now concerts, food and design",
+"when":""
+},
+{
+"name":"DAF Museum",
+"what":"The city's own cars and trucks",
+"when":""
+},
+{
+"name":"Stadswandelpark",
+"what":"Park with over 30 modern sculptures",
+"when":""
+}
+],
+"name":"Eindhoven",
+"source":"https://en.wikipedia.org/wiki/Eindhoven"
+},
+"ESB":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Anıtkabir",
+"what":"The hilltop mausoleum of Atatürk",
+"when":""
+},
+{
+"name":"Museum of Anatolian Civilizations",
+"what":"Ancient finds in a restored 15th-century market hall",
+"when":""
+},
+{
+"name":"Ankara Castle",
+"what":"Old citadel on a rocky hill",
+"when":""
+},
+{
+"name":"Atakule Tower",
+"what":"City views and a revolving restaurant",
+"when":""
+}
+],
+"name":"Ankara",
+"source":"https://en.wikipedia.org/wiki/Ankara"
+},
+"FCO":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Colosseum and Roman Forum",
+"what":"The ancient arena and the ruins beside it",
+"when":""
+},
+{
+"name":"Vatican Museums and St Peter's",
+"what":"The Pope's art collections and the great basilica",
+"when":""
+},
+{
+"name":"Pantheon",
+"what":"Ancient Roman temple, now a church, still under its first dome",
+"when":""
+},
+{
+"name":"Trevi Fountain",
+"what":"Baroque fountain in the centre of the city",
+"when":"Early morning is quieter"
+}
+],
+"name":"Rome",
+"source":"https://en.wikipedia.org/wiki/Tourism_in_Rome"
+},
+"FRA":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Römer",
+"what":"The medieval town hall on the old town square",
+"when":""
+},
+{
+"name":"Main Tower",
+"what":"The one skyscraper with a public viewing deck, 200 m up",
+"when":""
+},
+{
+"name":"Frankfurt Cathedral",
+"what":"Church with a 95 m Gothic tower",
+"when":""
+},
+{
+"name":"Nizza",
+"what":"Riverside garden warm enough for palms, figs and lemons",
+"when":""
+}
+],
+"name":"Frankfurt",
+"source":"https://en.wikipedia.org/wiki/Frankfurt"
+},
+"GAU":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Kamakhya Temple",
+"what":"One of the oldest Shakti temples, on top of the Nilachal hill",
+"when":""
+},
+{
+"name":"Umananda Temple",
+"what":"1694 temple on a tiny island in the Brahmaputra, reached by boat",
+"when":""
+},
+{
+"name":"Dipor Bil",
+"what":"Freshwater lake on the city's edge, good for birds",
+"when":""
+},
+{
+"name":"Navagraha Temple",
+"what":"Hilltop temple to the nine planets",
+"when":""
+}
+],
+"name":"Guwahati",
+"source":"https://en.wikipedia.org/wiki/Guwahati"
+},
+"GDN":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Długi Targ",
+"what":"The Long Market, with Neptune's Fountain and Artus Court",
+"when":""
+},
+{
+"name":"St Mary's Church",
+"what":"One of the largest brick churches in the world",
+"when":""
+},
+{
+"name":"Gdańsk Crane",
+"what":"Riverside port crane from 1444",
+"when":""
+},
+{
+"name":"European Solidarity Centre",
+"what":"Museum of the Solidarity movement, opened in 2014",
+"when":""
+}
+],
+"name":"Gdańsk",
+"source":"https://en.wikipedia.org/wiki/Gda%C5%84sk"
+},
 "GOI":{
 "checked":"2026-12-21",
 "items":[
@@ -1131,6 +1757,87 @@
 ],
 "name":"Goa",
 "source":"https://en.wikivoyage.org/wiki/Goa"
+},
+"GRU":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Ibirapuera Park",
+"what":"The city's best-known park, opened in 1954",
+"when":""
+},
+{
+"name":"Sé Cathedral",
+"what":"Among the largest Gothic churches in the world",
+"when":""
+},
+{
+"name":"Theatro Municipal",
+"what":"The opera house that hosted the 1922 Modern Art Week",
+"when":""
+},
+{
+"name":"Cantareira State Park",
+"what":"Forest park of 7,917 hectares on the city's edge",
+"when":""
+}
+],
+"name":"São Paulo",
+"source":"https://en.wikipedia.org/wiki/S%C3%A3o_Paulo"
+},
+"GUM":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Tumon Bay",
+"what":"Hotel beach beside a marine preserve",
+"when":""
+},
+{
+"name":"Piti Bomb Holes",
+"what":"Marine preserve good for snorkelling",
+"when":""
+},
+{
+"name":"Mount Lamlam",
+"what":"The island's highest point, 406 m",
+"when":""
+},
+{
+"name":"Guam National Wildlife Refuge",
+"what":"Home of sea turtles and fruit bats",
+"when":""
+}
+],
+"name":"Guam",
+"source":"https://en.wikipedia.org/wiki/Guam"
+},
+"GVA":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Jet d'Eau",
+"what":"The tall fountain on the lakefront",
+"when":""
+},
+{
+"name":"Cathédrale St-Pierre",
+"what":"The old town cathedral where Calvin preached",
+"when":""
+},
+{
+"name":"Palace of Nations",
+"what":"The United Nations' European headquarters",
+"when":""
+},
+{
+"name":"Mont Salève",
+"what":"1,379 m mountain that overlooks the city",
+"when":""
+}
+],
+"name":"Geneva",
+"source":"https://en.wikipedia.org/wiki/Geneva"
 },
 "GYD":{
 "checked":"2026-12-21",
@@ -1214,6 +1921,87 @@
 "name":"Hubballi (Hampi)",
 "source":"https://www.incredibleindia.gov.in/en/karnataka/hampi"
 },
+"HEL":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Suomenlinna",
+"what":"Sea fortress spread over islands, reached by ferry",
+"when":""
+},
+{
+"name":"Helsinki Cathedral",
+"what":"The white landmark over Senate Square, finished in 1852",
+"when":""
+},
+{
+"name":"Temppeliaukio Church",
+"what":"The 1969 church cut into solid rock",
+"when":""
+},
+{
+"name":"Linnanmäki",
+"what":"Amusement park run by a children's charity since 1950",
+"when":""
+}
+],
+"name":"Helsinki",
+"source":"https://en.wikipedia.org/wiki/Helsinki"
+},
+"HGH":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"West Lake",
+"what":"UNESCO-listed lake crossed by two old causeways",
+"when":""
+},
+{
+"name":"Lingyin Temple",
+"what":"Buddhist temple founded in 326",
+"when":""
+},
+{
+"name":"Xixi Wetland Park",
+"what":"About 10 sq km of waterways, good for birds",
+"when":""
+},
+{
+"name":"China National Silk Museum",
+"what":"Described as the world's largest silk museum",
+"when":""
+}
+],
+"name":"Hangzhou",
+"source":"https://en.wikipedia.org/wiki/Hangzhou"
+},
+"HKG":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Victoria Peak",
+"what":"City and harbour views, up by the Peak Tram that has run since 1888",
+"when":""
+},
+{
+"name":"Star Ferry",
+"what":"The old ferry across Victoria Harbour",
+"when":""
+},
+{
+"name":"Hong Kong Geopark",
+"what":"Rock columns and islands over 150 sq km of coast and sea",
+"when":""
+},
+{
+"name":"Ping Shan Heritage Trail",
+"what":"Ancestral halls and old village buildings in the New Territories",
+"when":""
+}
+],
+"name":"Hong Kong",
+"source":"https://en.wikipedia.org/wiki/Hong_Kong"
+},
 "HKT":{
 "checked":"2026-12-21",
 "items":[
@@ -1241,6 +2029,33 @@
 "name":"Phuket",
 "source":"https://en.wikivoyage.org/wiki/Patong"
 },
+"HRE":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Mukuvisi Woodlands",
+"what":"263 hectares of woodland with zebras and giraffes",
+"when":""
+},
+{
+"name":"Chapungu Sculpture Park",
+"what":"Zimbabwean stone sculpture in the open air",
+"when":""
+},
+{
+"name":"National Gallery of Zimbabwe",
+"what":"Shona art and sculpture",
+"when":""
+},
+{
+"name":"National Botanical Gardens",
+"what":"Southern African plants in Alexandra Park",
+"when":""
+}
+],
+"name":"Harare",
+"source":"https://en.wikipedia.org/wiki/Harare"
+},
 "HYD":{
 "checked":"2026-12-21",
 "items":[
@@ -1267,6 +2082,33 @@
 ],
 "name":"Hyderabad",
 "source":"https://en.wikivoyage.org/wiki/Hyderabad"
+},
+"ICN":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Gyeongbokgung Palace",
+"what":"The main Joseon palace, founded in 1395",
+"when":""
+},
+{
+"name":"Bukchon Hanok Village",
+"what":"Lanes of traditional wooden hanok houses",
+"when":""
+},
+{
+"name":"N Seoul Tower",
+"what":"Skyline views from the top of Namsan Park",
+"when":""
+},
+{
+"name":"Cheonggyecheon",
+"what":"Restored stream to walk along through downtown",
+"when":""
+}
+],
+"name":"Seoul",
+"source":"https://en.wikipedia.org/wiki/Seoul"
 },
 "IST":{
 "checked":"2026-12-21",
@@ -1376,6 +2218,33 @@
 "name":"Leh-Ladakh",
 "source":"https://en.wikivoyage.org/wiki/Leh"
 },
+"IXU":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Ajanta Caves",
+"what":"UNESCO-listed Buddhist rock caves, a day trip from the city",
+"when":""
+},
+{
+"name":"Bibi Ka Maqbara",
+"what":"The \"Taj of the Deccan\", tomb of Aurangzeb's wife",
+"when":""
+},
+{
+"name":"Devagiri Fort",
+"what":"Hill fort, once capital of the Yadava kings",
+"when":""
+},
+{
+"name":"Panchakki",
+"what":"17th-century water mill fed by an 8 km channel",
+"when":""
+}
+],
+"name":"Chhatrapati Sambhajinagar (Aurangabad)",
+"source":"https://en.wikipedia.org/wiki/Aurangabad"
+},
 "IXZ":{
 "checked":"2026-12-21",
 "items":[
@@ -1430,6 +2299,33 @@
 "name":"Jaipur",
 "source":"https://en.wikivoyage.org/wiki/Jaipur"
 },
+"JDH":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Mehrangarh Fort",
+"what":"Rajasthan's largest fort, on a 150 m hill above the blue city",
+"when":""
+},
+{
+"name":"Jaswant Thada",
+"what":"White marble royal memorials beside a small lake, 1 km from the fort",
+"when":""
+},
+{
+"name":"Umaid Bhawan Palace",
+"what":"1944 palace, part of it a museum and part a hotel",
+"when":""
+},
+{
+"name":"Mandore",
+"what":"Old Marwar capital with temples and gardens, about 7 km out",
+"when":""
+}
+],
+"name":"Jodhpur",
+"source":"https://en.wikivoyage.org/wiki/Jodhpur"
+},
 "JFK":{
 "checked":"2026-12-21",
 "items":[
@@ -1457,6 +2353,60 @@
 "name":"New York",
 "source":"https://en.wikivoyage.org/wiki/Manhattan/Midtown"
 },
+"JLR":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Marble Rocks, Bhedaghat",
+"what":"8 km gorge the Narmada has cut through marble",
+"when":""
+},
+{
+"name":"Dhuandhar Falls",
+"what":"The falls where the Narmada drops into the gorge",
+"when":""
+},
+{
+"name":"Chausath Yogini Temple",
+"what":"Old round temple near Bhedaghat",
+"when":""
+},
+{
+"name":"Madan Mahal Fort",
+"what":"Gond hill fort overlooking the city",
+"when":""
+}
+],
+"name":"Jabalpur",
+"source":"https://en.wikipedia.org/wiki/Jabalpur"
+},
+"JNB":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Apartheid Museum",
+"what":"The story of South Africa under apartheid",
+"when":""
+},
+{
+"name":"Johannesburg Art Gallery",
+"what":"One of Africa's notable fine art collections",
+"when":""
+},
+{
+"name":"Lion Park",
+"what":"Nature reserve with over 80 lions",
+"when":""
+},
+{
+"name":"Johannesburg Botanical Garden",
+"what":"Large lakeside park in Emmarentia",
+"when":""
+}
+],
+"name":"Johannesburg",
+"source":"https://en.wikipedia.org/wiki/Johannesburg"
+},
 "JRH":{
 "checked":"2026-12-21",
 "items":[
@@ -1483,6 +2433,33 @@
 ],
 "name":"Jorhat (Majuli)",
 "source":"https://en.wikivoyage.org/wiki/Jorhat"
+},
+"JSA":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Jaisalmer Fort",
+"what":"A living fort: homes, shops and small hotels inside its walls, UNESCO-listed",
+"when":""
+},
+{
+"name":"Patwon-ki-Haveli",
+"what":"Five carved merchants' houses, one of them a government museum",
+"when":""
+},
+{
+"name":"Gadisar Lake",
+"what":"Old rainwater lake with boat rides",
+"when":""
+},
+{
+"name":"Sam Sand Dunes",
+"what":"Dunes 40 - 50 km from the city, with camel rides and tented camps",
+"when":"Sunset"
+}
+],
+"name":"Jaisalmer",
+"source":"https://en.wikivoyage.org/wiki/Jaisalmer"
 },
 "KEF":{
 "checked":"2026-12-21",
@@ -1537,6 +2514,33 @@
 ],
 "name":"Kaohsiung",
 "source":"https://en.wikivoyage.org/wiki/Kaohsiung"
+},
+"KIX":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Osaka Castle",
+"what":"Castle first built in 1583 by Toyotomi Hideyoshi",
+"when":""
+},
+{
+"name":"Dotonbori",
+"what":"Canal-side streets of neon signs and street food",
+"when":"Evening"
+},
+{
+"name":"Shitenno-ji",
+"what":"Japan's oldest Buddhist temple, founded in 593",
+"when":""
+},
+{
+"name":"Universal Studios Japan",
+"what":"Theme park on Osaka Bay",
+"when":""
+}
+],
+"name":"Osaka",
+"source":"https://en.wikipedia.org/wiki/Osaka"
 },
 "KTM":{
 "checked":"2026-12-21",
@@ -1619,6 +2623,60 @@
 "name":"Los Angeles",
 "source":"https://www.discoverlosangeles.com/things-to-do"
 },
+"LBA":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Royal Armouries Museum",
+"what":"Britain's national collection of arms and armour",
+"when":""
+},
+{
+"name":"Kirkstall Abbey",
+"what":"Large ruins of a medieval Cistercian abbey",
+"when":""
+},
+{
+"name":"Kirkgate Market",
+"what":"One of the largest indoor markets in Europe",
+"when":""
+},
+{
+"name":"Roundhay Park",
+"what":"700 acres of parkland, lakes and woods",
+"when":""
+}
+],
+"name":"Leeds",
+"source":"https://en.wikipedia.org/wiki/Leeds"
+},
+"LCA":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Finikoudes Promenade",
+"what":"Palm-lined seafront walk in the town centre",
+"when":""
+},
+{
+"name":"Larnaca Salt Lake",
+"what":"Lake where flamingos spend the winter",
+"when":"November to March"
+},
+{
+"name":"Church of Saint Lazarus",
+"what":"Church named after the town's patron saint",
+"when":""
+},
+{
+"name":"Mackenzie Beach",
+"what":"Beach known for windsurfing",
+"when":"Autumn for wind"
+}
+],
+"name":"Larnaca",
+"source":"https://en.wikipedia.org/wiki/Larnaca"
+},
 "LHR":{
 "checked":"2026-12-21",
 "items":[
@@ -1645,6 +2703,55 @@
 ],
 "name":"London",
 "source":"https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/top-ten-attractions"
+},
+"LOS":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Nike Art Gallery",
+"what":"Five floors with about 8,000 works by Nigerian artists",
+"when":""
+},
+{
+"name":"Lekki Conservation Centre",
+"what":"Nature reserve with monkeys and birds",
+"when":""
+},
+{
+"name":"Freedom Park",
+"what":"Old prison turned into a park and memorial",
+"when":""
+},
+{
+"name":"Tarkwa Bay",
+"what":"Beach for water sports, reached by boat",
+"when":""
+}
+],
+"name":"Lagos",
+"source":"https://en.wikipedia.org/wiki/Lagos"
+},
+"LUN":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Munda Wanga Environmental Park",
+"what":"Botanical gardens and a small zoo",
+"when":""
+},
+{
+"name":"Lusaka National Museum",
+"what":"Zambia's history and art",
+"when":""
+},
+{
+"name":"Kalimba Reptile Park",
+"what":"Crocodiles and other reptiles",
+"when":""
+}
+],
+"name":"Lusaka",
+"source":"https://en.wikipedia.org/wiki/Lusaka"
 },
 "LUX":{
 "checked":"2026-12-21",
@@ -1699,6 +2806,60 @@
 ],
 "name":"Chennai",
 "source":"https://www.incredibleindia.gov.in/en/tamil-nadu/chennai"
+},
+"MED":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Al-Masjid an-Nabawi",
+"what":"The Prophet's Mosque, its courtyard shaded by 250 giant umbrellas",
+"when":"The old city's sacred core is for Muslims only"
+},
+{
+"name":"Quba Mosque",
+"what":"Described as the oldest mosque in Islam",
+"when":""
+},
+{
+"name":"Masjid al-Qiblatayn",
+"what":"The Mosque of the Two Qiblas",
+"when":""
+},
+{
+"name":"Mount Uhud",
+"what":"1,077 m mountain just north of the city",
+"when":""
+}
+],
+"name":"Madinah",
+"source":"https://en.wikipedia.org/wiki/Medina"
+},
+"MEL":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Melbourne Cricket Ground",
+"what":"100,000-seat stadium that hosted the first Test match in 1877",
+"when":""
+},
+{
+"name":"Queen Victoria Market",
+"what":"Big old market for food, clothes and gifts",
+"when":""
+},
+{
+"name":"Hosier Lane",
+"what":"Laneway covered in street art",
+"when":""
+},
+{
+"name":"Royal Exhibition Building",
+"what":"World Heritage hall from 1880",
+"when":""
+}
+],
+"name":"Melbourne",
+"source":"https://en.wikipedia.org/wiki/Melbourne"
 },
 "MLA":{
 "checked":"2026-12-21",
@@ -1836,6 +2997,60 @@
 "source":"https://en.wikivoyage.org/wiki/Munich",
 "veg":"Vegetarian dishes are available in some of the main restaurants"
 },
+"NGB":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Tianyi Pavilion",
+"what":"Reportedly Asia's oldest surviving library, from the 1500s",
+"when":""
+},
+{
+"name":"Ningbo Museum",
+"what":"Wang Shu's prize-winning building of old tiles and bricks",
+"when":""
+},
+{
+"name":"Baoguo Temple",
+"what":"Very old wooden hall, now a museum of architecture",
+"when":""
+},
+{
+"name":"Dongqian Lake",
+"what":"The largest natural lake in the province",
+"when":""
+}
+],
+"name":"Ningbo",
+"source":"https://en.wikipedia.org/wiki/Ningbo"
+},
+"NKG":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Sun Yat-sen Mausoleum",
+"what":"Tomb of modern China's founder, on Purple Mountain",
+"when":""
+},
+{
+"name":"Purple Mountain",
+"what":"Forested hill full of historic sites",
+"when":""
+},
+{
+"name":"Xuanwu Lake",
+"what":"Large lake park in the city centre",
+"when":""
+},
+{
+"name":"Qinhuai River",
+"what":"The river through the old town",
+"when":""
+}
+],
+"name":"Nanjing",
+"source":"https://en.wikipedia.org/wiki/Nanjing"
+},
 "NRT":{
 "checked":"2026-12-21",
 "items":[
@@ -1863,6 +3078,136 @@
 "name":"Tokyo",
 "source":"https://en.wikivoyage.org/wiki/Tokyo/Asakusa"
 },
+"OSL":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Oslo Opera House",
+"what":"Walk up onto its sloping white roof",
+"when":""
+},
+{
+"name":"Frogner Park",
+"what":"Norway's best-known park, full of Gustav Vigeland's sculptures",
+"when":""
+},
+{
+"name":"Munch Museum",
+"what":"Edvard Munch's work, including The Scream",
+"when":""
+},
+{
+"name":"Akershus Fortress",
+"what":"Medieval castle and fortress on the harbour",
+"when":""
+}
+],
+"name":"Oslo",
+"source":"https://en.wikipedia.org/wiki/Oslo"
+},
+"OTP":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Palace of the Parliament",
+"what":"Ceaușescu's giant 1980s palace, now the parliament",
+"when":""
+},
+{
+"name":"Village Museum",
+"what":"272 real farmhouses and buildings from all over Romania",
+"when":""
+},
+{
+"name":"Romanian Athenaeum",
+"what":"Domed concert hall from 1888",
+"when":""
+},
+{
+"name":"Cișmigiu Gardens",
+"what":"The central park, opened in 1847",
+"when":""
+}
+],
+"name":"Bucharest",
+"source":"https://en.wikipedia.org/wiki/Bucharest"
+},
+"POZ":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Poznań Town Hall",
+"what":"Two mechanical goats have been part of its clock since 1551",
+"when":""
+},
+{
+"name":"Poznań Cathedral",
+"what":"Burial place of Poland's first rulers",
+"when":""
+},
+{
+"name":"Imperial Castle",
+"what":"Built for Kaiser Wilhelm II, now a cultural centre",
+"when":""
+},
+{
+"name":"Poznań Fara",
+"what":"Baroque church with a painted false dome",
+"when":""
+}
+],
+"name":"Poznań",
+"source":"https://en.wikipedia.org/wiki/Pozna%C5%84"
+},
+"PPS":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Underground River",
+"what":"Boat ride into a river cave, about 50 km north of the city",
+"when":""
+},
+{
+"name":"Honda Bay",
+"what":"Island-hopping bay just off the coast",
+"when":""
+},
+{
+"name":"Tubbataha Reef",
+"what":"Famous dive reef; boats leave from the city",
+"when":""
+}
+],
+"name":"Puerto Princesa (Palawan)",
+"source":"https://en.wikipedia.org/wiki/Puerto_Princesa"
+},
+"RMO":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Nativity Cathedral",
+"what":"1830s cathedral and bell tower in the central park",
+"when":""
+},
+{
+"name":"Triumphal Arch",
+"what":"Arch from 1840, across from the cathedral park",
+"when":""
+},
+{
+"name":"Cricova wine cellar",
+"what":"Huge cellar in old limestone tunnels just outside the city",
+"when":""
+},
+{
+"name":"National Museum of Ethnography",
+"what":"Moldova's oldest museum, founded in 1889",
+"when":""
+}
+],
+"name":"Chișinău",
+"source":"https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u"
+},
 "SEA":{
 "checked":"2026-12-21",
 "items":[
@@ -1889,6 +3234,60 @@
 ],
 "name":"Seattle",
 "source":"https://en.wikivoyage.org/wiki/Seattle"
+},
+"SEZ":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Morne Seychellois National Park",
+"what":"Forest walks below the island's highest peak, 905 m",
+"when":""
+},
+{
+"name":"Sainte Anne Marine National Park",
+"what":"Protected sea and small islands just off Mahé",
+"when":""
+},
+{
+"name":"Anse Intendance",
+"what":"Wild beach in the south of the island",
+"when":""
+},
+{
+"name":"National Museum, Victoria",
+"what":"Small museum with the Stone of Possession",
+"when":""
+}
+],
+"name":"Mahé, Seychelles",
+"source":"https://en.wikipedia.org/wiki/Mah%C3%A9,_Seychelles"
+},
+"SFO":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Golden Gate Bridge",
+"what":"The 1937 bridge, to walk or cycle across",
+"when":""
+},
+{
+"name":"Alcatraz Island",
+"what":"The old federal prison that held Al Capone",
+"when":""
+},
+{
+"name":"Cable cars",
+"what":"Hill-climbing cars, first run in 1873",
+"when":""
+},
+{
+"name":"Chinatown",
+"what":"The oldest Chinatown in North America",
+"when":""
+}
+],
+"name":"San Francisco",
+"source":"https://en.wikipedia.org/wiki/San_Francisco"
 },
 "SGN":{
 "checked":"2026-12-21",
@@ -1971,6 +3370,33 @@
 "name":"Samarkand",
 "source":"https://uzbekistan.travel/en/i/samarkand"
 },
+"SUB":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Suroboyo Bridge",
+"what":"780 m bridge over the sea by Kenjeran Beach",
+"when":""
+},
+{
+"name":"Al-Akbar Mosque",
+"what":"The city's largest mosque",
+"when":""
+},
+{
+"name":"Hotel Majapahit",
+"what":"A colonial-era landmark hotel",
+"when":""
+},
+{
+"name":"Bungkul Park",
+"what":"Prize-winning city park",
+"when":""
+}
+],
+"name":"Surabaya",
+"source":"https://en.wikipedia.org/wiki/Surabaya"
+},
 "SXR":{
 "checked":"2026-12-21",
 "items":[
@@ -1998,6 +3424,33 @@
 "name":"Srinagar",
 "source":"https://en.wikivoyage.org/wiki/Srinagar"
 },
+"SYD":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Sydney Opera House",
+"what":"World Heritage concert halls on the harbour, opened in 1973",
+"when":""
+},
+{
+"name":"Sydney Harbour Bridge",
+"what":"Steel arch bridge of 503 m",
+"when":""
+},
+{
+"name":"Bondi Beach",
+"what":"The best known of the city's surf beaches",
+"when":""
+},
+{
+"name":"Royal Botanic Garden",
+"what":"Australia's oldest botanic garden, next to the Opera House",
+"when":""
+}
+],
+"name":"Sydney",
+"source":"https://en.wikipedia.org/wiki/Sydney"
+},
 "SZX":{
 "checked":"2026-12-21",
 "items":[
@@ -2024,6 +3477,33 @@
 ],
 "name":"Shenzhen",
 "source":"https://en.wikivoyage.org/wiki/Shenzhen"
+},
+"TAO":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Mount Lao",
+"what":"Famous Taoist mountain by the sea, 40 km east",
+"when":""
+},
+{
+"name":"Badaguan",
+"what":"Old seaside streets of German-era villas",
+"when":""
+},
+{
+"name":"St Michael's Cathedral",
+"what":"German-designed church finished in 1934",
+"when":""
+},
+{
+"name":"Tsingtao Brewery",
+"what":"The German-founded brewery behind China's best-known beer",
+"when":""
+}
+],
+"name":"Qingdao",
+"source":"https://en.wikipedia.org/wiki/Qingdao"
 },
 "TAS":{
 "checked":"2026-12-21",
@@ -2079,6 +3559,60 @@
 "name":"Tbilisi",
 "source":"https://en.wikivoyage.org/wiki/Tbilisi"
 },
+"TIR":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Sri Venkateswara Temple, Tirumala",
+"what":"The hill temple of Lord Venkateswara",
+"when":""
+},
+{
+"name":"Chandragiri Fort",
+"what":"11th-century fort with a museum",
+"when":""
+},
+{
+"name":"Silathoranam",
+"what":"Natural rock arch in the Tirumala hills",
+"when":""
+},
+{
+"name":"Sri Venkateswara National Park",
+"what":"353 sq km of forest in the Seshachalam hills",
+"when":""
+}
+],
+"name":"Tirupati",
+"source":"https://en.wikipedia.org/wiki/Tirupati"
+},
+"TLV":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Old Jaffa",
+"what":"Ancient port, in use since the Bronze Age",
+"when":""
+},
+{
+"name":"Beaches and promenade",
+"what":"City beaches joined by a long seafront walk",
+"when":""
+},
+{
+"name":"White City",
+"what":"The world's largest group of International Style buildings, UNESCO-listed",
+"when":""
+},
+{
+"name":"Tel Aviv Museum of Art",
+"what":"The city's main art museum",
+"when":""
+}
+],
+"name":"Tel Aviv",
+"source":"https://en.wikipedia.org/wiki/Tel_Aviv"
+},
 "TOS":{
 "checked":"2026-12-21",
 "items":[
@@ -2132,6 +3666,33 @@
 ],
 "name":"Thiruvananthapuram",
 "source":"https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram"
+},
+"TUN":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Medina of Tunis",
+"what":"UNESCO-listed old town with some 700 monuments",
+"when":""
+},
+{
+"name":"Bardo National Museum",
+"what":"One of the world's richest collections of Roman mosaics",
+"when":""
+},
+{
+"name":"Carthage",
+"what":"Ancient ruins along the coast north-east of the city",
+"when":""
+},
+{
+"name":"Al-Zaytuna Mosque",
+"what":"Great mosque at the heart of the old town",
+"when":""
+}
+],
+"name":"Tunis",
+"source":"https://en.wikipedia.org/wiki/Tunis"
 },
 "UDR":{
 "checked":"2026-12-21",
@@ -2214,6 +3775,33 @@
 "name":"Xi'an",
 "source":"https://en.wikivoyage.org/wiki/Xi%27an"
 },
+"XMN":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Gulangyu Island",
+"what":"Car-free island of old villas, UNESCO-listed in 2017",
+"when":""
+},
+{
+"name":"Sunlight Rock",
+"what":"The island's highest point, 92.7 m above the sea",
+"when":""
+},
+{
+"name":"Nanputuo Temple",
+"what":"Buddhist temple with Tang dynasty roots",
+"when":""
+},
+{
+"name":"Zengcuoan",
+"what":"Old fishing village of red-brick houses and narrow lanes",
+"when":""
+}
+],
+"name":"Xiamen",
+"source":"https://en.wikipedia.org/wiki/Xiamen"
+},
 "YVR":{
 "checked":"2026-12-21",
 "items":[
@@ -2241,6 +3829,33 @@
 "name":"Vancouver",
 "source":"https://en.wikivoyage.org/wiki/Vancouver",
 "veg":"The city has become much more vegetarian and vegan friendly"
+},
+"ZNZ":{
+"checked":"2026-12-26",
+"items":[
+{
+"name":"Stone Town",
+"what":"The old Swahili trading town, a UNESCO site of lanes and carved doors",
+"when":""
+},
+{
+"name":"Jozani Chwaka Bay National Park",
+"what":"Forest home of the rare Zanzibar red colobus monkey",
+"when":""
+},
+{
+"name":"Hamamni Persian Baths",
+"what":"19th-century bath house from Sultan Barghash's time",
+"when":""
+},
+{
+"name":"Zanzibar International Film Festival",
+"what":"Films and Swahili music, including taarab",
+"when":"July"
+}
+],
+"name":"Zanzibar",
+"source":"https://en.wikipedia.org/wiki/Zanzibar"
 }
 },
 "programs":[
@@ -2759,6 +4374,241 @@
 "to":[],
 "verified":true,
 "why":"Fixed value, no blackout dates; HSBC moves points 1:1 to Accor."
+}
+],
+"towns":[
+{
+"airports":[
+"VDY"
+],
+"checked":"2026-12-26",
+"how":"About 45 km by road, through Hosapete",
+"known_for":"the ruins of the Vijayanagara capital",
+"name":"Hampi",
+"source":"https://en.wikipedia.org/wiki/Hospet",
+"state":"Karnataka",
+"station":"Hosapete, 13 km from Hampi"
+},
+{
+"airports":[
+"HBX",
+"IXE"
+],
+"checked":"2026-12-26",
+"how":"By road or train down the coast",
+"known_for":"beaches and an old Shiva temple",
+"name":"Gokarna",
+"source":"https://en.wikipedia.org/wiki/Gokarna,_Karnataka",
+"state":"Karnataka",
+"station":"Gokarna Road, 10 km from the town"
+},
+{
+"airports":[
+"CNN",
+"IXE"
+],
+"checked":"2026-12-26",
+"how":"90 km by road from Kannur, 140 km from Mangaluru; KSRTC buses",
+"known_for":"coffee hills of the Western Ghats",
+"name":"Coorg (Madikeri)",
+"source":"https://en.wikipedia.org/wiki/Madikeri",
+"state":"Karnataka",
+"station":""
+},
+{
+"airports":[
+"IXE"
+],
+"checked":"2026-12-26",
+"how":"By road; KSRTC buses",
+"known_for":"coffee estates and hills",
+"name":"Chikkamagaluru",
+"source":"https://en.wikipedia.org/wiki/Chikmagalur",
+"state":"Karnataka",
+"station":"Chikkamagaluru, in the town"
+},
+{
+"airports":[
+"COK"
+],
+"checked":"2026-12-26",
+"how":"110 km by road; Kerala's KSRTC buses",
+"known_for":"tea hills",
+"name":"Munnar",
+"source":"https://en.wikipedia.org/wiki/Munnar",
+"state":"Kerala",
+"station":""
+},
+{
+"airports":[
+"COK"
+],
+"checked":"2026-12-26",
+"how":"78 km by road; also by train",
+"known_for":"houseboats on the backwaters",
+"name":"Alappuzha (Alleppey)",
+"source":"https://en.wikipedia.org/wiki/Alappuzha",
+"state":"Kerala",
+"station":"Alappuzha, about 4 km from the centre"
+},
+{
+"airports":[
+"CNN"
+],
+"checked":"2026-12-26",
+"how":"About 82 km by road",
+"known_for":"forests, caves and hill walks",
+"name":"Wayanad",
+"source":"https://en.wikipedia.org/wiki/Wayanad_district",
+"state":"Kerala",
+"station":""
+},
+{
+"airports":[
+"CJB"
+],
+"checked":"2026-12-26",
+"how":"96 km by road; Tamil Nadu state buses",
+"known_for":"the Nilgiri hills and tea",
+"name":"Ooty",
+"source":"https://en.wikipedia.org/wiki/Ooty",
+"state":"Tamil Nadu",
+"station":""
+},
+{
+"airports":[
+"IXM",
+"CJB"
+],
+"checked":"2026-12-26",
+"how":"115 km by road from Madurai, 170 km from Coimbatore",
+"known_for":"a hill station above the plains",
+"name":"Kodaikanal",
+"source":"https://en.wikipedia.org/wiki/Kodaikanal",
+"state":"Tamil Nadu",
+"station":"Palani, 64 km away"
+},
+{
+"airports":[
+"PNQ"
+],
+"checked":"2026-12-26",
+"how":"120 km by road",
+"known_for":"viewpoints and strawberries",
+"name":"Mahabaleshwar",
+"source":"https://en.wikipedia.org/wiki/Mahabaleshwar",
+"state":"Maharashtra",
+"station":"Satara, 60 km away"
+},
+{
+"airports":[
+"PNQ",
+"BOM"
+],
+"checked":"2026-12-26",
+"how":"64 km from Pune, 104 km from Mumbai, by road or train",
+"known_for":"hills, forts and caves",
+"name":"Lonavala",
+"source":"https://en.wikipedia.org/wiki/Lonavala",
+"state":"Maharashtra",
+"station":"Lonavala, in the town"
+},
+{
+"airports":[
+"KQH"
+],
+"checked":"2026-12-26",
+"how":"About 45 km by road",
+"known_for":"a sacred lake and the camel fair",
+"name":"Pushkar",
+"source":"https://en.wikipedia.org/wiki/Pushkar",
+"state":"Rajasthan",
+"station":"Ajmer, about 10 km away"
+},
+{
+"airports":[
+"UDR",
+"AMD"
+],
+"checked":"2026-12-26",
+"how":"By road up from Abu Road",
+"known_for":"Rajasthan's only hill station",
+"name":"Mount Abu",
+"source":"https://en.wikipedia.org/wiki/Abu_Road",
+"state":"Rajasthan",
+"station":"Abu Road, 27 km away"
+},
+{
+"airports":[
+"DED"
+],
+"checked":"2026-12-26",
+"how":"15 km by road",
+"known_for":"yoga, the Ganges and the hills",
+"name":"Rishikesh",
+"source":"https://en.wikipedia.org/wiki/Rishikesh",
+"state":"Uttarakhand",
+"station":"Yog Nagari Rishikesh, in the town"
+},
+{
+"airports":[
+"DED"
+],
+"checked":"2026-12-26",
+"how":"60 km by road",
+"known_for":"Himalayan views",
+"name":"Mussoorie",
+"source":"https://en.wikipedia.org/wiki/Mussoorie",
+"state":"Uttarakhand",
+"station":"Dehradun"
+},
+{
+"airports":[
+"PGH"
+],
+"checked":"2026-12-26",
+"how":"About 71 km by road",
+"known_for":"a lake town in the hills",
+"name":"Nainital",
+"source":"https://en.wikipedia.org/wiki/Nainital",
+"state":"Uttarakhand",
+"station":"Kathgodam, 35 km away"
+},
+{
+"airports":[
+"KUU"
+],
+"checked":"2026-12-26",
+"how":"By road up the Kullu valley from Bhuntar; HRTC buses",
+"known_for":"mountains and snow",
+"name":"Manali",
+"source":"https://en.wikipedia.org/wiki/Manali,_Himachal_Pradesh",
+"state":"Himachal Pradesh",
+"station":""
+},
+{
+"airports":[
+"IXB"
+],
+"checked":"2026-12-26",
+"how":"About 90 km by road; the toy train climbs from Siliguri",
+"known_for":"tea gardens and Kangchenjunga",
+"name":"Darjeeling",
+"source":"https://en.wikipedia.org/wiki/Darjeeling",
+"state":"West Bengal",
+"station":""
+},
+{
+"airports":[
+"IXB"
+],
+"checked":"2026-12-26",
+"how":"By road from Bagdogra or New Jalpaiguri",
+"known_for":"monasteries and mountains",
+"name":"Gangtok",
+"source":"https://en.wikipedia.org/wiki/Gangtok",
+"state":"Sikkim",
+"station":"New Jalpaiguri, 124 km away"
 }
 ],
 "transfers":[

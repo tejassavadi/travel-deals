@@ -164,6 +164,9 @@ h3.grp{font-size:14px;margin:12px 0 6px;color:var(--soft)}
 .deals>div{margin:0!important}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px}
 .card.great{border:2px solid var(--teal)}
+.dealpic{position:relative;aspect-ratio:5/3;border-radius:6px;overflow:hidden;margin:0 0 12px;background:var(--line)}
+.dealpic img{display:block;width:100%;height:100%;object-fit:cover}
+.dealpic .credit{position:absolute;left:0;bottom:0;max-width:100%;padding:3px 8px;font-size:11px;line-height:1.4;color:#fff;background:rgba(20,18,38,.62);border-top-right-radius:6px}
 .route{font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:22px}.price{margin:6px 0;font-size:16px}.price strong{font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:26px}
 .pct{color:var(--teal);font-weight:800}.note{font-size:14px;background:#fff3dc;border-radius:8px;padding:6px 9px;margin:6px 0}
 .card .btn{font-size:15px;padding:10px 16px;margin-top:10px;background:var(--accent);color:var(--accentink)}
