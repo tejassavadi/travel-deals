@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-26T20:30+05:30",
+"updated":"2026-12-26T23:30+05:30",
 "count":14,
 "deals":[
 {
@@ -35,7 +35,34 @@
 "2026-12-26",
 82505
 ]
+],
+"stays":{
+"searched":"2026-12-26T23:30+05:30",
+"check_in":"2027-01-29",
+"check_out":"2027-02-06",
+"items":[
+{
+"label":"Good value",
+"name":"Riviyu Guest House",
+"night":1260,
+"stars":0,
+"rating":4.7,
+"reviews":66,
+"link":"https://www.google.com/travel/search?q=Riviyu+Guest+House+Balikpapan%2C+Indonesia",
+"under":"about 66% under the middle price of the 17 well-rated stays we saw"
+},
+{
+"label":"Top rated",
+"name":"The Malibu Suites Balikpapan by Sissae Living - Two-Bedroom Apartment",
+"night":3658,
+"stars":0,
+"rating":5.0,
+"reviews":901,
+"link":"https://www.google.com/travel/search?q=The+Malibu+Suites+Balikpapan+by+Sissae+Living+-+Two-Bedroom+Apartment+Balikpapan%2C+Indonesia",
+"under":""
+}
 ]
+}
 },
 {
 "from":"BOM",
@@ -162,7 +189,7 @@
 ],
 [
 "2026-12-26",
-12615
+8128
 ]
 ]
 },
