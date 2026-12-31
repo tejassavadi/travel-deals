@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-31T04:25+05:30",
+"updated":"2026-12-31T11:45+05:30",
 "count":22,
 "deals":[
 {
@@ -258,7 +258,24 @@
 "2026-12-31",
 3511
 ]
+],
+"stays":{
+"searched":"2026-12-31T11:45+05:30",
+"check_in":"2027-03-04",
+"check_out":"2027-03-10",
+"items":[
+{
+"label":"Good value",
+"name":"AADYA INN TIRUPATI",
+"night":933,
+"stars":0,
+"rating":4.8,
+"reviews":903,
+"link":"https://www.oyorooms.com/TPI272/",
+"under":"Google says Great Deal"
+}
 ]
+}
 },
 {
 "from":"BLR",
