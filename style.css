@@ -71,8 +71,6 @@ h3{font-size:18px}
 .postcard .when{font-size:15px;margin-top:4px}
 .fare{display:flex;align-items:baseline;gap:10px;margin-top:8px}
 .fare strong{font-size:30px;line-height:1}.fare s{color:var(--soft);font-size:15px}
-.herocard .postcard{transform:rotate(-2deg);box-shadow:0 24px 50px rgba(0,0,0,.28)}
-.herocard .postcard .place{font-size:38px}.herocard .postcard .stamp{min-width:92px;padding:10px 14px}.herocard .postcard .stamp b{font-size:36px}
 @media(prefers-reduced-motion:no-preference){.postcard{transition:transform .25s}.grid3 .postcard:hover{transform:translateY(-3px) rotate(-.6deg)}}
 .sentence{font-size:clamp(26px,3.6vw,40px);line-height:1.2;max-width:24em;margin:0}
 .sentence em{font-style:normal;color:var(--teal)}
@@ -183,16 +181,9 @@ h3.grp{font-size:14px;margin:12px 0 6px;color:var(--soft)}
 .regions{margin-top:18px}section.ink .chip{background:transparent;color:var(--ink);border-color:var(--ink)}section.ink .chip[aria-pressed=true]{background:var(--deep);color:#fff}
 /* photos (20 Dec 2026, photos.js and site/img/; credits.html) */
 .postcard .pic img{display:block;width:100%;height:100%;object-fit:cover}
-.pic .credit,.stay figcaption span{font-size:11px;line-height:1.2;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.pic .credit{font-size:11px;line-height:1.2;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6)}
 .pic .credit{position:absolute;left:10px;bottom:8px;opacity:.85}
-.stays{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:20px}
-.stay{position:relative;margin:0;border-radius:6px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 14px 30px rgba(29,27,51,.12)}
-.stay img{display:block;width:100%;height:100%;object-fit:cover}
-.stay figcaption{position:absolute;inset:auto 0 0 0;padding:40px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.62));color:#fff;display:grid;gap:4px}
-.stay figcaption b{font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:22px;line-height:1.1}
-.stay figcaption span{opacity:.8}
 .credits{line-height:1.7}
-@media(max-width:900px){.stays{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* phones (20 Dec 2026, owner: "start building a website for mobile as well"): an app-like bottom bar, 44px taps,
    tighter hero and cards at 360 - 414 px; the site installs to the home screen (manifest.webmanifest, icons/) */
 .tabs{display:none}
@@ -208,19 +199,14 @@ h3.grp{font-size:14px;margin:12px 0 6px;color:var(--soft)}
   body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
   .nav .wrap{min-height:54px}.nav nav{display:none}
   .swatches{bottom:calc(76px + env(safe-area-inset-bottom))}
-  .hero .wrap{gap:22px;padding-block:24px 32px}
-  .hero h1{font-size:clamp(34px,9.5vw,44px)}
+    .hero h1{font-size:clamp(34px,9.5vw,44px)}
   .hero p.lede{font-size:17px}
   .btns .btn{flex:1 1 140px}
-  .herocard .postcard{transform:none}
-  .herocard .postcard .place{font-size:30px}
   .postcard .place{font-size:24px}
   .postcard .stamp{top:10px;right:10px;min-width:66px;padding:6px 10px}.postcard .stamp b{font-size:24px}
-  .herocard .postcard .stamp b{font-size:28px}
   .fare strong{font-size:26px}
   section.band{padding-block:40px}
   h2{font-size:clamp(28px,8vw,36px)}
-  .stays{gap:10px}.stay figcaption b{font-size:18px}
   .filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   .filters:not(.open) label:nth-of-type(n+3){display:none}
   .filters .more{display:block}
@@ -268,3 +254,91 @@ table.past tr.gone td{color:var(--soft)}
 .bank{margin:10px 0}.bank summary{font-weight:700}
 table.pts{width:100%;border-collapse:collapse;font-size:15px}table.pts th,table.pts td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line,#e6ddd2);vertical-align:top}
 .spots li{margin:8px 0}
+/* the billboard and the week's hotels (31 Dec 2026, owner: "something like an advertising board ... clearly visible
+   rather than hiding it at the bottom"): a hoarding in its frame, four tiles, nothing that moves or has to be swiped.
+   The hotel tile is the one yellow thing on the page; fares keep the teal saving badge */
+.billboard .wrap{display:block;padding-block:30px 0}
+.billboard .pitch{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px 40px;align-items:end}
+.billboard h1{font-size:clamp(34px,3.5vw,44px);margin:0}
+.billboard .kicker{margin-bottom:10px}
+.billboard p.lede{font-size:17px;margin:0}
+.billboard .btns{margin-top:14px}
+.hoarding{margin-top:26px}
+#board:not(.none){min-height:434px}   /* kept while the list loads, so nothing below jumps */
+.lamps{display:flex;justify-content:space-around;padding:0 12%;height:18px}
+.lamps i{width:44px;height:18px;border-radius:22px 22px 4px 4px;background:var(--deep);position:relative}
+.lamps i::after{content:"";position:absolute;left:6px;right:6px;bottom:-4px;height:5px;border-radius:0 0 8px 8px;background:var(--sun)}
+.board{background:var(--deep);color:#fff;padding:14px;border-radius:10px;box-shadow:0 22px 44px rgba(23,50,58,.28)}
+.boardtop{display:flex;align-items:baseline;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;padding:2px 4px 12px}
+.boardtop h2{font-size:clamp(24px,2.6vw,32px);margin:0}
+.boardtop p{margin:0;font-size:14px;color:#cfe3df}
+#board:not(.n1):not(.n2):not(.n3):not(.n4){display:block}   /* only words in it: loading, or nothing to show */
+.boardnote{margin:0;padding:28px 12px;font-size:18px}.boardnote a{color:#fff}
+.tiles{display:grid;gap:10px;grid-template-columns:minmax(0,1.45fr) minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:212px 212px;grid-template-areas:"top hotel india" "top hotel abroad"}
+.tiles.n1,.tiles.n2{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-areas:"top hotel" "top hotel"}
+.tiles.n3{grid-template-columns:minmax(0,1.45fr) minmax(0,1.15fr) minmax(0,1fr)}
+.tile{position:relative;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;border-radius:5px;text-decoration:none;color:#fff;background:#0e242a}
+.tile.top{grid-area:top}.tile.hotel{grid-area:hotel}.tile.india{grid-area:india}.tile.abroad{grid-area:abroad}
+.tiles.n3 .india,.tiles.n3 .abroad{grid-row:1/3;grid-column:3}
+.tile .pic{position:absolute;inset:0}
+.tile .pic img,.tile .pic svg,.hotelcard .pic img,.hotelcard .pic svg{display:block;width:100%;height:100%;object-fit:cover}
+.tile .pic .credit{top:auto;bottom:6px;left:auto;right:10px;z-index:1}
+.tile .say{position:relative;padding:56px 16px 24px;display:flex;flex-direction:column;background:linear-gradient(transparent,rgba(9,24,29,.8) 50%,rgba(9,24,29,.9))}
+.tile .head{display:flex;justify-content:space-between;align-items:center;gap:6px 10px;flex-wrap:wrap}
+.tile:not(.hotel) .head{position:absolute;top:0;left:0;right:0;z-index:1;padding:12px;align-items:flex-start}
+.tile:not(.hotel) .label{background:rgba(9,24,29,.86);border-radius:999px;padding:3px 12px}
+.tile .label{font-weight:800;font-size:15px}
+.tile .off{background:var(--teal);color:#fff;font-weight:800;font-size:14px;border-radius:999px;padding:3px 10px}
+.tile .what{font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:26px;line-height:1.05;margin-top:4px;overflow-wrap:anywhere}
+.tile .cost strong{font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:24px;line-height:1.15}
+.tile .cost{font-weight:600;font-size:15px}
+.tile .line{font-size:15px;line-height:1.35}
+.tile.top .what{font-size:clamp(38px,4.4vw,56px)}.tile.top .cost strong{font-size:38px}.tile.top .off{font-size:17px;padding:4px 14px}.tile.top .label{font-size:17px}.tile.top .line{font-size:17px}
+.tile.top .say{padding:80px 22px 30px}.tile.top .head{padding:16px}
+.tile.hotel{justify-content:flex-start;background:var(--sun);color:var(--ink);padding:20px 20px 18px;gap:6px}
+.tile.hotel .label{font-size:17px}.tile.hotel .stars{font-size:20px;letter-spacing:1px;color:#8a2f1b}
+.tile.hotel .what{font-size:clamp(26px,2.7vw,36px);margin:auto 0 2px}
+.tile.hotel .cost{margin-top:10px}.tile.hotel .cost strong{font-size:38px}
+.tile.hotel .line.small{font-size:14px;margin-top:auto;padding-top:10px}
+.posts{display:flex;justify-content:space-between;padding:0 16%}
+.posts i{width:16px;height:34px;background:var(--deep)}
+.hotels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px;align-items:start}
+.hotelcard{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.hotelcard .pic{position:relative;aspect-ratio:5/2;overflow:hidden}
+.hotelcard .body{padding:14px 16px 16px}
+.hotelcard h3{font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:24px;margin:0}
+.hotelcard p{margin:2px 0 0}
+.hotelcard ul{list-style:none;margin:8px 0 0;padding:0}
+.hotelcard li{display:flex;justify-content:space-between;gap:14px;align-items:baseline;padding:9px 0;border-top:1px solid var(--line)}
+.hotelcard li .l{flex:1 1 0;display:flex;flex-direction:column}.hotelcard li strong{flex:none}
+.hotelcard li a{font-weight:600;line-height:1.3}
+.hotelcard li strong{font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:21px;white-space:nowrap}
+.hotelcard .more{margin-top:8px}
+@media(prefers-reduced-motion:no-preference){.tile{transition:transform .2s}.tile:hover{transform:scale(1.012)}}
+@media(max-width:960px){
+  .billboard .pitch{grid-template-columns:minmax(0,1fr)}
+  .tiles,.tiles.n3{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;grid-template-areas:"top hotel" "india abroad"}
+  .tiles.n1,.tiles.n2{grid-template-areas:"top hotel"}
+  .tiles.n3 .india,.tiles.n3 .abroad{grid-row:auto;grid-column:1/3}
+  .tile{min-height:212px}.tile.top,.tile.hotel{min-height:330px}
+  .hotels{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+  .billboard .wrap{padding-block:16px 0}
+  .billboard h1{font-size:clamp(28px,7.8vw,34px)}
+  .billboard .kicker,.billboard p.lede{display:none}
+  .billboard .btns{display:none}   /* the bottom bar has Join and Deals */
+  .hoarding{margin-top:16px}#board:not(.none){min-height:640px}
+  .lamps{height:12px}.lamps i{width:32px;height:12px}
+  .board{padding:10px;margin-inline:-8px}.boardtop{padding:0 2px 8px}
+  .tiles,.tiles.n1,.tiles.n2,.tiles.n3{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"top top" "hotel hotel" "india abroad"}
+  .tiles.n1,.tiles.n2{grid-template-areas:"top top" "hotel hotel"}
+  .tile.top{min-height:236px}.tile.hotel{min-height:0}.tile.india,.tile.abroad{min-height:208px}
+  .tile.top .say{padding:56px 14px 24px}.tile.top .head{padding:10px}.tile.top .off,.tile.top .label{font-size:15px;padding:3px 11px}.tile.top .what{font-size:34px}.tile.top .cost strong{font-size:30px}
+  .tile.hotel{padding:12px 14px;gap:2px}.tile.hotel .what{margin:2px 0 0;font-size:25px}.tile.hotel .cost{margin-top:2px}.tile.hotel .cost strong{font-size:28px}.tile.hotel .line.small{padding-top:2px}
+  .tile.india .say,.tile.abroad .say{padding:44px 10px 36px}.tile.india .head,.tile.abroad .head{padding:8px;gap:4px}
+  .tile.india .label,.tile.abroad .label,.tile.india .off,.tile.abroad .off{font-size:13px;line-height:1.3;padding:3px 9px}.tile.india .what,.tile.abroad .what{font-size:22px}
+  .tile .pic .credit{font-size:10px;right:8px;left:10px;text-align:right}
+  .hotels{grid-template-columns:minmax(0,1fr);gap:12px}.hotelcard .pic{aspect-ratio:4/1}
+  .tabs a{font-size:14px}
+}

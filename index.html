@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Pravasa Club: cheap flights from your city</title>
-<meta name="claude:search" content="The home page of Pravasa Club, a flight deal club for travellers in India: it watches fares from your home city and emails you when a price drops well below normal. It shows this week's deals as boarding-pass cards, how it works, four plans from free to Elite, the extras on each deal (stays, things to do, points) and a FAQ. Similar to Going (Scott's Cheap Flights).">
+<meta name="claude:search" content="The home page of Pravasa Club, a flight deal club for travellers in India: it watches fares from your home city and emails you when a price drops well below normal. It opens with a billboard of the top destination, the top hotel, the best fare in India and the cheapest trip abroad, then the hotels checked this week, this week's deals as postcards, how it works, four plans from free to Elite, the extras on each deal (stays, things to do, points) and a FAQ. Similar to Going (Scott's Cheap Flights).">
 <meta name="color-scheme" content="light only">
 <meta name="theme-color" content="#fbf7f2">
 <link rel="manifest" href="manifest.webmanifest">
@@ -13,22 +13,35 @@
 <link rel="icon" href="icons/favicon-48.png" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="Pravasa">
-<link rel="stylesheet" href="style.css?v=20261226a">
+<link rel="stylesheet" href="style.css?v=20261231a">
 </head>
 <body>
 <header class="nav"><div class="wrap">
 <a class="logo" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><mask id="stamp-holes"><rect width="64" height="64" style="fill:#fff"/><rect x="5" y="5" width="54" height="54" style="fill:none;stroke:#000;stroke-width:5;stroke-dasharray:0 6.75;stroke-linecap:round"/></mask></defs><g mask="url(#stamp-holes)"><rect x="5" y="5" width="54" height="54" style="fill:#c4472d"/><path d="M5 41 q4.5 -4 9 0 t9 0 t9 0 t9 0 t9 0 t9 0 V59 H5 Z" style="fill:#1b6f68"/><rect x="12" y="12" width="40" height="40" style="fill:none;stroke:#fbf7f2;stroke-width:1.5"/><circle cx="32" cy="28" r="8" style="fill:#fbf7f2"/></g></svg>Pravasa Club</a>
-<nav><a href="#how">How it works</a><a href="deals.html">Deals</a><a href="#plans">Plans</a><a href="#faq">FAQ</a><a class="cta" href="join.html">Join free</a></nav>
+<nav><a href="#how">How it works</a><a href="deals.html">Deals</a><a href="#hotels">Hotels</a><a href="#plans">Plans</a><a href="#faq">FAQ</a><a class="cta" href="join.html">Join free</a></nav>
 </div></header>
 
-<section class="hero"><div class="wrap">
+<section class="hero billboard"><div class="wrap">
 <div class="pitch">
-<p class="kicker">Invite only · free for your first year</p>
-<h1>Cheap flights from your city, the day they appear</h1>
-<p class="lede">We watch fares from Bengaluru, Mumbai, Delhi and tier 2 cities every day, and write to you only when a price falls well below normal. You book directly with the airline.</p>
-<div class="btns"><a class="btn dark" href="join.html">Join free</a><a class="btn ghost" href="deals.html">See this week's deals</a></div>
+<div><p class="kicker">Invite only · free for your first year</p>
+<h1>Cheap flights from your city, the day they appear</h1></div>
+<div><p class="lede">We watch fares from Bengaluru, Mumbai, Delhi and tier 2 cities every day, and write to you only when a price falls well below normal. You book directly with the airline.</p>
+<div class="btns"><a class="btn dark" href="join.html">Join free</a><a class="btn ghost" href="deals.html">See this week's deals</a></div></div>
 </div>
-<div class="herocard" id="hero"></div>
+<div class="hoarding">
+<div class="lamps" aria-hidden="true"><i></i><i></i><i></i></div>
+<section class="board" aria-labelledby="boardtitle">
+<div class="boardtop"><h2 id="boardtitle">On the board today</h2><p id="boardwhen"></p></div>
+<div class="tiles" id="board"><p class="boardnote">The top fares and hotels from our latest check show here. <a href="deals.html">See every deal</a>.</p></div>
+</section>
+<div class="posts" aria-hidden="true"><i></i><i></i></div>
+</div>
+</div></section>
+
+<section class="band" id="hotels"><div class="wrap">
+<h2>Hotels we checked this week</h2>
+<p class="soft">A night for 2 adults, as Google Hotels showed it for the dates on each card. Taxes may be extra, and prices move, so check before you book. We don't call these deals yet, because we don't know each hotel's usual price. The top hotel on the board is picked by hotel class, then by guest rating from 100 or more reviews, starting with trips whose low fare is still on our list.</p>
+<div class="hotels" id="hotellist"><p class="muted">No hotel prices from the last week right now. Every <a href="deals.html">deal's page</a> has a link to look up hotels there.</p></div>
 </div></section>
 
 <section class="facts" aria-label="Plain facts"><div class="wrap">
@@ -56,17 +69,6 @@
 <p class="soft">A few of the fares we found in the last 7 days. Members get them the day we find them.</p>
 <div class="grid3" id="deals"></div>
 <a class="more" id="all" href="deals.html">See every deal we found, and search them</a>
-</div></section>
-
-<section class="band alt"><div class="wrap">
-<h2>Stays worth the trip</h2>
-<p class="soft">Plus and Elite members see well-rated stays for a deal's own dates, with boutique and heritage stays marked where the listing says so.</p>
-<div class="stays">
-<figure class="stay"><img src="img/stay-udaipur-pool.webp" alt="A palace hotel pool at sunset near Udaipur" width="800" height="480" loading="lazy" decoding="async"><figcaption><b>Palace pools in Udaipur</b><span>Photo: Mufaddal Photowala / Unsplash</span></figcaption></figure>
-<figure class="stay"><img src="img/stay-heritage-pool.webp" alt="A heritage hotel's pool in Rajasthan" width="800" height="480" loading="lazy" decoding="async"><figcaption><b>Heritage havelis in Rajasthan</b><span>Photo: Ish Consul / Unsplash</span></figcaption></figure>
-<figure class="stay"><img src="img/stay-jaisalmer-fort.webp" alt="A terrace table looking over Jaisalmer fort" width="800" height="480" loading="lazy" decoding="async"><figcaption><b>Fort-view terraces in Jaisalmer</b><span>Photo: Hotel Lal Garh Fort and Palace / Unsplash</span></figcaption></figure>
-<figure class="stay"><img src="img/stay-maldives.webp" alt="Water villas on a Maldives island" width="800" height="480" loading="lazy" decoding="async"><figcaption><b>Water villas in the Maldives</b><span>Photo: Rayyu Maldives / Unsplash</span></figcaption></figure>
-</div>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -105,8 +107,8 @@
 <h2>More than the fare</h2>
 <p class="soft">Open any deal and you also get these. Free for everyone in the first year; after it, they belong to the plan shown.</p>
 <div class="grid3">
-<div class="feature"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 32V14l14-8 14 8v18H6zm8 0v-8h12v8M12 16h4v4h-4zm12 0h4v4h-4z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg><h3>Stays for your dates <span class="tag">Plus</span></h3><p class="soft">Well-rated hotels for the deal's own dates from Google Hotels: the best value, the top rated, and a boutique or heritage stay where the listing says so. A few new deals each day to start, and a search link on the rest.</p></div>
-<div class="feature"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 35s-11-10-11-18a11 11 0 0 1 22 0c0 8-11 18-11 18z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><circle cx="20" cy="17" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/></svg><h3>Things to do there <span class="tag">Plus</span></h3><p class="soft">Three or four things worth the trip at each place, picked by hand from Wikivoyage and tourism boards, with when to go where it matters.</p></div>
+<div class="feature"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 32V14l14-8 14 8v18H6zm8 0v-8h12v8M12 16h4v4h-4zm12 0h4v4h-4z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg><h3>Stays for your dates <span class="tag">Plus</span></h3><p class="soft">Well-rated hotels for the deal's own dates from Google Hotels: the best value, the top rated, and a boutique or heritage stay where the listing says so. One new place a day to start, and a search link on the rest.</p></div>
+<div class="feature"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 35s-11-10-11-18a11 11 0 0 1 22 0c0 8-11 18-11 18z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><circle cx="20" cy="17" r="4" fill="none" stroke="currentColor" stroke-width="2.5"/></svg><h3>Things to do there <span class="tag">Plus</span></h3><p class="soft">Three or four things worth the trip at each place, picked by hand from Wikivoyage, Wikipedia and tourism boards, with when to go where it matters.</p></div>
 <div class="feature"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="9" width="32" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M4 16h32M9 25h8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><h3>Fly on your card points <span class="tag">Elite</span></h3><p class="soft">Which programmes can book each deal's airline, which Indian cards move points there and at what rate, points sales on now and whether buying points beats the cash fare, and <a href="points.html">how to move them, step by step</a>.</p></div>
 </div>
 <p class="muted">Still coming: bank offers that cut a fare.</p>
@@ -141,7 +143,7 @@
 <div class="btns" style="justify-content:center"><a class="btn coral" href="join.html">Join free</a></div>
 </div></section>
 
-<nav class="tabs" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="deals.html">Deals</a><a href="index.html#plans">Plans</a><a class="cta" href="join.html">Join free</a></nav>
+<nav class="tabs" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="deals.html">Deals</a><a href="index.html#hotels">Hotels</a><a href="index.html#plans">Plans</a><a class="cta" href="join.html">Join free</a></nav>
 <footer class="foot"><div class="wrap">
 <span>Pravasa Club, by Gandharv (being registered in India) · free for the first year, invite only</span>
 <span><a href="deals.html">Deals</a> · <a href="join.html">Join</a> · <a href="past.html">Past deals</a> · <a href="points.html">Points and cards</a> · <a href="privacy.html">Privacy</a> · <a href="credits.html">Photo credits</a></span>
@@ -153,5 +155,6 @@
 <script src="plans.js"></script>
 <script src="scenes.js"></script>
 <script src="photos.js?v=20261226b"></script>
-<script src="home.js?v=20261221c"></script>
+<script src="proof.js?v=20261231a"></script>
+<script src="home.js?v=20261231a"></script>
 </body></html>

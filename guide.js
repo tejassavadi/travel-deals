@@ -212,7 +212,7 @@
   }
 
   // "Stays for these dates" (Plus): from one Google Hotels search for the deal's own dates, when the job made one
-  // (deals.json `stays`; a few deals a week on the free search plan). Boutique only where the listing says so.
+  // (deals.json `stays`; one new place a day on the free search plan). Boutique only where the listing says so.
   function money(n) { return "₹" + Number(n).toLocaleString("en-IN"); }
   window.tdaStays = function (d) {
     var st = d.stays, place = String(d.to_name || d.to || "").split(", ")[0];
@@ -224,7 +224,7 @@
       fp.appendChild(link("https://www.google.com/travel/search?q=" + encodeURIComponent("hotels in " + place), "Look up hotels in " + place + " on Google Hotels"));
       fp.appendChild(document.createTextNode(", and set " + day(d.out) + (d.ret ? " to " + day(d.ret) : "") + " there."));
       f.appendChild(fp);
-      f.appendChild(el("p", "muted small", "We search stays for a few new deals each day; this one doesn't have them yet."));
+      f.appendChild(el("p", "muted small", "We check hotels for one new place a day; this trip doesn't have them yet."));
       return f;
     }
     var s = el("section", "guide");
