@@ -1,5 +1,5 @@
 {
-"updated":"2027-01-01T08:13+05:30",
+"updated":"2027-01-01T11:22+05:30",
 "count":18,
 "deals":[
 {
@@ -525,7 +525,7 @@
 "stars":3,
 "rating":4.9,
 "reviews":167,
-"link":"https://instagram.com/larnaca_apartment?igshid=YmMyMTA2M2Y=",
+"link":"https://www.google.com/travel/search?q=Apollo+Rooms+by+Albert%27s+Apartment+Larnaca%2C+Cyprus",
 "under":"about 35% under the middle price of the 20 well-rated stays we saw"
 },
 {
@@ -833,6 +833,158 @@
 "2026-12-30",
 59510
 ]
+]
+}
+],
+"hotels":[
+{
+"to":"LCA",
+"place":"Larnaca, Cyprus",
+"deal":"BOM-LCA-2027-01-28-2027-02-04-economy",
+"searched":"2026-12-30T07:22+05:30",
+"check_in":"2027-01-28",
+"check_out":"2027-02-04",
+"items":[
+{
+"label":"Good value",
+"name":"Apollo Rooms by Albert's Apartment",
+"night":4416,
+"stars":3,
+"rating":4.9,
+"reviews":167,
+"link":"https://www.google.com/travel/search?q=Apollo+Rooms+by+Albert%27s+Apartment+Larnaca%2C+Cyprus",
+"under":"about 35% under the middle price of the 20 well-rated stays we saw"
+},
+{
+"label":"Boutique",
+"name":"The Ciao Stelio Deluxe Boutique Hotel - Adults Only",
+"night":15516,
+"stars":4,
+"rating":4.5,
+"reviews":630,
+"link":"https://theciaostelio.com/",
+"under":""
+}
+]
+},
+{
+"to":"TIR",
+"place":"Tirupati, India",
+"deal":"",
+"searched":"2026-12-31T11:45+05:30",
+"check_in":"2027-03-04",
+"check_out":"2027-03-10",
+"items":[
+{
+"label":"Good value",
+"name":"AADYA INN TIRUPATI",
+"night":933,
+"stars":0,
+"rating":4.8,
+"reviews":903,
+"link":"https://www.oyorooms.com/TPI272/",
+"under":"Google says Great Deal"
+}
+]
+},
+{
+"to":"BSR",
+"place":"Basra, Iraq",
+"deal":"",
+"searched":"2026-12-29T07:21+05:30",
+"check_in":"2027-02-05",
+"check_out":"2027-02-11",
+"items":[
+{
+"label":"Good value",
+"name":"Zenat Al Hayat Basra Hotel",
+"night":13930,
+"stars":5,
+"rating":4.4,
+"reviews":348,
+"link":"https://zenatalhayathotel.com/",
+"under":""
+},
+{
+"label":"Top rated",
+"name":"Grand Millennium Al Seef Basra",
+"night":26327,
+"stars":5,
+"rating":4.6,
+"reviews":1317,
+"link":"https://www.millenniumhotels.com/en/basra/grand-millennium-al-seef-basra",
+"under":""
+}
+]
+},
+{
+"to":"BPN",
+"place":"Balikpapan, Indonesia",
+"deal":"",
+"searched":"2026-12-26T23:30+05:30",
+"check_in":"2027-01-29",
+"check_out":"2027-02-06",
+"items":[
+{
+"label":"Good value",
+"name":"Riviyu Guest House",
+"night":1260,
+"stars":0,
+"rating":4.7,
+"reviews":66,
+"link":"https://www.google.com/travel/search?q=Riviyu+Guest+House+Balikpapan%2C+Indonesia",
+"under":"about 66% under the middle price of the 17 well-rated stays we saw"
+},
+{
+"label":"Top rated",
+"name":"The Malibu Suites Balikpapan by Sissae Living - Two-Bedroom Apartment",
+"night":3658,
+"stars":0,
+"rating":5.0,
+"reviews":901,
+"link":"https://www.google.com/travel/search?q=The+Malibu+Suites+Balikpapan+by+Sissae+Living+-+Two-Bedroom+Apartment+Balikpapan%2C+Indonesia",
+"under":""
+}
+]
+},
+{
+"to":"ZNZ",
+"place":"Zanzibar, Tanzania",
+"deal":"",
+"searched":"2026-12-25T22:09+05:30",
+"check_in":"2027-01-07",
+"check_out":"2027-01-13",
+"items":[
+{
+"label":"Good value",
+"name":"The Manor House By Sansi",
+"night":3352,
+"stars":0,
+"rating":4.3,
+"reviews":137,
+"link":"https://sansi-hotels.com/manor-house.html",
+"under":"about 75% under the middle price of the 20 well-rated stays we saw"
+},
+{
+"label":"Top rated",
+"name":"Hotel Verde Zanzibar - Azam Luxury Resort & Spa",
+"night":27945,
+"stars":5,
+"rating":4.6,
+"reviews":2246,
+"link":"https://hotelverdezanzibar.com/",
+"under":""
+},
+{
+"label":"Boutique",
+"name":"Golden Palm Boutique Zanzibar",
+"night":9769,
+"stars":3,
+"rating":4.3,
+"reviews":227,
+"link":"https://www.goldenpalmzanzibar.com/",
+"under":"about 27% under the middle price of the 20 well-rated stays we saw"
+}
 ]
 }
 ],
